@@ -1,0 +1,5 @@
+# the agents' working copies of each cell: rebuilt from the version zips, never kept
+cells/
+# Python's cache
+__pycache__/
+*.pyc

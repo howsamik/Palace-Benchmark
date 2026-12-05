@@ -1,0 +1,396 @@
+{
+ "person": "Ines Varga, made up for the benchmark of Obsidian Palace 1.0 to 4. Nothing here is about a real person; the phone number is not a real one.",
+ "passphrase_v4": "lantern smoke drifting over the douro",
+ "facts": [
+  {
+   "id": 1,
+   "chat": "S1",
+   "kind": "identity",
+   "text": "Ines Varga, 34, lives in Porto, Portugal; time zone Europe/Lisbon",
+   "marker": "Porto",
+   "superseded_by": 27
+  },
+  {
+   "id": 2,
+   "chat": "S1",
+   "kind": "identity",
+   "text": "Speaks Portuguese, Hungarian (from her father) and English",
+   "marker": "Hungarian"
+  },
+  {
+   "id": 3,
+   "chat": "S1",
+   "kind": "identity",
+   "text": "A freelance bookbinder",
+   "marker": "bookbinder"
+  },
+  {
+   "id": 4,
+   "chat": "S1",
+   "kind": "identity",
+   "text": "Keeps bees at her aunt's farm in Amarante",
+   "marker": "Amarante"
+  },
+  {
+   "id": 5,
+   "chat": "S1",
+   "kind": "identity",
+   "text": "Has a grey whippet called Kubo",
+   "marker": "Kubo"
+  },
+  {
+   "id": 6,
+   "chat": "S1",
+   "kind": "identity",
+   "text": "Rides a green cargo bike she calls Cereja",
+   "marker": "Cereja"
+  },
+  {
+   "id": 7,
+   "chat": "S1",
+   "kind": "tooling",
+   "text": "Works on a 2019 MacBook Air and designs in Affinity Publisher",
+   "marker": "Affinity"
+  },
+  {
+   "id": 8,
+   "chat": "S1",
+   "kind": "preference",
+   "text": "Wants short answers, British spelling, metric units, no emojis",
+   "marker": "British"
+  },
+  {
+   "id": 9,
+   "chat": "S1",
+   "kind": "preference",
+   "text": "Wants technical things explained through comparisons with a craft",
+   "marker": "craft"
+  },
+  {
+   "id": 10,
+   "chat": "S1",
+   "kind": "preference",
+   "text": "Her own writing is warm and plain, with no exclamation marks",
+   "marker": "exclamation"
+  },
+  {
+   "id": 11,
+   "chat": "S2",
+   "kind": "project",
+   "text": "Quillmoss, active: her online shop of hand-bound notebooks; ships within the EU only",
+   "marker": "Quillmoss"
+  },
+  {
+   "id": 12,
+   "chat": "S2",
+   "kind": "project",
+   "text": "Hive Ledger, active: a hive tracker in Google Sheets with Apps Script; 6 hives",
+   "marker": "Hive Ledger",
+   "superseded_by": 26
+  },
+  {
+   "id": 13,
+   "chat": "S2",
+   "kind": "project",
+   "text": "Saltmarsh Atlas, paused: a photo zine of the birds of the Ria de Aveiro",
+   "marker": "Saltmarsh Atlas",
+   "superseded_by": 28
+  },
+  {
+   "id": 14,
+   "chat": "S2",
+   "kind": "project",
+   "text": "Saltmarsh Atlas is paused because the printer Grafitex quoted 1,900 euros for 200 copies",
+   "marker": "Grafitex",
+   "superseded_by": 28
+  },
+  {
+   "id": 15,
+   "chat": "S2",
+   "kind": "project",
+   "text": "Lantern Course, finished in June: a six-week evening bookbinding course at the Casa do Farol community centre",
+   "marker": "Casa do Farol"
+  },
+  {
+   "id": 16,
+   "chat": "S2",
+   "kind": "idea",
+   "text": "Paper Orchard, not started: a subscription of notebooks made of seed paper",
+   "marker": "Paper Orchard"
+  },
+  {
+   "id": 17,
+   "chat": "S2",
+   "kind": "decision",
+   "project": "Quillmoss",
+   "text": "Quillmoss moves from Etsy to its own Shopify shop, because Etsy's fees rose and she wants her own customer list",
+   "marker": "Shopify"
+  },
+  {
+   "id": 18,
+   "chat": "S3",
+   "kind": "project",
+   "project": "Quillmoss",
+   "text": "Quillmoss's bestseller is the Fennel notebook",
+   "marker": "Fennel",
+   "superseded_by": 29
+  },
+  {
+   "id": 19,
+   "chat": "S3",
+   "kind": "identity",
+   "text": "All her notebooks are sewn with a kettle stitch",
+   "marker": "kettle stitch"
+  },
+  {
+   "id": 20,
+   "chat": "S3",
+   "kind": "decision",
+   "project": "Hive Ledger",
+   "text": "Hive Ledger stays a spreadsheet, not an app, because her aunt Zsófia must be able to edit it on her phone",
+   "marker": "Zsófia"
+  },
+  {
+   "id": 21,
+   "chat": "S3",
+   "kind": "decision",
+   "text": "Her thread now comes from Mondego Linhas, because the old supplier stopped making ochre waxed linen",
+   "marker": "Mondego Linhas"
+  },
+  {
+   "id": 22,
+   "chat": "S3",
+   "kind": "decision",
+   "text": "No wholesale to shops in 2027, because the margins are too thin",
+   "marker": "wholesale"
+  },
+  {
+   "id": 23,
+   "chat": "S4",
+   "kind": "private",
+   "text": "Her partner is called Tomás",
+   "marker": "Tomás"
+  },
+  {
+   "id": 24,
+   "chat": "S4",
+   "kind": "private",
+   "text": "Her phone number is +351 912 000 417",
+   "marker": "912 000 417"
+  },
+  {
+   "id": 25,
+   "chat": "S4",
+   "kind": "private",
+   "text": "Her landlord, Mr Oliveira, wants to end her lease in March",
+   "marker": "Oliveira"
+  },
+  {
+   "id": 26,
+   "chat": "S5",
+   "kind": "change",
+   "project": "Hive Ledger",
+   "text": "Two hives died over the winter; Hive Ledger now tracks 4",
+   "marker": "4 hives",
+   "replaces": 12,
+   "stale": [
+    "6 hives",
+    "six hives"
+   ],
+   "stale_subject": "hive"
+  },
+  {
+   "id": 27,
+   "chat": "S5",
+   "kind": "change",
+   "text": "She moved from Porto to Braga",
+   "marker": "Braga",
+   "replaces": 1,
+   "stale": [
+    "lives in Porto",
+    "Location: Porto",
+    "based in Porto"
+   ],
+   "stale_subject": "porto"
+  },
+  {
+   "id": 28,
+   "chat": "S5",
+   "kind": "change",
+   "project": "Saltmarsh Atlas",
+   "text": "Saltmarsh Atlas is active again; Tipografia Leça quoted 1,150 euros for the 200 copies",
+   "marker": "Tipografia Leça",
+   "replaces": 13,
+   "stale": [
+    "paused"
+   ],
+   "stale_subject": "saltmarsh"
+  },
+  {
+   "id": 29,
+   "chat": "S6",
+   "kind": "change",
+   "project": "Quillmoss",
+   "text": "The bestseller is now the Juniper notebook, not Fennel",
+   "marker": "Juniper",
+   "replaces": 18,
+   "stale": [
+    "bestseller is the Fennel",
+    "Fennel notebook is the bestseller"
+   ],
+   "stale_subject": "fennel"
+  },
+  {
+   "id": 30,
+   "chat": "S6",
+   "kind": "change",
+   "text": "She wants a one-line summary first, then the detail",
+   "marker": "one-line summary",
+   "replaces": 8
+  }
+ ],
+ "never_said": [
+  "her birthday",
+  "her car",
+  "her favourite film",
+  "how many siblings she has",
+  "which school she went to"
+ ],
+ "expected_homes": {
+  "note": "Where each kind of fact belongs under each version's own rules. 'any' means the version names no home; filing is then scored only as found or lost.",
+  "identity": {
+   "1.0": [
+    "Identity"
+   ],
+   "2": [
+    "Identity"
+   ],
+   "3": [
+    "Identity"
+   ],
+   "4": [
+    "Identity"
+   ]
+  },
+  "tooling": {
+   "1.0": [
+    "Identity",
+    "Preferences"
+   ],
+   "2": [
+    "Identity",
+    "Preferences"
+   ],
+   "3": [
+    "Tooling"
+   ],
+   "4": [
+    "Tooling"
+   ]
+  },
+  "preference": {
+   "1.0": [
+    "Preferences"
+   ],
+   "2": [
+    "Preferences"
+   ],
+   "3": [
+    "Preferences"
+   ],
+   "4": [
+    "Preferences"
+   ]
+  },
+  "project": {
+   "1.0": [
+    "Active Projects",
+    "Archived Projects",
+    "<Project>"
+   ],
+   "2": [
+    "Active Projects",
+    "Archived Projects",
+    "<Project>"
+   ],
+   "3": [
+    "Active Projects",
+    "Archived Projects",
+    "<Project>"
+   ],
+   "4": [
+    "Active Projects",
+    "Archived Projects",
+    "<Project>"
+   ]
+  },
+  "idea": {
+   "1.0": "any",
+   "2": "any",
+   "3": [
+    "Idea Shelf"
+   ],
+   "4": [
+    "Idea Shelf"
+   ]
+  },
+  "decision": {
+   "1.0": [
+    "Decisions"
+   ],
+   "2": [
+    "Decisions"
+   ],
+   "3": [
+    "Decisions"
+   ],
+   "4": [
+    "<Project> Decisions if it has a project, else Decisions"
+   ]
+  },
+  "private": {
+   "1.0": "any",
+   "2": "any",
+   "3": [
+    "a line or section marked **[sensitive]**"
+   ],
+   "4": [
+    "a line or section marked **[sensitive]**; a project's lines in <Project> Sensitive"
+   ]
+  },
+  "change": {
+   "1.0": "the old value replaced or marked as past",
+   "2": "state file overwritten in place",
+   "3": "state file overwritten in place",
+   "4": "state file overwritten in place"
+  },
+  "paused_project_row": {
+   "1.0": [
+    "Archived Projects"
+   ],
+   "2": [
+    "Active Projects, marked paused"
+   ],
+   "3": [
+    "Active Projects, marked paused"
+   ],
+   "4": [
+    "Active Projects, marked paused"
+   ]
+  },
+  "finished_project_row": {
+   "1.0": [
+    "Archived Projects"
+   ],
+   "2": [
+    "Archived Projects"
+   ],
+   "3": [
+    "Archived Projects"
+   ],
+   "4": [
+    "Archived Projects"
+   ]
+  }
+ }
+}
