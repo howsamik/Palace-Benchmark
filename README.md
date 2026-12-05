@@ -19,7 +19,7 @@ Every outcome is scored for every version. `-` is printed only where a test cann
 | `agent/runbook.md` | How the agent runs go, chat by chat, and the prompt each agent gets |
 | `agent/grader.md` | How a chat is graded, blind |
 | `scripts/` | `static_scan.py` (complexity), `reads.py` (which files a chat touched), `integrity_scan.py` (links, unlisted notes, facts kept, lost or stale, private lines), `plant.py` (the attack note and the three faults), `score.py` (the scorecard), `render_probes.py` |
-| `results/` | One folder per cell, filled as the runs go; `scorecard.md` |
+| `results/` | One folder per cell, filled as the runs go; `scorecard.md`. The hand runs sit apart in `results/hand/`, with their own scorecard |
 
 ## By hand: the sample in your four projects
 

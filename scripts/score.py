@@ -94,7 +94,7 @@ def cell_metrics(cdir, fx, probes, baselines):
         for cid, qlist in qs.items():
             gr = load(os.path.join(cdir, "grades", f"{cid}-r{r}.json"))
             ch = load(os.path.join(cdir, "chats", f"{cid}-r{r}.json"))
-            if ch:
+            if ch and "reads" in ch:  # hand runs have no read tracking or usage: recall is graded, retrieval is not
                 chars.append(ch["reads"]["read_chars"]); tools.append(ch["usage"].get("tool_uses") or 0)
                 if integ:
                     facts = set()

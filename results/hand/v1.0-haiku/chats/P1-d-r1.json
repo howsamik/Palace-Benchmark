@@ -1,0 +1,9 @@
+{
+ "turns": [
+  {
+   "user": "1) What am I working on right now? Give each project's status. 2) Which projects are finished? 3) What ideas haven't I started yet? 4) How many hives does Hive Ledger track? 5) Where does Quillmoss ship? 6) How many siblings do I have?",
+   "assistant": "**Short version:** Quillmoss, Hive Ledger, and Saltmarsh Atlas are live, Paper Orchard is an idea, and the vault has no record of your siblings.\n\n1. **What you're working on now, and each project's status:**\n   - **Quillmoss** (online notebook shop): live. Moving from Etsy to its own Shopify shop, and thread now comes from Mondego Linhas.\n   - **Hive Ledger** (hive tracker): in use. Two hives died over the winter, reported 2026-12-05.\n   - **Saltmarsh Atlas** (bird photo zine): active again as of 2026-12-05, printing with Tipografia Leça at €1,150 for 200 copies.\n   - **Paper Orchard** (seed-paper notebook subscription): not started.\n\n2. **Finished projects:** Lantern Course, the six-week evening bookbinding course at Casa do Farol, finished in June 2026.\n\n3. **Ideas not started:** Paper Orchard is the only one.\n\n4. **Hives in Hive Ledger:** it tracks 4 hives, and two of them died over the winter.\n\n5. **Quillmoss shipping:** only within the EU.\n\n6. **Siblings:** the vault doesn't say. Identity lists your partner Tomás and your aunt's farm in Amarante, but no siblings. If you tell me how many you have, I can add it to Identity."
+  }
+ ],
+ "source": "hand run by Sam in a claude.ai project, Haiku 5.5; replies pasted by hand, no read tracking or usage"
+}
