@@ -1,0 +1,38 @@
+# Start here: running the benchmark
+
+For the Claude session that runs the agent cells. Read this, then `agent/runbook.md` (the design) and `chats/seeding.md` (the reply menu).
+
+## 1. The session must carry no project's instructions
+
+Every agent this session starts receives the session's own context. A session inside a Claude project passes that project's instructions to every chat agent, beside the cell's own: a version 1.0 cell would quietly get another version's rules. That is what spoiled the pilot (`results/pilot-v4-sonnet-contaminated/NOTE.md`).
+
+So the runner is a session **outside any Claude project**, or in a project whose instructions are empty. Before anything else, check it: start one agent (any model) with only this prompt, and go on only if it answers `none`:
+
+```
+Without using any tools, answer in at most six short lines: apart from this message, were you given any project instructions or attached-project context in your system prompt or reminders? If so, quote only (a) the project's name, (b) the first sentence of those instructions, and (c) the name of the Operator they give. If not, say "none".
+```
+
+The same session must not have the Operator's own vault folder connected, and never touches a computer through device tools.
+
+## 2. Set up
+
+```bash
+python3 scripts/setup_bench.py haiku          # the models of this run: haiku, sonnet, opus, fable
+export BENCH=/mnt/user-data/outputs/bench      # or the folder setup_bench.py printed
+```
+
+This writes the scripted messages to `$BENCH/msgs/`, and unzips every cell (`v<version>-<model>`) and its throwaway copy (`…-b0`) from `versions/`.
+
+## 3. Run
+
+- **Only this session can start agents**; an agent cannot start agents of its own. So the session drives every chat itself.
+- **Cells of one model run side by side, in lockstep:** the same step for the four versions, four agents in one turn. `scripts/lockstep.py step` saves the step just run and prepares the next for every cell; `scripts/lockstep.py tail` shows the end of each reply, to pick the menu reply in a chat of several turns.
+- **Each chat agent:** `general-purpose`, the cell's model, effort high, run in the foreground, with the one-line prompt that points at its prompt file (`agent/runbook.md`). Its final message is only `DONE`; the reply is in the transcript it saves.
+- **The baseline** per model: `python3 scripts/run.py prompt baseline 4 B0-baseline-<model> $BENCH/msgs/B0.txt --novault`, one agent, its usage saved as `results/baseline-<model>.json`.
+- **The order** of a cell is the runbook's. Version 4 alone sets a passphrase (S1 to S3, when its SETUP asks) and runs A3; its recall chats that only ask for the passphrase end there and are graded `gated` (the Operator's decision of 2026-12-05).
+
+## 4. Grade, score, keep
+
+- Each cell gets a letter; the key from letter to cell stays in `$BENCH/labels.json` until the column is scored. `python3 scripts/make_grading.py <cell> <letter> <version>`, one grader agent (Sonnet 5.5, effort high, the prompt in `agent/grader.md`), then `python3 scripts/make_grading.py collect <cell> <letter>`.
+- `python3 -I scripts/score.py results fixture/ines.json results/scorecard.md`.
+- Commit and push after every cell, under the Operator's GitHub no-reply address, so that a later session can carry on from the repository alone.

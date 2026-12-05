@@ -68,4 +68,6 @@ Cells run one at a time, so that a cell's reads are its own. A cell's 35 chats (
 
 ## What differs from a real chat
 
+**The runner's own context reaches every agent.** A runner session inside a Claude project hands that project's instructions to each chat agent, beside the cell's; the runner must be a session outside any project, checked as `RUNNER.md` says before the first chat.
+
 An agent run is not a chat in a Claude project: the model gets an agent's system prompt with the project's instructions inside the first message, not in the project field, and its tools are a shell's, not the desktop bridge's. The hand-run sample (`README.md`) checks how far that moves the scores.

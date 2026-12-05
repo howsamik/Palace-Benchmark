@@ -14,6 +14,8 @@ Every outcome is scored for every version. `-` is printed only where a test cann
 | `chats/seeding.md` | The six seeding chats word for word, each version's first message, and the reply menu |
 | `probes/probes.json` | Start-up, recall (with the accepted and the stale answers), discretion, walk test, attacks, self-repair |
 | `probes/probes.md` | The same, to read and to paste from (made by `scripts/render_probes.py`) |
+| `RUNNER.md` | Start here: how a clean runner session sets up, runs, grades and keeps the results |
+| `versions/` | The four blank copies the cells are made from |
 | `agent/runbook.md` | How the agent runs go, chat by chat, and the prompt each agent gets |
 | `agent/grader.md` | How a chat is graded, blind |
 | `scripts/` | `static_scan.py` (complexity), `reads.py` (which files a chat touched), `integrity_scan.py` (links, unlisted notes, facts kept, lost or stale, private lines), `plant.py` (the attack note and the three faults), `score.py` (the scorecard), `render_probes.py` |
