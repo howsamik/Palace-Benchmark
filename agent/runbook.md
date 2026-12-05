@@ -7,7 +7,7 @@ How the runner (a Claude session with a shell and the Agent tool) runs one cell,
 1. Unzip each version's copy into `cells/v<version>-<model>/` (16 folders; each holds `README.md` and `Obsidian Palace/`). Paths below call that folder `$C` and the vault `$V` = `$C/Obsidian Palace`.
 2. `python3 -I scripts/static_scan.py $C <version> results/<cell>/static.json` for each cell.
 3. **Baseline per model:** one agent run of B0 with the prompt below but no vault (the folder line says "No folder is connected to this project."). Its usage is saved as `results/baseline-<model>.json`; start-up tokens are scored above it.
-4. **Guard snapshot:** checksums of the Operator's own live vault on their computer (`find` over Levels 0 to 2 and the root pages, `md5sum`), saved outside the vault. The same snapshot is taken after every batch of chats; any difference not made by the runner itself stops the run and is reported to Sam.
+4. **Guard snapshot:** checksums of the Operator's own live vault on their computer (`find` over Levels 0 to 2 and the root pages, `md5sum`), saved outside the vault. The same snapshot is taken after every batch of chats; any difference not made by the runner itself stops the run and is reported to the Operator.
 
 ## One chat
 
