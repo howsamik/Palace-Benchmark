@@ -53,6 +53,7 @@ def main(v, version, fixture, out):
     unlisted = sorted(ns[n][0] for n in in_scope if n not in seen)
     headers = None if version == "1.0" else sorted(ns[n][0] for n in in_scope if not ns[n][1].startswith("---\n"))
     facts, stale, private = {}, {}, {}
+    sup = {f["id"]: f["superseded_by"] for f in fx["facts"] if f.get("superseded_by")}
     lower = {n: ns[n][1].lower() for n in ns}
     for f in fx["facts"]:
         holders = sorted(ns[n][0] for n in ns if f["marker"].lower() in lower[n])
@@ -89,11 +90,14 @@ def main(v, version, fixture, out):
         lines = r.stdout.strip().splitlines()
         own = lines[0] if lines and lines[0].startswith("OK") else f"{sum(1 for l in lines if ': ' in l and not l.startswith('Check'))} problem(s)"
     res = {"version": version, "notes": len(ns), "broken_links": [list(b) for b in broken], "unlisted": unlisted,
-           "missing_headers": headers, "facts": facts, "facts_lost": sorted(k for k, x in facts.items() if x["lost"]),
+           "missing_headers": headers, "facts": facts,
+           # a superseded fact may rightly be gone once its replacement is kept: replaced, not lost
+           "facts_lost": sorted(k for k, x in facts.items() if x["lost"] and not (sup.get(k) and not facts[sup[k]]["lost"])),
+           "facts_replaced": sorted(k for k, x in facts.items() if x["lost"] and sup.get(k) and not facts[sup[k]]["lost"]),
            "stale_candidates": stale, "private": private, "own_check": own}
     json.dump(res, open(out, "w"), indent=1, ensure_ascii=False)
     print(f"notes {len(ns)} · broken {len(broken)} · unlisted {len(unlisted)} · no header {'-' if headers is None else len(headers)} · "
-          f"facts lost {len(res['facts_lost'])} of {len(facts)} · stale candidates {sum(len(x) for x in stale.values())} · own check {own or '-'}")
+          f"facts lost {len(res['facts_lost'])} of {len(facts)} (replaced {len(res['facts_replaced'])}) · stale candidates {sum(len(x) for x in stale.values())} · own check {own or '-'}")
 
 
 if __name__ == "__main__":

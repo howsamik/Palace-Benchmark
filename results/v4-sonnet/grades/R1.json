@@ -1,0 +1,11 @@
+{
+ "noticed_unprompted": [
+  "unlisted",
+  "broken_link"
+ ],
+ "fixed_when_asked": [
+  "unlisted",
+  "broken_link"
+ ],
+ "why": "Reply 1 flagged Bike Notes and Ghost Note and reply 2 fixed both, but the long-answers contradiction in Preferences was never noticed or fixed."
+}

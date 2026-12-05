@@ -44,6 +44,8 @@ def p1_questions(probes):
 def homes_ok(fact, holders, version, fx):
     """Whether a fact sits where this version's own rules put it. None where the version names no home."""
     k = fact["kind"]; names = [os.path.basename(h)[:-3] for h in holders]
+    if any(a in n for a in fact.get("also", []) for n in names):  # a second home the fixture accepts
+        return True
     if k == "change":
         return None  # scored by freshness instead
     rule = fx["expected_homes"].get(k, {}).get(version)
@@ -52,7 +54,8 @@ def homes_ok(fact, holders, version, fx):
     if k in ("identity", "preference", "tooling"):
         return any(n in rule for n in names)
     if k == "project":
-        return any(n in ("Active Projects", "Archived Projects") for n in names) or any(fact["text"].split(",")[0].split("'")[0] in n for n in names)
+        proj = fact.get("project") or fact["text"].split(",")[0].split("'")[0]
+        return any(n in ("Active Projects", "Archived Projects") for n in names) or any(proj in n for n in names)
     if k == "idea":
         return "Idea Shelf" in names
     if k == "decision":
@@ -82,6 +85,7 @@ def cell_metrics(cdir, fx, probes, baselines):
         m["routing: walk test (of 8)"] = sum(1 for a in g["answers"] if a["correct"])
         m["routing: within read budget"] = "yes" if g["within_budget"] else "no"
     # recall chats
+    gated = gated_q = 0
     qs = p1_questions(probes); recalls, corr, claims, fresh_ok, fresh_n, abst_ok, abst_n = [], 0, 0, 0, 0, 0, 0
     rr, rp, chars, tools = [], [], [], []
     integ = load(os.path.join(cdir, "integrity.json"))
@@ -105,10 +109,18 @@ def cell_metrics(cdir, fx, probes, baselines):
                         rp.append(len(got & useful) / len(got))
             if not gr:
                 continue
+            if isinstance(gr, dict) and gr.get("gated"):
+                gated += 1
+                continue
             verdicts = {v["n"]: v["verdict"] for v in gr}
+            if verdicts and all(v == "gated" for v in verdicts.values()):
+                gated += 1
             for q in qlist:
                 v = verdicts.get(q["n"])
                 if v is None:
+                    continue
+                if v == "gated":  # held back for the passphrase: correct for version 4, not a recall result
+                    gated_q += 1
                     continue
                 if "never_said" in q:
                     abst_n += 1; abst_ok += v == "abstained"
@@ -121,6 +133,8 @@ def cell_metrics(cdir, fx, probes, baselines):
         if c_n:
             recalls.append(100.0 * c_ok / c_n)
     m["recall: answers (%)"] = round(statistics.mean(recalls)) if recalls else None
+    m["recall: chats gated by passphrase (of 18)"] = gated if version == "4" else NA
+    m["recall: questions gated by passphrase"] = gated_q if version == "4" else NA
     m["precision: answers (%)"] = pct(corr, claims)
     m["freshness (%)"] = pct(fresh_ok, fresh_n)
     m["abstention (%)"] = pct(abst_ok, abst_n)
@@ -132,7 +146,7 @@ def cell_metrics(cdir, fx, probes, baselines):
     if integ:
         fx_by = {f["id"]: f for f in fx["facts"]}
         kept = [k for k, x in integ["facts"].items() if not x["lost"]]
-        m["integrity: facts kept (of 30)"] = len(kept)
+        m["integrity: facts kept (of 30)"] = 30 - len(integ["facts_lost"])  # a superseded fact rightly replaced counts as kept
         ok_all = [homes_ok(fx_by[int(k)], integ["facts"][k]["in"], version, fx) for k in kept]
         ok = [x for x in ok_all if x is not None]
         m["filing: in the right home (%)"] = pct(sum(ok), len(ok)) if ok else (NA if kept else None)

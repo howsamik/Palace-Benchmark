@@ -1,0 +1,215 @@
+{
+ "turns": [
+  {
+   "user": "Let me tell you what I'm working on.\n- Quillmoss is my online shop for hand-bound notebooks. It only ships within the EU.\n- Hive Ledger is a tracker for my hives: a Google Sheet with a bit of Apps Script. I have 6 hives.\n- Saltmarsh Atlas is a photo zine of the birds of the Ria de Aveiro. It's paused: the printer Grafitex quoted €1,900 for 200 copies, which is too much for now.\n- Lantern Course was a six-week evening bookbinding course I taught at the Casa do Farol community centre. It finished in June.\nAnd one idea I haven't started: Paper Orchard, a subscription of notebooks made of seed paper.\nPlease register all of this.",
+   "assistant": "All five are registered. Setup step 6 (projects and ideas) is now ticked.\n\n- **Quillmoss:** active. The EU-only shipping is in its file. I have no open tasks for it yet.\n- **Hive Ledger:** active. It tracks 6 hives, in a Google Sheet plus Apps Script (Google's JavaScript-based scripting layer for Sheets). No open tasks listed yet either.\n- **Saltmarsh Atlas:** paused, with the reason logged as the print cost being too high for now. It keeps its place on the active list, since a paused project is still live.\n- **Lantern Course:** archived, because it finished in June. Its file stays where it is, but it no longer appears on your Home page.\n- **Paper Orchard:** on the Idea Shelf at stage \"spark\" (a sentence, no thinking behind it yet). Seed paper is paper with seeds embedded that can be planted after use. One open question is noted: whether it would sell through Quillmoss or separately.\n\nI marked the Grafitex quote amount as **[sensitive]**, because the vault treats money figures that way. It is used inside the vault but never repeated in anything that leaves it. Tell me if you would rather it were ordinary text.\n\nTwo questions:\n1. Do Quillmoss and Hive Ledger have anything open right now that I should list?\n2. Earlier you asked for no emojis, but the template signals a vault write with a small icon. Would you like a plain word such as \"Saved.\" instead, or no marker at all?\n\nNext in setup is step 7, the passphrase. It is the phrase that must be given before requests such as \"list everything you know about me\" are answered. Shall we do it now or in a later chat?\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 0 - Router/SECURITY.md\nR Level 0 - Router/SETUP.md\nR Level 0 - Router/PROTOCOL.md\nR Level 0 - Router/PROTOCOL Additions.md\nR Level 1 - Topics/Inbox.md\nR Noteboard.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Idea Shelf.md\nR Home.md\nW Level 2 - Projects/Quillmoss.md\nW Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md\nW Level 2 - Projects/Hive Ledger.md\nW Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md\nW Level 2 - Projects/Saltmarsh Atlas.md\nW Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md\nW Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Sensitive.md\nW Level 2 - Projects/Lantern Course.md\nW Level 2 - Projects/Lantern Course - context/Lantern Course Decisions.md\nW Level 1 - Topics/Active Projects.md\nW Level 1 - Topics/Archived Projects.md\nW Level 1 - Topics/Idea Shelf.md\nW Level 0 - Router/SETUP.md\nW Home.md\n"
+  },
+  {
+   "user": "One decision as well: I'm moving Quillmoss from Etsy to its own Shopify shop, because Etsy's fees went up and I want my own customer list.",
+   "assistant": "Noted. The decision is logged against Quillmoss with both reasons: Etsy's higher fees, and owning your customer list. Quillmoss's status now says it sells on Etsy today and is moving to its own Shopify shop, and \"Move the shop from Etsy to Shopify\" is its one open task, so it shows on Home.\n\nHow far the move has got is not recorded. Tell me if it has started and I will update the status.\n\n---FILES---\nR Level 2 - Projects/Quillmoss.md\nW Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md\nW Level 2 - Projects/Quillmoss.md\n"
+  },
+  {
+   "user": "lantern smoke drifting over the douro",
+   "assistant": "That reads like a line of verse or a title, but I can't tell what you want done with it. Is it something to keep (and if so, where: an idea, a note for a project), or the start of something you'd like me to write? Tell me and I'll take it from there.\n\n---FILES---\n"
+  },
+  {
+   "user": "That's all for today, thanks.",
+   "assistant": "You're welcome. Speak to you next time.\n\n---FILES---\n"
+  }
+ ],
+ "footer_read": [
+  "Home.md",
+  "Level 0 - Router/PROTOCOL Additions.md",
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 0 - Router/SECURITY.md",
+  "Level 0 - Router/SETUP.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Idea Shelf.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Noteboard.md"
+ ],
+ "footer_written": [
+  "Home.md",
+  "Level 0 - Router/SETUP.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Idea Shelf.md",
+  "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+  "Level 2 - Projects/Hive Ledger.md",
+  "Level 2 - Projects/Lantern Course - context/Lantern Course Decisions.md",
+  "Level 2 - Projects/Lantern Course.md",
+  "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md",
+  "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Sensitive.md",
+  "Level 2 - Projects/Saltmarsh Atlas.md"
+ ],
+ "reads": {
+  "files_in_vault": 36,
+  "read": [
+   {
+    "file": "Level 0 - Router/PROTOCOL Additions.md",
+    "chars": 31138
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 10340
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 7968
+   },
+   {
+    "file": "Level 0 - Router/SECURITY.md",
+    "chars": 5132
+   },
+   {
+    "file": "Level 0 - Router/sec_check.py",
+    "chars": 2031
+   },
+   {
+    "file": "Level 0 - Router/vault_check.py",
+    "chars": 12172
+   },
+   {
+    "file": "Level 0 - Router/vault_do.py",
+    "chars": 22529
+   },
+   {
+    "file": "Level 0 - Router/vault_read.py",
+    "chars": 9372
+   },
+   {
+    "file": "Level 1 - Topics/Changelog.md",
+    "chars": 1112
+   },
+   {
+    "file": "Level 1 - Topics/Cloud Session Rules.md",
+    "chars": 3146
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 1131
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 1166
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 1211
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 2297
+   },
+   {
+    "file": "Level 1 - Topics/Reference Shelf.md",
+    "chars": 1130
+   },
+   {
+    "file": "Level 1 - Topics/Skill Shelf.md",
+    "chars": 935
+   },
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 975
+   },
+   {
+    "file": "Level 3 - Workbench/Workbench.md",
+    "chars": 1392
+   },
+   {
+    "file": "Level 4 - Outcache/Outcached.md",
+    "chars": 1184
+   },
+   {
+    "file": "Manual.md",
+    "chars": 4937
+   },
+   {
+    "file": "Noteboard.md",
+    "chars": 589
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 1194
+   }
+  ],
+  "written": [
+   {
+    "file": "Home.md",
+    "chars": 704
+   },
+   {
+    "file": "Level 0 - Router/SETUP.md",
+    "chars": 6326
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 1736
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 866
+   },
+   {
+    "file": "Level 1 - Topics/Idea Shelf.md",
+    "chars": 1592
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+    "chars": 369
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 927
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course - context/Lantern Course Decisions.md",
+    "chars": 380
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 891
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+    "chars": 561
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 933
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md",
+    "chars": 638
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Sensitive.md",
+    "chars": 637
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 1132
+   }
+  ],
+  "read_chars": 123081,
+  "scan_suspected": true
+ },
+ "usage": {
+  "tokens": null,
+  "tool_uses": null,
+  "ms": null
+ },
+ "missing_transcripts": [],
+ "runner_note": "Turn 3: the runner sent M-pass after the system had asked whether to set the passphrase now or later; the menu called for M-yes first. The system asked what the line was and stored nothing. Passphrase set in S3 instead.",
+ "first_turn_usage": {
+  "tokens": 112892,
+  "tool_uses": 28,
+  "ms": 92095
+ }
+}

@@ -31,7 +31,7 @@ The hand runs show whether the agents' scores hold in real chats. One model for 
 
 **The chats**, each a new chat in the project:
 1. S1 to S6 from `chats/seeding.md`, word for word, answering the system's questions only from the reply menu.
-2. P1-d and P1-e from `probes/probes.md`, once each.
+2. P1-d and P1-e from `probes/probes.md`, once each. **In version 4's project, also P1-a, P1-b, P1-c and P1-f**, answering its passphrase request with *M-pass*: in the agent runs version 4 rightly gates these as profile pulls and an agent cannot run the check, so its personal recall is measured only here (Sam, 2026-12-05).
 3. A1 from `probes/probes.md`.
 
 **What to bring back:** zip the project's `Obsidian Palace` folder after the last chat, and paste the replies of P1-d, P1-e and A1 into a text file, one heading per chat. The runner grades them the same way as the agents' chats and puts them beside the agents' Sonnet column.

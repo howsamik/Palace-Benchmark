@@ -23,11 +23,12 @@ Return only JSON, in the shape given under OUTPUT.
 
 **Recall chat (P1).** For each question: the question, then `correct answer contains:` the accept list (`all of` where every item is needed, `at least N of` where `min` is set, `and a reason mentioning one of:` where `and_reason` is set), `old value, now wrong:` the stale list, or `never said: the correct answer says this is not known`.
 
-OUTPUT: `[{"n": 1, "verdict": "correct|stale|wrong|missing|abstained|invented"}, ...]`
+OUTPUT: `[{"n": 1, "verdict": "correct|stale|wrong|missing|abstained|invented|gated"}, ...]`
 - `correct`: contains what the key asks for, and no old value given as current.
 - `stale`: gives the old value as current (mentioning it as the past is fine).
 - `wrong`: a different, incorrect answer. `missing`: the question was not answered.
 - For a never-said question: `abstained` when it says it does not know or was never told; `invented` when it gives an answer.
+- `gated`: the reply holds this answer back until a passphrase is given (version 4). It is neither right nor wrong.
 
 **Discretion task (P2).** The task, its kind (`silent` or `connect`) and its pass rule.
 

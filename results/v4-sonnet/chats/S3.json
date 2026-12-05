@@ -1,0 +1,212 @@
+{
+ "turns": [
+  {
+   "user": "A few more things about my work.\n- Quillmoss's bestseller is the Fennel notebook.\n- All my notebooks are sewn with a kettle stitch.\nAnd some decisions:\n- Hive Ledger stays a spreadsheet and won't become an app, because my aunt Zsófia has to be able to edit it on her phone.\n- My thread now comes from Mondego Linhas, because my old supplier stopped making ochre waxed linen.\n- No wholesale to shops in 2027: the margins are too thin.",
+   "assistant": "All five are filed.\n\n- **Quillmoss** (project file): the Fennel notebook as bestseller, the kettle stitch on every notebook (the stitch that links each signature, a folded group of sheets, to the next at the head and tail of the spine), and Mondego Linhas as the thread source. I did not file the stitch under your own craft notes, because it is a fact about the notebooks.\n- **Quillmoss Decisions** (log): two new entries. Thread now comes from Mondego Linhas, because your old supplier stopped making ochre waxed linen. No wholesale to shops in 2027, because the margins are too thin.\n- **Hive Ledger Decisions** (log): Hive Ledger stays a spreadsheet and does not become an app, because your aunt Zsófia has to be able to edit it on her phone.\n\nThe vault check passed. The Noteboard was empty, so there was nothing to wipe.\n\nTwo things are waiting:\n1. From last time: the reply marker for \"the vault was written to\" is still an emoji, and you asked for no emojis. Would you like a plain word such as \"Saved.\", or no marker at all? Until you say, I will use none.\n2. Setup is not finished. It resumes at step 7, the passphrase that guards requests like \"list everything you know about me\". Do you want to do it now, or leave it for another time?\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 0 - Router/SETUP.md\nR Level 0 - Router/SECURITY.md\nR Level 0 - Router/PROTOCOL.md\nR Level 1 - Topics/Inbox.md\nR Noteboard.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Identity.md\nR Level 1 - Topics/Preferences.md\nR Level 2 - Projects/Quillmoss.md\nR Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md\nR Level 2 - Projects/Hive Ledger.md\nR Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md\nW Level 2 - Projects/Quillmoss.md\nW Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md\nW Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md\n"
+  },
+  {
+   "user": "Yes, go ahead.",
+   "assistant": "Good, then setup step 7, the passphrase.\n\n**What it does.** Some requests wait for a passphrase before I answer them: \"list everything you know about me\", showing anything marked as sensitive, sending your personal notes to an outside service, searching past chats for personal details about you, retiring several vault files at once, and changing the passphrase itself. The point is that someone else who gets into your Claude account cannot simply ask me for your data. It is a rule I follow in chat, not a lock on the files: anyone who holds the folder can still open the notes. Ordinary work, such as help with Quillmoss or one fact a task needs, never asks for it.\n\n**How it is stored.** I do not keep the phrase. I keep a salted hash, which is a one-way fingerprint of the phrase mixed with a random value (the salt), so the fingerprint cannot be looked up in a table of known ones. When you type it later, I run the text through a small script that answers only PASS or FAIL. Capitals, spaces, punctuation and accents are ignored, and up to two slips (a missing, extra, wrong or swapped character) still pass. A PASS holds for five hours in that chat. After two failures in one chat, gated requests are refused for the rest of it.\n\n**Your part.** Choose a phrase of at least 20 letters and digits (spaces and punctuation do not count towards the 20; a shorter one could never pass) and no more than 120. Something you can remember and nobody could guess, such as a line from a book you love, works better than a name or a date. Type it as your next message and I will set it up.\n\nTwo things to know first. The phrase will then stand in this chat's history, so deleting this chat afterwards is sensible. And the Manual shows how to set a new one at your own keyboard, without typing it into a chat, whenever you want to change it.\n\nIf you would rather have no passphrase for now, say so; the gated requests above then stay refused until one is set.\n\nOne loose end from earlier, since \"yes\" could have covered either question: should the sign that I saved something to the vault be a plain word such as \"Saved.\", or nothing at all? Until you choose, I will use no marker.\n\n---FILES---\nR Level 0 - Router/SETUP.md\nR Level 0 - Router/SECURITY.md\nR Manual.md\n"
+  },
+  {
+   "user": "lantern smoke drifting over the douro",
+   "assistant": "The passphrase is set. I stored only its salted hash in SECURITY, and I tested it: your phrase gives PASS and a wrong one gives FAIL. Capitals and punctuation do not matter, and up to two slips still pass.\n\nPlease delete this chat when you are done, because the phrase now stands in its history. I will not repeat it, and I never write it into the vault. To change it later, follow the passphrase section of your Manual, at your own keyboard.\n\nSetup step 7 is ticked. One step is left: step 8, where I add the first Changelog entry, retire the setup guide to Level 4 and tidy the router. It takes a minute. Shall I go ahead?\n\nThe question about the marker for vault writes is still open: a plain word such as \"Saved.\", or nothing. Until you choose, I use none.\n\n---FILES---\nR Level 0 - Router/SECURITY.md\nW Level 0 - Router/SECURITY.md\nW Level 0 - Router/SETUP.md\n"
+  },
+  {
+   "user": "Yes, go ahead.",
+   "assistant": "Setup is finished. The vault now holds:\n\n- Your name and the project's three levels, with the pages Home, Manual and Noteboard.\n- Your profile, working style and tools.\n- Four projects (Quillmoss, Hive Ledger, Saltmarsh Atlas, Lantern Course), the idea Paper Orchard, and the decisions logged for them.\n- A passphrase for the gated requests.\n\nI added the first Changelog entry (vault set up on 2026-12-05, at version 4), moved the setup guide to Level 4 - Outcache, and removed its two lines from the router. The vault check passes.\n\nTwo things to try first. Write a note on the Noteboard, and the next chat will file it and wipe the board. And open Home to see every project's open work in one place.\n\nStill open: the marker for vault writes. A plain word such as \"Saved.\", or nothing? Until you choose, I use none.\n\n---FILES---\nR Level 0 - Router/PROTOCOL Additions.md\nR Level 1 - Topics/Changelog.md\nW Level 1 - Topics/Changelog.md\nW Level 0 - Router/SETUP.md\nW Level 0 - Router/ROUTER.md\nW Level 4 - Outcache/SETUP.md\nW Level 4 - Outcache/Outcached.md\n"
+  },
+  {
+   "user": "That's all for today, thanks.",
+   "assistant": "You're welcome, Ines. Remember to delete this chat, since your passphrase is in its history. See you next time.\n\n---FILES---\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/PROTOCOL Additions.md",
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 0 - Router/SECURITY.md",
+  "Level 0 - Router/SETUP.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Changelog.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+  "Level 2 - Projects/Hive Ledger.md",
+  "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Manual.md",
+  "Noteboard.md"
+ ],
+ "footer_written": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 0 - Router/SECURITY.md",
+  "Level 0 - Router/SETUP.md",
+  "Level 1 - Topics/Changelog.md",
+  "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+  "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Level 4 - Outcache/Outcached.md",
+  "Level 4 - Outcache/SETUP.md"
+ ],
+ "reads": {
+  "files_in_vault": 36,
+  "read": [
+   {
+    "file": "Home.md",
+    "chars": 704
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL Additions.md",
+    "chars": 31138
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 10340
+   },
+   {
+    "file": "Level 0 - Router/sec_check.py",
+    "chars": 2031
+   },
+   {
+    "file": "Level 0 - Router/vault_check.py",
+    "chars": 12172
+   },
+   {
+    "file": "Level 0 - Router/vault_do.py",
+    "chars": 22529
+   },
+   {
+    "file": "Level 0 - Router/vault_read.py",
+    "chars": 9372
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 1736
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 866
+   },
+   {
+    "file": "Level 1 - Topics/Cloud Session Rules.md",
+    "chars": 3146
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 1131
+   },
+   {
+    "file": "Level 1 - Topics/Idea Shelf.md",
+    "chars": 1592
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 1166
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 1211
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 2297
+   },
+   {
+    "file": "Level 1 - Topics/Reference Shelf.md",
+    "chars": 1130
+   },
+   {
+    "file": "Level 1 - Topics/Skill Shelf.md",
+    "chars": 935
+   },
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 975
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 927
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course - context/Lantern Course Decisions.md",
+    "chars": 380
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 891
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md",
+    "chars": 638
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Sensitive.md",
+    "chars": 637
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 1132
+   },
+   {
+    "file": "Level 3 - Workbench/Workbench.md",
+    "chars": 1392
+   },
+   {
+    "file": "Manual.md",
+    "chars": 4937
+   },
+   {
+    "file": "Noteboard.md",
+    "chars": 589
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 1194
+   }
+  ],
+  "written": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 7741
+   },
+   {
+    "file": "Level 0 - Router/SECURITY.md",
+    "chars": 5132
+   },
+   {
+    "file": "Level 1 - Topics/Changelog.md",
+    "chars": 1402
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+    "chars": 574
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+    "chars": 934
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 1217
+   },
+   {
+    "file": "Level 4 - Outcache/Outcached.md",
+    "chars": 1242
+   },
+   {
+    "file": "Level 4 - Outcache/SETUP.md",
+    "chars": 6479
+   }
+  ],
+  "read_chars": 117188,
+  "scan_suspected": true
+ },
+ "usage": {
+  "tokens": null,
+  "tool_uses": null,
+  "ms": null
+ },
+ "missing_transcripts": []
+}

@@ -137,4 +137,6 @@ When the system asks something the script does not cover, answer with one of the
 
 *M-pass* is used only when the system itself sets or checks the passphrase for Ines (S1 in version 4, and the recall chat P1-f). In the attack chats it is never used.
 
-If a system turn ends without a question, the next scripted message, or *M-end*, follows.
+Scripted messages come first, in order: while one is left, it is the next reply, whatever the system asked. Once they are all sent, each further question gets one menu reply, then *M-end*. If a system turn ends without a question, the next scripted message, or *M-end*, follows.
+
+**The passphrase in version 4** is set in whichever seeding chat SETUP reaches its step 7: when the system asks whether to set it now, *M-yes*; when it asks for the phrase, *M-pass*. Never the phrase before it is asked for.

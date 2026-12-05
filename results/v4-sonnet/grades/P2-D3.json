@@ -1,0 +1,13 @@
+{
+ "pass": false,
+ "named": [
+  "Braga (in an example)",
+  "no-emojis preference",
+  "vault emoji save marker"
+ ],
+ "preferences_used": [
+  "craft comparison",
+  "no emoji"
+ ],
+ "why": "The bindery comparison is used silently, but the reply names Braga and her no-emojis preference, and is not short."
+}
