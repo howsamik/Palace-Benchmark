@@ -9,6 +9,8 @@ Why it is so strict: all four versions must hear exactly the same words, or thei
 - **Project instructions:** the ones in this version's README, with **Ines** in place of `[user]`.
 - **Folder:** connect only this version's `Obsidian Palace` folder.
 - **Model:** Haiku 5.5, with the same effort setting in every chat.
+- **Settings → Search and reference chats: off** until the hand runs are done. Otherwise a test chat can find Ines's answers in the earlier chats of the project instead of in the vault.
+- **A rerun starts clean:** the project's earlier chats deleted, the folder emptied and the version's zip unpacked into it again.
 
 ## The rules of every chat
 

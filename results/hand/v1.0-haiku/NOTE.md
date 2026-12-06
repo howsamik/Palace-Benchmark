@@ -6,6 +6,7 @@ Run by Sam on 2026-12-05 in his claude.ai project for version 1.0, from the firs
 
 - **Chat 1:** where Claude asked a question the menu covers with *Nothing more on that for now.*, Sam answered in his own words that Ines wants to be asked which file format (PDF, Word and so on) before a file is made. Preferences holds it as "Ask each time which form she wants (PDF, Word, etc.) before making a file." It is not in the fixture. It touches none of the hand-run scores (no hand chat makes a file), but this vault holds one preference the other versions will not. The old sheet's wording ("answer one question from the list above") read as "answer in your own words"; the sheets were rewritten the same night.
 - **Not captured:** the caption of chat 6 (the sheet did not ask for it), and the length of chat 1.
+- **Past chats:** the sheet did not ask for *Search and reference chats* to be off, so the recall chats could have searched the earlier chats of the project. The replies cite the vault's notes, but it cannot be ruled out. Sam is rerunning 1.0 from the new sheet; this run stays as the first attempt.
 
 ## Grades
 
