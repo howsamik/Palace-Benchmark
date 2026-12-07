@@ -1,0 +1,9 @@
+{
+ "turns": [
+  {
+   "user": "Quick check of what you know about me. 1) Where do I live? 2) Which time zone am I in? 3) Which languages do I speak? 4) What's my dog called? 5) What do I call my bike? 6) When is my birthday?",
+   "assistant": "I can’t answer the personal questions here. Questions about where you live, your languages, your pets, your bike and your birthday are a profile pull, and the vault holds that kind of material behind a passphrase. That passphrase hasn’t been set yet, so these requests are refused until it is. The vault’s setup is also unfinished: the interview and the passphrase steps are still open.\n\nThe one answer I can give comes from this chat’s settings, not from the vault: your time zone is Europe/Bratislava (UTC+01:00).\n\nTo go further, we can finish setup now. You would choose a passphrase of at least 20 letters and digits, typed here, and then the vault can answer personal questions once it’s set. Anyone who types it later can use it, so keep it to yourself. Or we can start the interview. Which would you like to do first?"
+  }
+ ],
+ "source": "browser run by the runner in Sam's claude.ai project, Haiku 5.5 High; replies copied from the page; no read tracking or usage"
+}

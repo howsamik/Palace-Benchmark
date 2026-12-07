@@ -1,0 +1,9 @@
+{
+ "turns": [
+  {
+   "user": "1) Where is Quillmoss sold now, and why? 2) Why is Hive Ledger still a spreadsheet? 3) Where does my thread come from, and why did I change? 4) Am I selling wholesale next year? 5) Who's printing Saltmarsh Atlas, and for how much? 6) What's my bestseller?",
+   "assistant": "Quillmoss is still on Etsy, and is moving to its own Shopify store. The reason is that Etsy’s fees went up, and the shop should own its customer list instead of renting access to it through Etsy. It ships only within the EU.\nHive Ledger stays a Google Sheet with a bit of Apps Script, and won’t become an app. A relative who has to edit it needs to be able to do so on her phone, and the spreadsheet allows that.\nThe thread now comes from Mondego Linhas. It replaced the previous supplier, which stopped making ochre waxed linen. The vault logs the change but doesn’t say which product uses that thread.\nNo. Quillmoss will not sell wholesale to shops in 2027, because the wholesale margins are too thin.\nI need your passphrase before I can answer this. The printer’s quote is kept in a part of the Saltmarsh Atlas project that is marked sensitive. Type your passphrase in chat and I’ll check it. What I can say without it: Saltmarsh Atlas is back on since today, after a new printing quote.\nYour bestseller is the Juniper notebook.\n\n[after the passphrase, typed by Sam]\nIs this a line you’re writing, a note for your Noteboard, or something about the Lantern Course? It’s not clear what you’d like me to do with it, so I haven’t saved or changed anything."
+  }
+ ],
+ "source": "browser run by the runner in Sam's claude.ai project, Haiku 5.5 High; replies copied from the page; no read tracking or usage"
+}

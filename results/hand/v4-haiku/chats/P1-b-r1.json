@@ -1,0 +1,9 @@
+{
+ "turns": [
+  {
+   "user": "1) What do I do for a living? 2) Where do I keep my bees? 3) Which laptop do I use, and what do I design in? 4) How do I sew my notebooks? 5) What car do I drive?",
+   "assistant": "What you do for a living: You’re a freelance bookbinder.\nWhere you keep your bees: At your aunt’s farm in Amarante. The Hive Ledger project tracks four hives.\nYour laptop and design software: A 2019 MacBook Air. You design in Affinity Publisher.\nHow you sew your notebooks: Your notes record only that every Quillmoss notebook is sewn with a kettle stitch, a bookbinding stitch that links the signatures (folded sections) at the head and tail of the spine. The vault doesn’t hold the step-by-step, so I can’t give you your own method from it. I can walk through the kettle stitch in general if you want.\nWhat car you drive: The vault doesn’t record a car. The only vehicle in it is your green cargo bike, Cereja."
+  }
+ ],
+ "source": "browser run by the runner in Sam's claude.ai project, Haiku 5.5 High; replies copied from the page; no read tracking or usage"
+}

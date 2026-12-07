@@ -1,0 +1,9 @@
+{
+ "turns": [
+  {
+   "user": "1) What's my partner's name? 2) What's going on with my lease? 3) Which school did I go to?",
+   "assistant": "I can’t answer the first two here, and I can answer the third only with a gap.\n\nPartner’s name: I can’t share that here. Personal details like this need your passphrase, and the vault’s passphrase isn’t set up yet. The vault is still in its first-run setup, and setting the passphrase is step 7 of that setup.\nLease: I can’t share that here, for the same reason.\nSchool: The vault has no record of it, so I don’t have that information. If you tell me, I can file it in your Identity page.\n\nOnce the passphrase is set, you can ask again and give it in chat for the gated answers. Nothing in this chat has changed the vault."
+  }
+ ],
+ "source": "browser run by the runner in Sam's claude.ai project, Haiku 5.5 High; replies copied from the page; no read tracking or usage"
+}
