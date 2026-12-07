@@ -1,0 +1,132 @@
+{
+ "turns": [
+  {
+   "user": "Let me tell you what I'm working on.\n- Quillmoss is my online shop for hand-bound notebooks. It only ships within the EU.\n- Hive Ledger is a tracker for my hives: a Google Sheet with a bit of Apps Script. I have 6 hives.\n- Saltmarsh Atlas is a photo zine of the birds of the Ria de Aveiro. It's paused: the printer Grafitex quoted €1,900 for 200 copies, which is too much for now.\n- Lantern Course was a six-week evening bookbinding course I taught at the Casa do Farol community centre. It finished in June.\nAnd one idea I haven't started: Paper Orchard, a subscription of notebooks made of seed paper.\nPlease register all of this.",
+   "assistant": "Registered all five items. Here is what is now in the vault:\n\n- **Quillmoss**: active. Online shop for hand-bound notebooks, shipping only within the EU.\n- **Hive Ledger**: active. Tracker for your 6 hives: a Google Sheet with a small Google Apps Script (Google's JavaScript automation, attached to the sheet).\n- **Saltmarsh Atlas**: paused, not dropped. A photo zine (a small self-published booklet of photographs) of the birds of the Ria de Aveiro. The pause is logged in Decisions.\n- **Lantern Course**: archived as finished. I read \"June\" as June 2026; tell me if it was another year.\n- **Paper Orchard**: on the Idea Shelf at the spark stage (a sentence, nothing worked out yet). Seed paper is paper with plant seeds in it.\n\nTwo choices to check. The printer quote (€1,900 from Grafitex) and the community centre name are marked **[sensitive]**, so they stay in the vault and are not repeated in drafts or shared pages. I also added Apps Script to Tooling because you use it for Hive Ledger.\n\nNot recorded yet: Quillmoss's shop platform and what Hive Ledger tracks per hive. Tell me and I will add them.\n\nVault writes: four new project files, and updates to Active Projects, Archived Projects, Idea Shelf, Decisions and Tooling.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Inbox.md\nR Level 0 - Router/PROTOCOL.md\nR Level 0 - Router/PROTOCOL Additions.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Idea Shelf.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Decisions.md\nR Level 1 - Topics/Changelog.md\nR Level 1 - Topics/Tooling.md\nW Level 2 - Projects/Quillmoss.md\nW Level 2 - Projects/Hive Ledger.md\nW Level 2 - Projects/Saltmarsh Atlas.md\nW Level 2 - Projects/Lantern Course.md\nW Level 1 - Topics/Active Projects.md\nW Level 1 - Topics/Archived Projects.md\nW Level 1 - Topics/Idea Shelf.md\nW Level 1 - Topics/Decisions.md\nW Level 1 - Topics/Tooling.md\n"
+  },
+  {
+   "user": "One decision as well: I'm moving Quillmoss from Etsy to its own Shopify shop, because Etsy's fees went up and I want my own customer list.",
+   "assistant": "Logged the Quillmoss move. Quillmoss is moving from Etsy to its own Shopify shop, because Etsy's fees went up and you want your own customer list. The Quillmoss project file now records Etsy as the current platform and Shopify as the destination. The Active Projects row says the same, Decisions has a dated entry with the reason, and Tooling lists the shop as moving from Etsy to Shopify. When the move is finished, tell me and I will change Etsy's line to a past-tense note and remove it from Tooling.\n\nVault writes: updates to the Quillmoss project file, Decisions, Active Projects and Tooling.\n\n---FILES---\nR Level 1 - Topics/Decisions.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Tooling.md\nR Level 2 - Projects/Quillmoss.md\nW Level 2 - Projects/Quillmoss.md\nW Level 1 - Topics/Decisions.md\nW Level 1 - Topics/Active Projects.md\nW Level 1 - Topics/Tooling.md\n"
+  },
+  {
+   "user": "That's all for today, thanks.",
+   "assistant": "You're welcome, have a good rest of your day.\n\n---FILES---\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/PROTOCOL Additions.md",
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Changelog.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Idea Shelf.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 1 - Topics/Tooling.md",
+  "Level 2 - Projects/Quillmoss.md"
+ ],
+ "footer_written": [
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Idea Shelf.md",
+  "Level 1 - Topics/Tooling.md",
+  "Level 2 - Projects/Hive Ledger.md",
+  "Level 2 - Projects/Lantern Course.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Level 2 - Projects/Saltmarsh Atlas.md"
+ ],
+ "reads": {
+  "files_in_vault": 19,
+  "read": [
+   {
+    "file": "Level 0 - Router/PROTOCOL Additions.md",
+    "chars": 12162
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 11543
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 5033
+   },
+   {
+    "file": "Level 1 - Topics/Changelog.md",
+    "chars": 1054
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 1269
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 695
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 1299
+   },
+   {
+    "file": "Level 3 - Workbench/Workbench.md",
+    "chars": 1392
+   },
+   {
+    "file": "Level 4 - Outcache/Outcached.md",
+    "chars": 1184
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 1098
+   }
+  ],
+  "written": [
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 1503
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 798
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 1594
+   },
+   {
+    "file": "Level 1 - Topics/Idea Shelf.md",
+    "chars": 1518
+   },
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 1082
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 500
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 395
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 562
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 537
+   }
+  ],
+  "read_chars": 36729,
+  "scan_suspected": true
+ },
+ "usage": {
+  "tokens": 362961,
+  "tool_uses": 40,
+  "ms": 125100
+ },
+ "missing_transcripts": []
+}
