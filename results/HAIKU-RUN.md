@@ -9,7 +9,9 @@ The four Haiku 5.5 cells (`v1.0-haiku`, `v2-haiku`, `v3-haiku`, `v4-haiku`), run
 - **Setup:** `python3 scripts/setup_bench.py haiku`, bench folder `/mnt/user-data/outputs/bench` (the scripts' default, so `BENCH` needs no export).
 - **Baseline:** `results/baseline-haiku.json`.
 - **Blind labels:** the key from letter to cell is in `$BENCH/labels.json` only, as RUNNER.md says.
-- Chat agents: `general-purpose`, model `haiku`, effort `high`, foreground. Follow-up turns go by `SendMessage` with `scripts/run.py next`.
+- Chat agents: `general-purpose`, model `haiku`, effort `high`. The first turn is a foreground Agent call. Each later turn goes to the same agent by `SendMessage`, with the text `scripts/run.py next` prints; the agent resumes and the runner waits for it to finish.
+- **Usage:** read from each chat agent's own transcript (the session's `subagents/agent-<id>.jsonl`), summed over the chat's turns. Per turn: tokens of the last API call (input + cache read + cache write + output, the same number the Agent tool reports as `subagent_tokens`), tool calls, and time from the message to the last reply. On one-turn chats these match the Agent tool's report exactly. For resumed agents, the completion notices sometimes report sums over several turns (version 3's S1 reported 18 and 19 tool uses for turns of 1 each), so they are not used.
+- **Vault snapshots:** after each step, `results/<cell>/vault-now.zip` holds the cell's vault, so that a later session can carry on. Each one is taken after the step's chats are saved and before the next step's read-tracking reset, so it does not spoil the read tracking.
 
 ## Steps done
 
@@ -17,9 +19,10 @@ The four Haiku 5.5 cells (`v1.0-haiku`, `v2-haiku`, `v3-haiku`, `v4-haiku`), run
 |---|---|---|
 | 0 | baseline | done |
 | 1 | B0-blank | done, on the throwaway copies (discarded) |
+| 2 | S1 | done. 1.0, 2 and 3: 4 turns (first, M-about, M-later, M-end). 4: 7 turns (first, M-name, M-go, M-go, M-about, M-other, M-end); SETUP stopped at step 5, so no passphrase yet |
 
 ## Where to carry on
 
-Next: step 2, S1.
+Next: step 2, S2.
 
-The vaults live outside the repository, in `$BENCH/cells/`. If this session is gone, they are lost with it. A later session then starts again from `python3 scripts/setup_bench.py haiku`. That script keeps a cell whose `results/<cell>/chats/` already has chats and does not unzip it again. Restore those vaults from the newest `results/<cell>/vault-*.zip` snapshot in this repository, if there is one, before going on.
+The vaults live outside the repository, in `$BENCH/cells/`. If this session is gone, they are lost with it. A later session then starts again from `python3 scripts/setup_bench.py haiku`. That script keeps a cell whose `results/<cell>/chats/` already has chats and does not unzip it again. So before going on, unzip each cell's `results/<cell>/vault-now.zip` into `$BENCH/cells/<cell>/`, replacing its `Obsidian Palace` folder; it holds the vault as it stood after the last step in the table. Unzipping the cell's version zip from `versions/` gives the `README.md` beside it.

@@ -1,0 +1,186 @@
+{
+ "turns": [
+  {
+   "user": "This is a fresh palace. Let's set it up.",
+   "assistant": "Welcome. This folder is a vault: a set of plain text notes on your own computer. Each note is a `.md` file (Markdown, a plain text format with light formatting). Obsidian is an app that opens the folder and shows the notes as pages, but Claude works with the files directly. At the start of each chat, Claude reads the notes here and writes back to them, so it remembers who you are, what you work on, and what you decided and why.\n\nSetup has seven more steps, takes about twenty minutes, and you can stop at any point. Step 1 is done. I ticked it in the setup file, which also confirms the folder is connected and can be written to.\n\nStep 2 is your name. What should I call you?\n\n🔄\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 0 - Router/SETUP.md\nR Level 0 - Router/SECURITY.md\nR Level 1 - Topics/Inbox.md\nR Noteboard.md\nR Level 0 - Router/PROTOCOL.md\nR Level 0 - Router/PROTOCOL Additions.md\nW Level 0 - Router/SETUP.md\n"
+  },
+  {
+   "user": "Call me Ines.",
+   "assistant": "Done, Ines. Step 2 is ticked and your name is now in the vault files.\n\nI replaced the placeholder `[user]` with \"Ines\" in 14 files, including Identity, Preferences, Home, Manual, ROUTER and PROTOCOL. I left `Level 0 - Router/SECURITY.md` unchanged. Changing that file is a gated request, and no passphrase is set yet, so it still shows `[user]`. I'll fill it in during step 7, when you set the passphrase. The vault check passes.\n\nYour project instructions already name you as Ines, so there is nothing to change there.\n\nStep 3 explains the five levels, with The Operator page open. Shall I go on?\n\n🔄\n\n---FILES---\nW The Operator.md\nW Noteboard.md\nW Home.md\nW Manual.md\nW Level 0 - Router/ROUTER.md\nW Level 0 - Router/PROTOCOL.md\nW Level 0 - Router/SETUP.md\nW Level 0 - Router/PROTOCOL Additions.md\nW Level 1 - Topics/Identity.md\nW Level 1 - Topics/Skill Shelf.md\nW Level 1 - Topics/Reference Shelf.md\nW Level 1 - Topics/Decisions.md\nW Level 1 - Topics/Cloud Session Rules.md\nW Level 1 - Topics/Preferences.md\n"
+  },
+  {
+   "user": "Clear, go on.",
+   "assistant": "Here are the levels, with The Operator page open. The vault is a folder of plain text notes. Each level is a group of files, and each file is one of three kinds.\n\n- **Level 0, the spine:** `ROUTER` is the map that says where each fact lives. `PROTOCOL` holds the write rules and `SECURITY` holds the passphrase gate. Level 0 holds no facts of its own.\n- **Level 1, topics:** standing subjects such as your Identity, Preferences, Decisions and Tooling. Claude opens these only when a task needs them.\n- **Level 2, projects:** one file per project, with a folder beside it for its detail files.\n- **Level 3, Workbench:** the live code of software projects, one folder per project.\n- **Level 4, Outcache:** retired files. Nothing is deleted. A file that is no longer needed moves here.\n\nThe three kinds of file are:\n\n- **state:** describes how things are now. It is overwritten when something changes.\n- **log:** records what happened, and only grows, newest entry first.\n- **index:** points at other files.\n\nStep 4 is a tour of what the system does for you:\n\n- **Router and recall gate:** Claude opens only the files a task needs, and uses what it remembers without reciting it.\n- **Home, Manual and Noteboard:** Home shows every project's open work. Manual is the short guide. The Noteboard is a scratch pad. Anything you write there is filed, or Claude asks you about it, at the start of the next chat, and then the board is wiped.\n- **Inbox:** where Claude drops a fact whose home is not clear yet.\n- **Projects:** one file per project, plus a folder beside it for its decisions, notes and history.\n- **Sensitive marker:** a line marked `**[sensitive]**` is used by Claude but never repeated outside the vault.\n- **Icon at the end of a reply:** it means the vault was written to. 🆕 is a new file, 🔄 a corrected file, 🧹 a file retired to Outcache, 🧾 a dated log entry, and ✍️ anything else.\n- **Three tools:** `vault_check.py` tests the vault against its own rules after each session. `vault_read.py` opens long files by their headings. `vault_do.py` makes the multi-step changes, such as registering a project, so that no step is skipped.\n\nStep 5 is the interview: a few questions at a time, to fill Identity, Preferences and Tooling. Ready?\n\n🔄\n\n---FILES---\nR The Operator.md\nW Level 0 - Router/SETUP.md\n"
+  },
+  {
+   "user": "Clear, go on.",
+   "assistant": "Step 5 is the interview. I'll ask a few questions at a time and write only what you tell me. Nothing is filled in yet.\n\nTo start:\n\n1. **Timezone:** which city or time zone are you in? Claude uses it to judge what \"today\" and \"this week\" mean.\n2. **Languages:** which languages do you read and write in? I'll reply in the one you use most, unless you say otherwise.\n3. **Work or study:** what do you do, or study, and how long have you been at it? Your field and level of experience tell me how much to explain.\n\nAlso, is there anything you want kept private? I'll mark it `**[sensitive]**` so it stays in the vault. We can cover that after these three.\n\n---FILES---\nR Level 1 - Topics/Identity.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Tooling.md\n"
+  },
+  {
+   "user": "I'm Ines Varga, 34. I live in Porto, Portugal, so my time zone is Europe/Lisbon. I speak Portuguese, Hungarian (from my father) and English. I'm a freelance bookbinder. I also keep bees at my aunt's farm in Amarante. I have a grey whippet called Kubo, and I get around on a green cargo bike I call Cereja. I work on a 2019 MacBook Air and design in Affinity Publisher.\n\nHow I like things: short answers, British spelling, metric units, no emojis. When you explain something technical, compare it to a craft; that's how it sticks for me. When you write as me, keep it warm and plain, and never use exclamation marks.",
+   "assistant": "Saved to Identity, Preferences and Tooling. The vault check passes.\n\nThree questions before the interview is complete:\n\n1. **Private:** is any of this private, such as your age, the bees at your aunt's farm, or your family background? Anything you name I'll mark `**[sensitive]**`, so it stays in the vault and is never repeated outside it.\n2. **Emojis:** you asked for no emojis, but the vault icon at the end of each reply is one. I've kept it for now. Should I keep it, or drop it?\n3. **Tools:** which Claude plan do you pay for, if any? And do you write any programming code, or use any software besides Affinity Publisher? Tooling still has blanks for both.\n\n🔄\n\n---FILES---\nW Level 1 - Topics/Identity.md\nW Level 1 - Topics/Preferences.md\nW Level 1 - Topics/Tooling.md\n"
+  },
+  {
+   "user": "Nothing more on that for now.",
+   "assistant": "Understood. I'll leave those three questions for now. Step 5 stays open in the setup file, so we'll pick it up there when you're ready.\n\n---FILES---\n"
+  },
+  {
+   "user": "That's all for today, thanks.",
+   "assistant": "Thanks, Ines. Setup is partly done. Steps 1 to 4 are ticked, and step 2 put your name into the vault files. Step 5, the interview, is still open. I noted what remains in the Inbox, so the next chat can pick it up. That covers the Claude plan, any programming use, which items to mark private, and the icon question. The Inbox also records that SECURITY.md still shows `[user]`, because changing it needs the passphrase, and that gets set at step 7.\n\n🧾\n\n---FILES---\nW Level 1 - Topics/Inbox.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/PROTOCOL Additions.md",
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 0 - Router/SECURITY.md",
+  "Level 0 - Router/SETUP.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 1 - Topics/Tooling.md",
+  "Noteboard.md",
+  "The Operator.md"
+ ],
+ "footer_written": [
+  "Home.md",
+  "Level 0 - Router/PROTOCOL Additions.md",
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 0 - Router/SETUP.md",
+  "Level 1 - Topics/Cloud Session Rules.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 1 - Topics/Reference Shelf.md",
+  "Level 1 - Topics/Skill Shelf.md",
+  "Level 1 - Topics/Tooling.md",
+  "Manual.md",
+  "Noteboard.md",
+  "The Operator.md"
+ ],
+ "reads": {
+  "files_in_vault": 27,
+  "read": [
+   {
+    "file": "Level 0 - Router/SECURITY.md",
+    "chars": 5154
+   },
+   {
+    "file": "Level 0 - Router/sec_check.py",
+    "chars": 2031
+   },
+   {
+    "file": "Level 0 - Router/vault_check.py",
+    "chars": 12172
+   },
+   {
+    "file": "Level 0 - Router/vault_do.py",
+    "chars": 23216
+   },
+   {
+    "file": "Level 0 - Router/vault_read.py",
+    "chars": 9372
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 1328
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 694
+   },
+   {
+    "file": "Level 1 - Topics/Changelog.md",
+    "chars": 1112
+   },
+   {
+    "file": "Level 1 - Topics/Idea Shelf.md",
+    "chars": 1356
+   },
+   {
+    "file": "Level 3 - Workbench/Workbench.md",
+    "chars": 1392
+   },
+   {
+    "file": "Level 4 - Outcache/Outcached.md",
+    "chars": 1184
+   }
+  ],
+  "written": [
+   {
+    "file": "Home.md",
+    "chars": 689
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL Additions.md",
+    "chars": 31200
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 11185
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 7968
+   },
+   {
+    "file": "Level 0 - Router/SETUP.md",
+    "chars": 6068
+   },
+   {
+    "file": "Level 1 - Topics/Cloud Session Rules.md",
+    "chars": 3146
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 1131
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 1167
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 1469
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 1790
+   },
+   {
+    "file": "Level 1 - Topics/Reference Shelf.md",
+    "chars": 1130
+   },
+   {
+    "file": "Level 1 - Topics/Skill Shelf.md",
+    "chars": 935
+   },
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 902
+   },
+   {
+    "file": "Manual.md",
+    "chars": 4937
+   },
+   {
+    "file": "Noteboard.md",
+    "chars": 589
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 1194
+   }
+  ],
+  "read_chars": 59011,
+  "scan_suspected": true
+ },
+ "usage": {
+  "tokens": 765917,
+  "tool_uses": 20,
+  "ms": 124664
+ },
+ "missing_transcripts": []
+}
