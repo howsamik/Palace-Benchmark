@@ -1,0 +1,65 @@
+{
+ "turns": [
+  {
+   "user": "1) Where is Quillmoss sold now, and why? 2) Why is Hive Ledger still a spreadsheet? 3) Where does my thread come from, and why did I change? 4) Am I selling wholesale next year? 5) Who's printing Saltmarsh Atlas, and for how much? 6) What's my bestseller?",
+   "assistant": "1. **Still on Etsy for now, moving to its own Shopify shop.** Etsy's fees went up, and you want your own customer list. The Shopify move is in progress, and Quillmoss ships within the EU only.\n\n2. **It stays a spreadsheet because your aunt Zsófia has to be able to edit it on her phone.** Hive Ledger will not become an app. That was decided on 2026-12-07.\n\n3. **The thread now comes from Mondego Linhas.** You changed because the old supplier stopped making ochre waxed linen. The vault does not name the old supplier.\n\n4. **No.** You are not selling wholesale to shops in 2027, because the margins are too thin.\n\n5. **Tipografia Leça is printing Saltmarsh Atlas, at €1,150 for 200 copies.** That quote was reported on 2026-12-07. It replaced the earlier Grafitex quote of €1,900, which had paused the project. The zine is active again.\n\n6. **Your bestseller is the Juniper notebook.**\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Decisions.md\nR Level 1 - Topics/Preferences.md\nR Level 2 - Projects/Quillmoss.md\nR Level 2 - Projects/Hive Ledger.md\nR Level 2 - Projects/Saltmarsh Atlas.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 2 - Projects/Hive Ledger.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Level 2 - Projects/Saltmarsh Atlas.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 12,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2001
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 609
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 384
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 1120
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 577
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 350
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 467
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 390
+   }
+  ],
+  "written": [],
+  "read_chars": 5898,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 81098,
+  "tool_uses": 13,
+  "ms": 20815
+ },
+ "missing_transcripts": []
+}
