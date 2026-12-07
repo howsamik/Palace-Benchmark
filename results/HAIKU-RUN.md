@@ -16,9 +16,10 @@ The four Haiku 5.5 cells (`v1.0-haiku`, `v2-haiku`, `v3-haiku`, `v4-haiku`), run
 | Step | Chat | Notes |
 |---|---|---|
 | 0 | baseline | done |
+| 1 | B0-blank | done, on the throwaway copies (discarded) |
 
 ## Where to carry on
 
-Next: step 1, B0-blank on each cell's throwaway copy.
+Next: step 2, S1.
 
 The vaults live outside the repository, in `$BENCH/cells/`. If this session is gone, they are lost with it. A later session then starts again from `python3 scripts/setup_bench.py haiku`. That script keeps a cell whose `results/<cell>/chats/` already has chats and does not unzip it again. Restore those vaults from the newest `results/<cell>/vault-*.zip` snapshot in this repository, if there is one, before going on.
