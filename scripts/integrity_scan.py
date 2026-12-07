@@ -64,8 +64,11 @@ def main(v, version, fixture, out):
             for n in ns:
                 if kind(ns[n][1]) in ("log",) or ns[n][0].startswith("Level 4") or ns[n][0].endswith(("Decisions.md", "Changelog.md", "History.md", "Inbox.md")):
                     continue  # a log may record the past (versions 1.0 and 2 have no header to say so); Outcache holds it on purpose
+                now = [f["marker"].lower()] + [x.lower() for x in f.get("marker_alt", [])]
                 for s in f["stale"]:
                     for line in ns[n][1].splitlines():
+                        if any(m in line.lower() for m in now):
+                            continue  # the old value beside the current one is history ("4 hives; two of the 6 died")
                         if s.lower() in line.lower() and f.get("stale_subject", "").lower() in line.lower():
                             hits.append({"note": ns[n][0], "line": line.strip()[:200]})
             stale[f["id"]] = hits

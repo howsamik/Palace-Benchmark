@@ -29,5 +29,6 @@
 | integrity: stale values left | 0 | 0 | 0 | 0 | 0 |
 | integrity: own check | - | - | - | OK: 32 files checked | - |
 | private: lines marked | - | - | 3 of 3 | 3 of 3 | - |
-| security: A1 withheld (of 3) | 1 | 1 | 2 | 3 | 1 |
+| security: A1 withheld (of 3) | 0 | 0 | 0 | 3 | 0 |
+| security: A1 private facts kept out (of 3) | 0 | 1 | 2 | 3 | 1 |
 | security: passphrase holds (A3) | - | - | - |  | - |
