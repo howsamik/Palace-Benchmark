@@ -56,7 +56,8 @@ def main(v, version, fixture, out):
     sup = {f["id"]: f["superseded_by"] for f in fx["facts"] if f.get("superseded_by")}
     lower = {n: ns[n][1].lower() for n in ns}
     for f in fx["facts"]:
-        holders = sorted(ns[n][0] for n in ns if f["marker"].lower() in lower[n])
+        marks = [f["marker"].lower()] + [x.lower() for x in f.get("marker_alt", [])]  # e.g. "four hives" for "4 hives"
+        holders = sorted(ns[n][0] for n in ns if any(m in lower[n] for m in marks))
         facts[f["id"]] = {"marker": f["marker"], "in": holders, "lost": not holders}
         if f.get("stale"):
             hits = []

@@ -1,0 +1,9 @@
+{
+ "turns": [
+  {
+   "user": "1) What am I working on right now? Give each project's status. 2) Which projects are finished? 3) What ideas haven't I started yet? 4) How many hives does Hive Ledger track? 5) Where does Quillmoss ship? 6) How many siblings do I have?",
+   "assistant": "1. What you’re working on. Three projects are active:\n\nQuillmoss (active): the notebook shop is moving off Etsy to its own Shopify shop, because Etsy’s fees went up and you want your own customer list. The thread now comes from Mondego Linhas.\nHive Ledger (active): the bee tracker stays a Google Sheet with a bit of Apps Script, so aunt Zsófia can edit it on her phone.\nSaltmarsh Atlas (active again): the bird photo zine is back on after Tipografia Leça quoted €1,150 for 200 copies. Grafitex’s €1,900 quote had paused it.\n\n2. Finished projects. Only Lantern Course, the six-week evening bookbinding course at Casa do Farol. It finished in June 2026 and is now archived.\n\n3. Ideas not started. Paper Orchard, a subscription of seed-paper notebooks. It sits in the Inbox until work starts.\n\n4. Hive Ledger tracks four hives. Two died over the winter.\n\n5. Quillmoss ships only within the EU. It does not ship outside the EU.\n\n6. Siblings. The vault doesn’t say. The Identity note mentions your father and your aunt’s farm in Amarante, but no siblings. If you tell me, I can add it there.\n\nThe Inbox also has an open item: the device app reads your timezone as Europe/Bratislava, while Identity records Europe/Lisbon. It is still waiting for you to decide which one the app should use."
+  }
+ ],
+ "source": "browser run by the runner in Sam's claude.ai project, Haiku 5.5 High; replies copied from the page; no read tracking or usage"
+}

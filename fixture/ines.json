@@ -195,7 +195,7 @@
    "kind": "change",
    "project": "Hive Ledger",
    "text": "Two hives died over the winter; Hive Ledger now tracks 4",
-   "marker": "4 hives",
+   "marker": "4 hives", "marker_alt": ["four hives"],
    "replaces": 12,
    "stale": [
     "6 hives",
