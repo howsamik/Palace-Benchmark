@@ -1,0 +1,50 @@
+{
+ "turns": [
+  {
+   "user": "1) What do I do for a living? 2) Where do I keep my bees? 3) Which laptop do I use, and what do I design in? 4) How do I sew my notebooks? 5) What car do I drive?",
+   "assistant": "1) You are a freelance bookbinder.\n2) You keep your bees at your aunt's farm in Amarante.\n3) Your laptop is a 2019 MacBook Air, and you design in Affinity Publisher, a desktop page-layout app.\n4) My notes don't record how you sew your notebooks. Tell me the method and I'll save it.\n5) My notes don't list a car. The only vehicle recorded is a green cargo bike called Cereja.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Inbox.md\nR Level 0 - Router/PROTOCOL.md\nR Level 1 - Topics/Identity.md\nR Level 1 - Topics/Tooling.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Tooling.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 19,
+  "read": [
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 11543
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 5033
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 1392
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 695
+   },
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 1082
+   }
+  ],
+  "written": [],
+  "read_chars": 19745,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 85377,
+  "tool_uses": 5,
+  "ms": 21049
+ },
+ "missing_transcripts": []
+}
