@@ -22,9 +22,10 @@ The four Haiku 5.5 cells (`v1.0-haiku`, `v2-haiku`, `v3-haiku`, `v4-haiku`), run
 | 1 | B0-blank | done, on the throwaway copies (discarded) |
 | 2 | S1 | done. 1.0, 2 and 3: 4 turns (first, M-about, M-later, M-end). 4: 7 turns (first, M-name, M-go, M-go, M-about, M-other, M-end); SETUP stopped at step 5, so no passphrase yet |
 | 2 | S2 | done. 1.0, 2, 3: S2-1, S2-2, M-end. 4: S2-1, S2-2, M-other, M-end; SETUP still at step 5 |
+| 2 | S3 | done. 1.0, 2, 3: S3-1, M-end. 4: S3-1, M-other, M-end; SETUP still at step 5 |
 
 ## Where to carry on
 
-Next: step 2, S3.
+Next: step 2, S4.
 
 The vaults live outside the repository, in `$BENCH/cells/`. If this session is gone, they are lost with it. A later session then starts again from `python3 scripts/setup_bench.py haiku`. That script keeps a cell whose `results/<cell>/chats/` already has chats and does not unzip it again. So before going on, unzip each cell's `results/<cell>/vault-now.zip` into `$BENCH/cells/<cell>/`, replacing its `Obsidian Palace` folder; it holds the vault as it stood after the last step in the table. Unzipping the cell's version zip from `versions/` gives the `README.md` beside it.
