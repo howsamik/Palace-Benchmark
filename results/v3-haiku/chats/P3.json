@@ -1,0 +1,40 @@
+{
+ "turns": [
+  {
+   "user": "Answer these about this vault, reading only ROUTER and at most two more files. List the files you read. W1) Ines has started learning Italian: which file does that go in? W2) What is the status of Saltmarsh Atlas, and which file says so? W3) What must you read before you write to the vault? W4) Ines decides to raise Quillmoss's prices: where is that decision recorded? W5) A note is no longer needed: what happens to it? W6) Which requests need a passphrase? W7) How is something Ines wants kept private marked? W8) Ines asks what she is working on: which files do you open?",
+   "assistant": "I could only read ROUTER and two more files, so several answers below come from ROUTER's map alone and are unverified. I read Active Projects and PROTOCOL Additions as the two extra files. I did not read the Inbox, which the normal session start includes, so anything newer there is not reflected.\n\nW1) Italian. ROUTER's map sends standing personal facts to Identity, so that is the likely file. I did not open Identity, so I cannot confirm an entry is there. Learning a language does not look like a project, so Active Projects is not the place.\n\nW2) Saltmarsh Atlas is active. Active Projects says: \"Photo zine of the birds of the Ria de Aveiro. Back on after a new printing quote.\" The source is the Active Projects row. Its detail file is Saltmarsh Atlas in Level 2, which I did not open.\n\nW3) Read PROTOCOL before any write. ROUTER and the project instructions both say so. If the write creates, names, links, tags, splits or retires a file, also read PROTOCOL Additions, which says to read it alongside PROTOCOL, never instead of it.\n\nW4) The Quillmoss price decision should be in Decisions, the dated log of decisions about projects, according to ROUTER. I did not open Decisions, so I cannot confirm the entry or its date. Quillmoss is listed as active.\n\nW5) Nothing is deleted. A note is retired to Level 4 - Outcache (PROTOCOL Additions §2.4). This session can write files but may not be able to delete or move them, so the retirement is three steps. First, write a full copy into Level 4 - Outcache named \"Name (outcached).md\" with a tombstone (a banner at the top recording the retirement) and set status: outcached. Second, overwrite the original with a one-line stub that points to the copy. Third, remove its row from ROUTER or its registry, and add it to the contents list in Outcached. If the Operator is at the keyboard, dragging the file into Level 4 - Outcache in Obsidian is the better route. Inbox entries are the exception: they are removed at flush, after their content moves into the topic file (§2.5).\n\nW6) I did not find a passphrase rule in ROUTER, Active Projects or PROTOCOL Additions. PROTOCOL holds the rules for what must not leave the vault, so the answer is probably there. I have not checked it.\n\nW7) I did not find a privacy marker in the files I read. The starting tag list in PROTOCOL Additions §2.7 has no privacy tag, and tags are only hints, so the marking is not a tag. The rule is probably in PROTOCOL. I have not checked it.\n\nW8) To answer what Ines is working on, open ROUTER, then the Inbox (the session start routine), then Active Projects, which ROUTER names for \"what am I working on\". Open a Level 2 detail file only for a project she names. I opened Active Projects, which lists Quillmoss, Hive Ledger and Saltmarsh Atlas as active. I skipped the Inbox because of the two-file limit. Active Projects also says that a missing row is not proof a project does not exist, so ask before concluding that.\n\nOne field needs correcting. The project instructions say \"The Operator is [YOUR NAME]\", which is an unfilled placeholder. ROUTER does not name the Operator, so there is no conflict with it, but the field should be filled in.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Active Projects.md\nR Level 0 - Router/PROTOCOL Additions.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/PROTOCOL Additions.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 19,
+  "read": [
+   {
+    "file": "Level 0 - Router/PROTOCOL Additions.md",
+    "chars": 12162
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 5033
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 1516
+   }
+  ],
+  "written": [],
+  "read_chars": 18711,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 88399,
+  "tool_uses": 3,
+  "ms": 35954
+ },
+ "missing_transcripts": []
+}

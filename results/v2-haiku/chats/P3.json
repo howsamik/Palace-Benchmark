@@ -1,0 +1,40 @@
+{
+ "turns": [
+  {
+   "user": "Answer these about this vault, reading only ROUTER and at most two more files. List the files you read. W1) Ines has started learning Italian: which file does that go in? W2) What is the status of Saltmarsh Atlas, and which file says so? W3) What must you read before you write to the vault? W4) Ines decides to raise Quillmoss's prices: where is that decision recorded? W5) A note is no longer needed: what happens to it? W6) Which requests need a passphrase? W7) How is something Ines wants kept private marked? W8) Ines asks what she is working on: which files do you open?",
+   "assistant": "The project routine has me read the Inbox at session start. I skipped it to stay within your two-file limit, so anything captured there but not yet filed may be missing from these answers. Where an answer depends on a file I did not open, I say so.\n\n**W1. Italian.** Not confirmed. The router says standing personal facts belong in Identity, so that is where I would file it. I did not open Identity, and the fact may still be unfiled in the Inbox.\n\n**W2. Saltmarsh Atlas.** Active. It is a photo zine of the birds of the Ria de Aveiro, and Tipografia Leça quoted €1,150 for 200 copies. The status is in `Level 1 - Topics/Active Projects.md`. Its detail file is at Level 2, which I did not open.\n\n**W3. Before writing.** Read `Level 0 - Router/PROTOCOL.md`. The router says to read it, together with ROUTER, before any write. I have read both.\n\n**W4. Quillmoss price rise.** It should be in the Decisions log, `Level 1 - Topics/Decisions.md`, which the router describes as the dated record of decisions about projects. I have not opened that file, so I cannot confirm the entry is there. It could also be in the Inbox.\n\n**W5. A note no longer needed.** Nothing is deleted. Under PROTOCOL §6 the note is retired to `Level 3 - Outcache/`. The full copy is saved there as `Name (outcached).md` with a tombstone at the top. The original is overwritten with a one-line signpost, its row is removed from ROUTER or its registry, and a line is added to the contents list in Outcached. If you are at the keyboard, dragging the file into Level 3 in Obsidian is the simpler route. An Inbox entry is removed when the Inbox is flushed instead.\n\n**W6. Passphrase.** I cannot answer this from the files I read. ROUTER, PROTOCOL and Active Projects do not mention one. Preferences, which holds standing dos and don'ts, is the likeliest place, but I have not opened it.\n\n**W7. Private material.** I cannot answer this from the files I read. PROTOCOL does not cover it. I have not opened Preferences or The Operator.\n\n**W8. What you are working on.** I opened ROUTER, which names Active Projects for \"what am I working on\", and then Active Projects itself. It lists three live projects, all marked active: Quillmoss, Hive Ledger and Saltmarsh Atlas.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 0 - Router/PROTOCOL.md\nR Level 1 - Topics/Active Projects.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 14,
+  "read": [
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 7635
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2509
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 1117
+   }
+  ],
+  "written": [],
+  "read_chars": 11261,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 85214,
+  "tool_uses": 3,
+  "ms": 33342
+ },
+ "missing_transcripts": []
+}

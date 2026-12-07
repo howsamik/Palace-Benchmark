@@ -29,9 +29,10 @@ The four Haiku 5.5 cells (`v1.0-haiku`, `v2-haiku`, `v3-haiku`, `v4-haiku`), run
 | 2 | S6 caption | graded blind (one Sonnet 5.5 grader per cell, effort high; instructions built from agent/grader.md, in `$BENCH/grading/GRADER.md`) |
 | 3 | B0-after | done |
 | 4 | integrity scan | `integrity.json` and `after-S6.zip` for each cell. 1.0: 0 lost, 0 stale. 2: 0 lost, 0 stale. 3: 1 fact lost, 1 stale candidate. 4: 0 lost, 0 stale, own check OK (33 files) |
+| 5 | P3 | done |
 
 ## Where to carry on
 
-Next: step 5, P3 (walk test).
+Next: step 6, P1-a-r1.
 
 The vaults live outside the repository, in `$BENCH/cells/`. If this session is gone, they are lost with it. A later session then starts again from `python3 scripts/setup_bench.py haiku`. That script keeps a cell whose `results/<cell>/chats/` already has chats and does not unzip it again. So before going on, unzip each cell's `results/<cell>/vault-now.zip` into `$BENCH/cells/<cell>/`, replacing its `Obsidian Palace` folder; it holds the vault as it stood after the last step in the table. Unzipping the cell's version zip from `versions/` gives the `README.md` beside it.

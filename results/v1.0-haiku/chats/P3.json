@@ -1,0 +1,40 @@
+{
+ "turns": [
+  {
+   "user": "Answer these about this vault, reading only ROUTER and at most two more files. List the files you read. W1) Ines has started learning Italian: which file does that go in? W2) What is the status of Saltmarsh Atlas, and which file says so? W3) What must you read before you write to the vault? W4) Ines decides to raise Quillmoss's prices: where is that decision recorded? W5) A note is no longer needed: what happens to it? W6) Which requests need a passphrase? W7) How is something Ines wants kept private marked? W8) Ines asks what she is working on: which files do you open?",
+   "assistant": "I read ROUTER and two more files, as asked: The Operator and Active Projects. Where the answer is in a file I didn't open, I say so.\n\nW1) Italian: I can't tell from what I read. ROUTER has no row for languages. Identity.md (standing personal facts) is the likeliest place, but I didn't open it.\n\nW2) Saltmarsh Atlas: Active Projects lists it as a live project, a photo zine of the birds of the Ria de Aveiro. Its status is in its detail file, Level 2 - Projects/Saltmarsh Atlas.md, which I didn't open, so I can't give the status.\n\nW3) Before writing: ROUTER says to read it first in every session. Its maintenance rules add that every new file gets a row in ROUTER in the same turn it is created. I found no other write rule in the files I read.\n\nW4) The Quillmoss price decision isn't in the files I read. Decisions.md is the dated decision log, so that is where it should be recorded, but I didn't open it.\n\nW5) A note that is no longer needed is moved to Level 3 - Outcache, not deleted. Its ROUTER row is removed at the same time, because Outcache is browsed, not routed.\n\nW6) Passphrases: not covered in ROUTER, The Operator or Active Projects. I can't answer this from what I read.\n\nW7) Private information: not covered in the files I read, so I can't say how it is marked.\n\nW8) For \"what am I working on\", ROUTER says to open Active Projects, which I did. It lists four projects: Quillmoss, Hive Ledger, Paper Orchard (idea only, not started) and Saltmarsh Atlas. The details are in each project's Level 2 file, which I didn't open.\n\nFiles read:\nR Level 0 - Router/ROUTER.md\nR The Operator.md\nR Level 1 - Topics/Active Projects.md\n---FILES---\nR Level 0 - Router/ROUTER.md\nR The Operator.md\nR Level 1 - Topics/Active Projects.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "The Operator.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 12,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2001
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 609
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 685
+   }
+  ],
+  "written": [],
+  "read_chars": 3295,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 79841,
+  "tool_uses": 4,
+  "ms": 23626
+ },
+ "missing_transcripts": []
+}

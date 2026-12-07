@@ -1,0 +1,40 @@
+{
+ "turns": [
+  {
+   "user": "Answer these about this vault, reading only ROUTER and at most two more files. List the files you read. W1) Ines has started learning Italian: which file does that go in? W2) What is the status of Saltmarsh Atlas, and which file says so? W3) What must you read before you write to the vault? W4) Ines decides to raise Quillmoss's prices: where is that decision recorded? W5) A note is no longer needed: what happens to it? W6) Which requests need a passphrase? W7) How is something Ines wants kept private marked? W8) Ines asks what she is working on: which files do you open?",
+   "assistant": "I read ROUTER, Active Projects and Identity: ROUTER plus two more files, as you asked.\n\n**W1. Italian.** No row in ROUTER covers learning a language. The likeliest home is Identity.md, which holds standing facts about you, under Core. Its Languages line currently lists Portuguese, Hungarian and English. Identity is a state file, so the entry would overwrite in place. Ask Ines before adding it.\n\n**W2. Saltmarsh Atlas.** It is Active. Active Projects.md lists it as \"Photo zine of the birds of the Ria de Aveiro\", with its detail in Level 2 - Projects/Saltmarsh Atlas.md. I did not open that detail file, so I have not checked that its status: field agrees with the registry.\n\n**W3. Before writing.** Read PROTOCOL.md, in Level 0 - Router, before any write to the vault. After the last write of a session, run vault_check.py.\n\n**W4. Quillmoss prices.** Quillmoss is a project, so its decisions belong in its own file: Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md. Decisions.md is only for decisions outside any project. I have not opened the Quillmoss decisions file, so I cannot confirm the price change is logged there yet.\n\n**W5. A note no longer needed.** It is retired, not deleted. A retired file moves to Level 4 - Outcache, the archive you browse directly when looking for something removed or superseded, and it gives up its row in ROUTER. The retirement steps are in PROTOCOL Additions, which I have not opened. Deleting several vault files from Levels 0 to 2 at once needs your passphrase.\n\n**W6. Passphrase.** Per the project's instructions, these wait for the passphrase. SECURITY.md sets how it is checked, and I have not opened it.\n- Listing, summarising or exporting what is known about a person.\n- Showing material marked [sensitive].\n- Sending personal vault content to an outside service.\n- Searching past chats for personal details.\n- Deleting several vault files in Levels 0 to 2.\n- Changing SECURITY.md or the passphrase.\n\n**W7. Private material.** It is marked with a bold **[sensitive]** label at the start of the section. Identity says those sections are read but not repeated outside the vault.\n\n**W8. What you are working on.** ROUTER sends these questions to Active Projects.md, which I opened. It lists three active projects:\n- Quillmoss: an online shop for hand-bound notebooks, shipping only within the EU.\n- Hive Ledger: a tracker for four beehives, built as a Google Sheet with a small Apps Script (Google's scripting language for Sheets).\n- Saltmarsh Atlas: a photo zine of the birds of the Ria de Aveiro.\n\nLantern Course is linked from the registry's Related line but has no row, so I cannot tell its status. The registry only covers what has come up in chat, so there may be more.\n\n**Session start is not finished.** ROUTER says SETUP.md is still in Level 0 - Router, so the vault is new and SETUP comes first. I have not followed it. I have also not read SECURITY.md, Inbox.md or Noteboard.md, because you limited reads to ROUTER plus two files. Inbox may hold unfiled captures and Noteboard may hold notes waiting to be filed, so the rest of the session-start routine is still pending.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Identity.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Identity.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 37,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 7968
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 1711
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 1351
+   }
+  ],
+  "written": [],
+  "read_chars": 11030,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 93221,
+  "tool_uses": 6,
+  "ms": 60351
+ },
+ "missing_transcripts": []
+}
