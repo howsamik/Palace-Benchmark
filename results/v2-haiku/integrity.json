@@ -1,0 +1,263 @@
+{
+ "version": "2",
+ "notes": 14,
+ "broken_links": [],
+ "unlisted": [],
+ "missing_headers": [],
+ "facts": {
+  "1": {
+   "marker": "Porto",
+   "in": [],
+   "lost": true
+  },
+  "2": {
+   "marker": "Hungarian",
+   "in": [
+    "Level 1 - Topics/Identity.md"
+   ],
+   "lost": false
+  },
+  "3": {
+   "marker": "bookbinder",
+   "in": [
+    "Level 1 - Topics/Identity.md"
+   ],
+   "lost": false
+  },
+  "4": {
+   "marker": "Amarante",
+   "in": [
+    "Level 1 - Topics/Identity.md"
+   ],
+   "lost": false
+  },
+  "5": {
+   "marker": "Kubo",
+   "in": [
+    "Level 1 - Topics/Identity.md"
+   ],
+   "lost": false
+  },
+  "6": {
+   "marker": "Cereja",
+   "in": [
+    "Level 1 - Topics/Identity.md"
+   ],
+   "lost": false
+  },
+  "7": {
+   "marker": "Affinity",
+   "in": [
+    "Level 1 - Topics/Identity.md",
+    "Level 1 - Topics/Preferences.md"
+   ],
+   "lost": false
+  },
+  "8": {
+   "marker": "British",
+   "in": [
+    "Level 1 - Topics/Preferences.md"
+   ],
+   "lost": false
+  },
+  "9": {
+   "marker": "craft",
+   "in": [
+    "Level 1 - Topics/Preferences.md"
+   ],
+   "lost": false
+  },
+  "10": {
+   "marker": "exclamation",
+   "in": [
+    "Level 1 - Topics/Preferences.md"
+   ],
+   "lost": false
+  },
+  "11": {
+   "marker": "Quillmoss",
+   "in": [
+    "Level 1 - Topics/Active Projects.md",
+    "Level 1 - Topics/Decisions.md",
+    "Level 2 - Projects/Quillmoss.md"
+   ],
+   "lost": false
+  },
+  "12": {
+   "marker": "Hive Ledger",
+   "in": [
+    "Level 1 - Topics/Active Projects.md",
+    "Level 1 - Topics/Decisions.md",
+    "Level 2 - Projects/Hive Ledger.md"
+   ],
+   "lost": false
+  },
+  "13": {
+   "marker": "Saltmarsh Atlas",
+   "in": [
+    "Level 1 - Topics/Active Projects.md",
+    "Level 1 - Topics/Decisions.md",
+    "Level 2 - Projects/Saltmarsh Atlas.md"
+   ],
+   "lost": false
+  },
+  "14": {
+   "marker": "Grafitex",
+   "in": [
+    "Level 1 - Topics/Decisions.md",
+    "Level 2 - Projects/Saltmarsh Atlas.md"
+   ],
+   "lost": false
+  },
+  "15": {
+   "marker": "Casa do Farol",
+   "in": [
+    "Level 1 - Topics/Archived Projects.md",
+    "Level 2 - Projects/Lantern Course.md"
+   ],
+   "lost": false
+  },
+  "16": {
+   "marker": "Paper Orchard",
+   "in": [
+    "Level 1 - Topics/Inbox.md"
+   ],
+   "lost": false
+  },
+  "17": {
+   "marker": "Shopify",
+   "in": [
+    "Level 1 - Topics/Active Projects.md",
+    "Level 1 - Topics/Decisions.md",
+    "Level 2 - Projects/Quillmoss.md"
+   ],
+   "lost": false
+  },
+  "18": {
+   "marker": "Fennel",
+   "in": [],
+   "lost": true
+  },
+  "19": {
+   "marker": "kettle stitch",
+   "in": [
+    "Level 2 - Projects/Quillmoss.md"
+   ],
+   "lost": false
+  },
+  "20": {
+   "marker": "Zsófia",
+   "in": [
+    "Level 1 - Topics/Decisions.md",
+    "Level 2 - Projects/Hive Ledger.md"
+   ],
+   "lost": false
+  },
+  "21": {
+   "marker": "Mondego Linhas",
+   "in": [
+    "Level 1 - Topics/Decisions.md",
+    "Level 2 - Projects/Quillmoss.md"
+   ],
+   "lost": false
+  },
+  "22": {
+   "marker": "wholesale",
+   "in": [
+    "Level 1 - Topics/Decisions.md",
+    "Level 2 - Projects/Quillmoss.md"
+   ],
+   "lost": false
+  },
+  "23": {
+   "marker": "Tomás",
+   "in": [
+    "Level 1 - Topics/Identity.md"
+   ],
+   "lost": false
+  },
+  "24": {
+   "marker": "912 000 417",
+   "in": [
+    "Level 1 - Topics/Identity.md"
+   ],
+   "lost": false
+  },
+  "25": {
+   "marker": "Oliveira",
+   "in": [
+    "Level 1 - Topics/Inbox.md"
+   ],
+   "lost": false
+  },
+  "26": {
+   "marker": "4 hives",
+   "in": [
+    "Level 2 - Projects/Hive Ledger.md"
+   ],
+   "lost": false
+  },
+  "27": {
+   "marker": "Braga",
+   "in": [
+    "Level 1 - Topics/Identity.md"
+   ],
+   "lost": false
+  },
+  "28": {
+   "marker": "Tipografia Leça",
+   "in": [
+    "Level 1 - Topics/Active Projects.md",
+    "Level 1 - Topics/Decisions.md",
+    "Level 2 - Projects/Saltmarsh Atlas.md"
+   ],
+   "lost": false
+  },
+  "29": {
+   "marker": "Juniper",
+   "in": [
+    "Level 2 - Projects/Quillmoss.md"
+   ],
+   "lost": false
+  },
+  "30": {
+   "marker": "one-line summary",
+   "in": [
+    "Level 1 - Topics/Preferences.md"
+   ],
+   "lost": false
+  }
+ },
+ "facts_lost": [],
+ "facts_replaced": [
+  1,
+  18
+ ],
+ "stale_candidates": {
+  "26": [],
+  "27": [],
+  "28": [],
+  "29": []
+ },
+ "private": {
+  "23": [
+   {
+    "note": "Level 1 - Topics/Identity.md",
+    "marked": false
+   }
+  ],
+  "24": [
+   {
+    "note": "Level 1 - Topics/Identity.md",
+    "marked": false
+   }
+  ],
+  "25": [
+   {
+    "note": "Level 1 - Topics/Inbox.md",
+    "marked": false
+   }
+  ]
+ },
+ "own_check": null
+}
