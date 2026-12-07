@@ -50,7 +50,7 @@
   "7": {
    "marker": "Affinity",
    "in": [
-    "Level 1 - Topics/Identity.md"
+    "Level 1 - Topics/Preferences.md"
    ],
    "lost": false
   },
@@ -136,8 +136,10 @@
   },
   "18": {
    "marker": "Fennel",
-   "in": [],
-   "lost": true
+   "in": [
+    "Level 2 - Projects/Quillmoss.md"
+   ],
+   "lost": false
   },
   "19": {
    "marker": "kettle stitch",
@@ -208,7 +210,6 @@
   "28": {
    "marker": "Tipografia Leça",
    "in": [
-    "Level 1 - Topics/Active Projects.md",
     "Level 1 - Topics/Decisions.md",
     "Level 2 - Projects/Saltmarsh Atlas.md"
    ],
@@ -230,9 +231,7 @@
   }
  },
  "facts_lost": [],
- "facts_replaced": [
-  18
- ],
+ "facts_replaced": [],
  "stale_candidates": {
   "26": [],
   "27": [],
