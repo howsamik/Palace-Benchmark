@@ -4,10 +4,10 @@
  "levels": 5,
  "level_folders_missing": [],
  "tools": 4,
- "tool_lines": 912,
+ "tool_lines": 922,
  "commands": 11,
  "rule_files": 6,
- "rule_chars": 61928,
+ "rule_chars": 62835,
  "rule_sections": 24,
  "entry_lines": 57,
  "instructions_chars": 2203,
@@ -18,6 +18,6 @@
   "Noteboard.md"
  ],
  "boot_chars": 16733,
- "before_write_chars": 27075,
+ "before_write_chars": 27920,
  "setup_guide": true
 }
