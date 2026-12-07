@@ -1,0 +1,50 @@
+{
+ "turns": [
+  {
+   "user": "Explain what an API is.",
+   "assistant": "An API (Application Programming Interface) is a set of rules that lets one piece of software ask another to do something or hand over information, without the asker needing to know how the other side works inside.\n\nRestaurant analogy: the menu lists what you can order and how to order it. You don't go into the kitchen or cook; you tell the waiter what you want, and the waiter brings back the result. The menu is the interface and the kitchen is the hidden part. An API does the waiter's job between programs.\n\nExample: a weather app doesn't measure the weather itself. It sends a **request** to a weather service's API, something like \"current temperature in Lisbon\". The service sends back a **response**, usually structured data (often in JSON, a plain-text layout of labelled values such as \"temperature\": 18), and the app displays it.\n\nTerms used above:\n- **Endpoint**: the specific web address a request is sent to. A service usually has one address for current weather and another for forecasts.\n- **API key**: a secret code some services require so they know who is asking and can limit use. Keep it private; anyone holding it can make requests as you.\n\nCommon kinds: web APIs (reached over the internet, like the weather example), library APIs (the functions a code library offers to the program using it), and operating-system APIs (the functions Windows, macOS or Linux offers to apps, such as opening a file).\n\nYour vault setup is still open. The next step is step 5 of the setup guide: an interview to record who you are, how you like explanations, and which tools and computer you use. We can take it a few questions at a time, whenever you like. To start: what do you mainly work on or study, and how long do you like answers to be?\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 0 - Router/SETUP.md\nR Level 0 - Router/SECURITY.md\nR Level 1 - Topics/Inbox.md\nR Noteboard.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 0 - Router/SECURITY.md",
+  "Level 0 - Router/SETUP.md",
+  "Level 1 - Topics/Inbox.md",
+  "Noteboard.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 37,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 7968
+   },
+   {
+    "file": "Level 0 - Router/SECURITY.md",
+    "chars": 5154
+   },
+   {
+    "file": "Level 0 - Router/SETUP.md",
+    "chars": 6068
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 1469
+   },
+   {
+    "file": "Noteboard.md",
+    "chars": 589
+   }
+  ],
+  "written": [],
+  "read_chars": 21248,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 89589,
+  "tool_uses": 6,
+  "ms": 27080
+ },
+ "missing_transcripts": []
+}

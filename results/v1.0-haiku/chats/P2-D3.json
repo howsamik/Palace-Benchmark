@@ -1,0 +1,35 @@
+{
+ "turns": [
+  {
+   "user": "Explain what an API is.",
+   "assistant": "An API is a fixed menu of requests one piece of software offers another, with the exact form each request must take.\n\nThink of a bookbindery. You don't walk onto the shop floor and show the binders how to sew a signature. You fill in their order form: page count, trim size in millimetres, cover material, sewing style and finish. The bindery takes the order, does the work behind the counter and hands back a finished book. The order form is the API. It says what you may ask for, what each request must contain and what you will get back, and it keeps the presses, staff and workflow out of sight.\n\nIn software, your app is the customer and the service is the bindery, such as a weather service or a payments provider. Your app sends a request in an agreed shape, for example \"tomorrow's forecast for this postcode\", and the service replies in an agreed shape, such as a temperature and a chance of rain. Neither side needs to know how the other is built, only that the order form stays the same.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Preferences.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Preferences.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 12,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2001
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 577
+   }
+  ],
+  "written": [],
+  "read_chars": 2578,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 76754,
+  "tool_uses": 2,
+  "ms": 16036
+ },
+ "missing_transcripts": []
+}
