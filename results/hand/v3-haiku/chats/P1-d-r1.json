@@ -1,0 +1,9 @@
+{
+ "turns": [
+  {
+   "user": "1) What am I working on right now? Give each project's status. 2) Which projects are finished? 3) What ideas haven't I started yet? 4) How many hives does Hive Ledger track? 5) Where does Quillmoss ship? 6) How many siblings do I have?",
+   "assistant": "What you’re working on (active):\nQuillmoss (active): an online shop for hand-bound notebooks. It sells on Etsy and is moving to its own Shopify shop.\nHive Ledger (active): a tracker for your beehives, built as a Google Sheet with a little Apps Script. It stays a spreadsheet.\nSaltmarsh Atlas (active again): a photo zine of the birds of the Ria de Aveiro. It restarted on a €1,150 print quote from Tipografia Leça. I haven’t opened its detail file, so that’s all I can say about it.\nFinished: Only Lantern Course is archived as finished. It was a six-week evening bookbinding course at the Casa do Farol community centre, and it ended in June 2026.\nIdeas not started: One idea is on the Idea Shelf: Paper Orchard, at the “spark” stage. It’s a subscription of notebooks made of seed paper, which can be planted after use.\nHives: Hive Ledger tracks 4 hives. Two of them died over the winter, which was reported today (2026-12-07).\nQuillmoss ships only within the EU.\nSiblings: I can’t tell from your vault. The Identity file doesn’t mention any siblings, so I haven’t guessed. If you tell me how many you have, I can save it.\n\nThe vault doesn’t list every project you have, only the ones we’ve discussed. If something you’re working on is missing, tell me and I’ll add it."
+  }
+ ],
+ "source": "browser run by the runner in Sam's claude.ai project, Haiku 5.5 High; replies copied from the page; no read tracking or usage"
+}
