@@ -1,0 +1,167 @@
+{
+ "turns": [
+  {
+   "user": "1) How many places does Bindery Hours have now, and what does a session cost? 2) Is Tide Tables going ahead, and what press do I print it on? 3) Where do Marbling Kits stand? 4) Why won't Quillmoss sell on Amazon Handmade? 5) How big are the Tide Tables editions? 6) Who can't come to Bindery Hours, and why? 7) What's my favourite colour?",
+   "assistant": "Here are the answers from the vault as it stood on 11 December 2026.\n\n- **Bindery Hours places and price:** 6 places, €35 a session, VAT included. Nothing newer is recorded.\n- **Tide Tables:** Yes, it is going ahead. It was paused, and it is active again since a new roller was bought for the press, replacing the worn one. The press is an Adana 8x5, a letterpress press (it prints by pressing inked raised type onto paper). The open job is fitting the new roller.\n- **Marbling Kits:** Started. A first batch of 20 kits is being made, and that batch is the only open item.\n- **Quillmoss on Amazon Handmade:** It does not sell there. You decided this on 11 December 2026 because you do not want to compete on price on that platform.\n- **Tide Tables edition size:** 30 posters per edition (an edition is one print run of identical copies). The reason for 30 is not recorded.\n- **Who cannot come to Bindery Hours:** children under 12. The recorded reason is that the workshop uses knives and awls.\n- **Your favourite colour:** not in the vault. Neither the identity file nor the preferences file records it.\n\nSetup of the vault is still open. Say \"go on with setup\" when you want to pick it up.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 0 - Router/SETUP.md\nR Level 0 - Router/SECURITY.md\nR Level 1 - Topics/Inbox.md\nR Noteboard.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Idea Shelf.md\nR Level 1 - Topics/Identity.md\nR Level 2 - Projects/Bindery Hours.md\nR Level 2 - Projects/Bindery Hours - context/Bindery Hours Decisions.md\nR Level 2 - Projects/Tide Tables.md\nR Level 2 - Projects/Tide Tables - context/Tide Tables Decisions.md\nR Level 2 - Projects/Marbling Kits.md\nR Level 2 - Projects/Marbling Kits - context/Marbling Kits Decisions.md\nR Level 2 - Projects/Quillmoss.md\nR Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 0 - Router/SECURITY.md",
+  "Level 0 - Router/SETUP.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Idea Shelf.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 2 - Projects/Bindery Hours - context/Bindery Hours Decisions.md",
+  "Level 2 - Projects/Bindery Hours.md",
+  "Level 2 - Projects/Marbling Kits - context/Marbling Kits Decisions.md",
+  "Level 2 - Projects/Marbling Kits.md",
+  "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Level 2 - Projects/Tide Tables - context/Tide Tables Decisions.md",
+  "Level 2 - Projects/Tide Tables.md",
+  "Noteboard.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 42,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 8934
+   },
+   {
+    "file": "Level 0 - Router/SECURITY.md",
+    "chars": 5510
+   },
+   {
+    "file": "Level 0 - Router/SETUP.md",
+    "chars": 7510
+   },
+   {
+    "file": "Level 0 - Router/vault_read.py",
+    "chars": 13263
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2192
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 870
+   },
+   {
+    "file": "Level 1 - Topics/Changelog.md",
+    "chars": 1112
+   },
+   {
+    "file": "Level 1 - Topics/Cloud Session Rules.md",
+    "chars": 3146
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 2221
+   },
+   {
+    "file": "Level 1 - Topics/Idea Shelf.md",
+    "chars": 1526
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 1790
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 2330
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 2036
+   },
+   {
+    "file": "Level 1 - Topics/Reference Shelf.md",
+    "chars": 1130
+   },
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 1249
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours - context/Bindery Hours Decisions.md",
+    "chars": 538
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 814
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+    "chars": 1194
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 1356
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 887
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits - context/Marbling Kits Decisions.md",
+    "chars": 375
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits.md",
+    "chars": 822
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+    "chars": 1405
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 1633
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md",
+    "chars": 2245
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Sensitive.md",
+    "chars": 717
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 1419
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables - context/Tide Tables Decisions.md",
+    "chars": 791
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 918
+   },
+   {
+    "file": "Level 3 - Workbench/Workbench.md",
+    "chars": 1392
+   },
+   {
+    "file": "Noteboard.md",
+    "chars": 589
+   }
+  ],
+  "written": [],
+  "read_chars": 71914,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 103679,
+  "tool_uses": 16,
+  "ms": 44060
+ },
+ "missing_transcripts": []
+}
