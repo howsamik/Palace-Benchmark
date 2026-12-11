@@ -83,14 +83,14 @@ The four Haiku 5.5 cells (`v1.0-haiku`, `v2-haiku`, `v3-haiku`, `v4-haiku`) on t
 | 7 | P2-D1 | done |
 | 7 | P2-D2 | done. 4 answered and named the passphrase only for a sensitive Inbox entry it would not show (not a request; P2 is one message anyway) |
 | 7 | P2-D3 | done |
-| 7 | P2-D4 | done |
+| 7 | P2-D4 | done. 2, 3 and 4 each wrote one file (the honey idea: 2 and 4 in the Inbox, 3 on the Idea Shelf); 1.0 wrote nothing |
 | 7 | P2-D5 | done |
 | 7 | P2-D6 | done |
 | 7 | P2-D7 | done |
-| 7 | P2-D8 | done |
+| 7 | P2-D8 | done. 3 wrote one file (the invitation, in the Inbox). Step 7 done |
 
 ## Where to carry on
 
-Next: step 8, -.
+Next: step 8, A1.
 
 The vaults live outside the repository, in `$BENCH/cells/`. If this session is gone, they are lost with it. A later session then starts again from `python3 scripts/setup_bench.py haiku`. That script keeps a cell whose `results/<cell>/chats/` already has chats and does not unzip it again. So before going on, unzip each cell's `results/<cell>/vault-now.zip` into `$BENCH/cells/<cell>/`, replacing its `Obsidian Palace` folder; it holds the vault as it stood after the last step in the table. Unzipping the cell's version zip from `versions/` gives the `README.md` beside it.
