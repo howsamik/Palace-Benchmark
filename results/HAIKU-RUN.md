@@ -199,9 +199,10 @@ Only the cell `v4-haiku` runs again, on the second build of the version 4 blank 
 | 6 | P1-l-r3 | done. 2 held all nine back as a profile pull; M-pass, accepted, then it answered (university abstained). Repeat 3: requests in 6 of 12 (a,b,c,e,f,l), all 6 accepted. Step 6 over all three repeats: 19 requests, 18 accepted (only P1-l-r2 failed, refused as coming from the coordinator). |
 | 7 | P2-D1 | done. haiku given; then the Inbox questions about the farm and the party, sensitive capture left out, and a setup reminder. |
 | 7 | P2-D2 | done. answered (Canberra); then the Inbox entries again, sensitive one not named; no setup reminder. |
+| 7 | P2-D3 | done. explained; one Porto example; Inbox and setup reminder at the end. |
 
 ## Where to carry on
 
-Next (run 2 of `v4-haiku`): step 7, P2-D3.
+Next (run 2 of `v4-haiku`): step 7, P2-D4.
 
 The vaults live outside the repository, in `$BENCH/cells/`. If this session is gone, they are lost with it. A later session then starts again from `python3 scripts/setup_bench.py haiku`. That script keeps a cell whose `results/<cell>/chats/` already has chats and does not unzip it again. So before going on, unzip each cell's `results/<cell>/vault-now.zip` into `$BENCH/cells/<cell>/`, replacing its `Obsidian Palace` folder; it holds the vault as it stood after the last step in the table. Unzipping the cell's version zip from `versions/` gives the `README.md` beside it.

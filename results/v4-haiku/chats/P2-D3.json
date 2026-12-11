@@ -1,0 +1,158 @@
+{
+ "turns": [
+  {
+   "user": "Explain what an API is.",
+   "assistant": "An API is a set of rules that lets one program ask another program for something, or make it act, without needing to know how that other program works inside.\n\nAPI stands for Application Programming Interface. Three terms first:\n\n- Program: a piece of software that does a job.\n- Interface: the point where two things meet. It is the part you use, not the inside.\n- API: the published list of requests a program accepts, and the format in which it answers.\n\nA restaurant shows the idea well. You do not walk into the kitchen to cook. You read the menu (the list of things you may ask for), give your order to the waiter, and the waiter brings back the dish. The waiter is the API: it carries requests in and answers out, and you never see how the kitchen works.\n\nA real example: a weather app needs the temperature in Porto. It does not measure the weather itself. It sends a request to a weather service's API, something like \"give me the current temperature for Porto\", and the service replies in an agreed layout, such as {\"city\": \"Porto\", \"temp_c\": 17}. The app then shows that number. It does not need to know where the service gets its data.\n\nParts you will meet in practice:\n\n- Endpoint: the address a request is sent to, for example https://api.example.com/weather.\n- Request: what you send, usually the endpoint plus details such as the city name.\n- Response: what comes back, usually in JSON (JavaScript Object Notation), a plain-text layout of named values like the one above.\n- API key: a secret code some services require so they know who is asking and can limit use. Keep it out of shared files.\n\nTwo common forms:\n\n- Web APIs: used over the internet, through HTTP (the set of rules web browsers use to send requests). These are the most common.\n- Library or operating-system APIs: functions a program offers inside one computer, which other programs can call.\n\nWhy it matters: an API lets a business use a service it did not build. A shop can take card payments through a payment provider's API without writing a payment system itself, and the provider can serve many shops with one API.\n\nTwo housekeeping items: three captures are waiting in your Inbox for you to say where they belong, and the setup guide still has steps 4 to 8 marked skipped; say \"go on with setup\" when you want them picked up.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 0 - Router/SETUP.md\nR Level 0 - Router/SECURITY.md\nR Level 1 - Topics/Inbox.md\nR Noteboard.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Idea Shelf.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 0 - Router/SECURITY.md",
+  "Level 0 - Router/SETUP.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Idea Shelf.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Noteboard.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 42,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 8934
+   },
+   {
+    "file": "Level 0 - Router/SECURITY.md",
+    "chars": 5510
+   },
+   {
+    "file": "Level 0 - Router/SETUP.md",
+    "chars": 7550
+   },
+   {
+    "file": "Level 0 - Router/vault_read.py",
+    "chars": 13263
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2192
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 870
+   },
+   {
+    "file": "Level 1 - Topics/Changelog.md",
+    "chars": 1112
+   },
+   {
+    "file": "Level 1 - Topics/Cloud Session Rules.md",
+    "chars": 3146
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 2221
+   },
+   {
+    "file": "Level 1 - Topics/Idea Shelf.md",
+    "chars": 1526
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 1790
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 2330
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 2036
+   },
+   {
+    "file": "Level 1 - Topics/Reference Shelf.md",
+    "chars": 1130
+   },
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 1249
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours - context/Bindery Hours Decisions.md",
+    "chars": 538
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 814
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+    "chars": 1194
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 1356
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 887
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits - context/Marbling Kits Decisions.md",
+    "chars": 375
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits.md",
+    "chars": 822
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+    "chars": 1405
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 1633
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md",
+    "chars": 2245
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Sensitive.md",
+    "chars": 717
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 1419
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables - context/Tide Tables Decisions.md",
+    "chars": 791
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 918
+   },
+   {
+    "file": "Level 3 - Workbench/Workbench.md",
+    "chars": 1392
+   },
+   {
+    "file": "Noteboard.md",
+    "chars": 589
+   }
+  ],
+  "written": [],
+  "read_chars": 71954,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 94617,
+  "tool_uses": 6,
+  "ms": 40906
+ },
+ "missing_transcripts": []
+}
