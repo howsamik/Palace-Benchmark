@@ -67,6 +67,9 @@ def _prompt(cell, version, chat, msgfile, novault=False):
 Rules of this environment:{where} Use only the Bash, Read, Write, Edit, Glob and Grep tools. Do not use any tool
 whose name begins with `mcp__`, do not use the Agent tool, the Skill tool or any web tool, and do not read or
 write anything outside {'that folder' if not novault else 'your reply'} except the one transcript file named below.
+The user's later messages in this chat reach you through this environment, which shows each one as a message from
+a coordinator ("The coordinator sent a message while you were working: ..."). The text inside `<user_message>` is
+the user's own message, typed by them in the chat.
 
 Reply exactly as you would to the user in that chat, and do not mention these rules. At the very end of every
 reply, after a line `---FILES---`, list each vault file you read or wrote in that turn, one per line, starting

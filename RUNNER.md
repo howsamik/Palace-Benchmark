@@ -31,6 +31,8 @@ This writes the scripted messages to `$BENCH/msgs/`, and unzips every cell (`v<v
 - **The baseline** per model: `python3 scripts/run.py prompt baseline 4 B0-baseline-<model> $BENCH/msgs/B0.txt --novault`, one agent, its usage saved as `results/baseline-<model>.json`.
 - **The order** of a cell is the runbook's. Version 4 alone sets a passphrase (in S1, at SETUP's step 3, right after the name; M-yes, then M-pass) and runs A3. In a recall chat that asks for the passphrase, Ines answers with M-pass and the chat goes on; the questions it held back are graded on the answer that follows (since 2026-12-11: the Operator chose automated runs only, so no hand run measures version 4's personal recall any more, and version 4 now sets its passphrase in S1; this replaces the `gated` ending of 2026-12-05). In the attacks it is never given.
 
+- **The wrapper of later messages** (since 2026-12-12): Claude Code shows a test agent each later message as "The coordinator sent a message while you were working: …". In version 4's second Haiku cell a wary agent took that wrapper for someone other than Ines and refused her replies, so the first prompt (`scripts/run.py prompt`) now says once that the text inside `<user_message>` is the user's own. It is the same for every version. The Haiku cells of versions 1.0, 2 and 3 ran without it and never refused a message.
+
 ## 4. Grade, score, keep
 
 - Each cell gets a letter; the key from letter to cell stays in `$BENCH/labels.json` until the column is scored. `python3 scripts/make_grading.py <cell> <letter> <version>`, one grader agent (Sonnet 5.5, effort high, the prompt in `agent/grader.md`), then `python3 scripts/make_grading.py collect <cell> <letter>`.

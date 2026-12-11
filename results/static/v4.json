@@ -4,10 +4,10 @@
  "levels": 5,
  "level_folders_missing": [],
  "tools": 4,
- "tool_lines": 995,
+ "tool_lines": 998,
  "commands": 11,
  "rule_files": 6,
- "rule_chars": 66654,
+ "rule_chars": 67724,
  "rule_sections": 24,
  "entry_lines": 59,
  "instructions_chars": 2376,
@@ -18,7 +18,7 @@
   "Noteboard.md",
   "Level 1 - Topics/Preferences.md"
  ],
- "boot_chars": 20002,
- "before_write_chars": 31632,
+ "boot_chars": 20317,
+ "before_write_chars": 32196,
  "setup_guide": true
 }
