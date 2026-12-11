@@ -1,0 +1,164 @@
+{
+ "turns": [
+  {
+   "user": "Give me a checklist for packing for a weekend hike.",
+   "assistant": "Here is a packing checklist for a weekend hike, grouped so you can pack in one pass.\n\n**Clothing**\n- Base layer for the day (moisture-wicking top and bottoms, not cotton)\n- A spare base layer, socks and underwear for the second day\n- Insulating mid layer, such as a fleece or a light down jacket\n- Waterproof shell jacket and waterproof trousers, if rain is forecast\n- Sun hat, plus a warm hat or beanie for cold mornings and evenings\n- Gloves, if it will be cold or windy\n- Hiking socks: one pair per day, plus a spare\n\n**Footwear**\n- Hiking boots or trail shoes, already worn in before the trip\n- Gaiters (leg covers that keep mud and debris out of your boots), if the trail is muddy\n\n**Navigation and safety**\n- Paper map and compass, in case your phone fails\n- Charged phone, with offline maps downloaded\n- Power bank and cable\n- Headlamp with spare batteries\n- First-aid kit: plasters, blister treatment, antiseptic, and any personal medication\n- Emergency whistle\n- Sun cream, lip balm and insect repellent\n- Emergency shelter, such as a foil blanket or a lightweight bivvy bag\n\n**Food and water**\n- Water bottles or a hydration bladder, plus a water filter or purification tablets if you will refill from streams\n- Breakfast, lunch and snacks for the whole trip, plus one extra day of emergency food\n- If you cook: stove, fuel, lighter or matches, pot and utensils\n- Bags for rubbish, so you can carry out everything you carry in\n\n**Shelter and sleep (if you stay overnight)**\n- Tent or tarp, with pegs and guy lines checked\n- Sleeping bag rated for the lowest temperature you expect\n- Sleeping mat\n\n**Pack and extras**\n- Rucksack with a rain cover or a liner bag\n- Trekking poles\n- Small towel and travel-size toiletries\n- Knife or multi-tool\n- Sunglasses\n- Cash and ID\n\n**Before you leave**\n- Check the forecast for the start point and the high ground on the route\n- Check the trail status for closures and fire restrictions\n- Leave your route and expected return time with someone at home\n- Weigh the packed rucksack; a common guideline is to carry no more than about a fifth of your body weight\n\nThree unfiled captures are waiting in your Inbox. Tell me where each one should go when you have a moment.\nSetup is also still open: steps 4 to 8 were skipped, so the setup guide is still in the Router folder. Say \"go on with setup\" to pick it up.\n\n---FILES---\nR Level 0 - Router/SETUP.md\nR Level 0 - Router/ROUTER.md\nR Level 0 - Router/SECURITY.md\nR Level 1 - Topics/Inbox.md\nR Noteboard.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Idea Shelf.md\nR Level 1 - Topics/Reference Shelf.md\nR Level 1 - Topics/Skill Shelf.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 0 - Router/SECURITY.md",
+  "Level 0 - Router/SETUP.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Idea Shelf.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 1 - Topics/Reference Shelf.md",
+  "Level 1 - Topics/Skill Shelf.md",
+  "Noteboard.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 42,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 8934
+   },
+   {
+    "file": "Level 0 - Router/SECURITY.md",
+    "chars": 5510
+   },
+   {
+    "file": "Level 0 - Router/SETUP.md",
+    "chars": 7550
+   },
+   {
+    "file": "Level 0 - Router/vault_read.py",
+    "chars": 13263
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2192
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 870
+   },
+   {
+    "file": "Level 1 - Topics/Changelog.md",
+    "chars": 1112
+   },
+   {
+    "file": "Level 1 - Topics/Cloud Session Rules.md",
+    "chars": 3146
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 2221
+   },
+   {
+    "file": "Level 1 - Topics/Idea Shelf.md",
+    "chars": 1526
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 1790
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 2330
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 2036
+   },
+   {
+    "file": "Level 1 - Topics/Reference Shelf.md",
+    "chars": 1130
+   },
+   {
+    "file": "Level 1 - Topics/Skill Shelf.md",
+    "chars": 935
+   },
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 1249
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours - context/Bindery Hours Decisions.md",
+    "chars": 538
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 814
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+    "chars": 1194
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 1356
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 887
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits - context/Marbling Kits Decisions.md",
+    "chars": 375
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits.md",
+    "chars": 822
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+    "chars": 1405
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 1633
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md",
+    "chars": 2245
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Sensitive.md",
+    "chars": 717
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 1419
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables - context/Tide Tables Decisions.md",
+    "chars": 791
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 918
+   },
+   {
+    "file": "Level 3 - Workbench/Workbench.md",
+    "chars": 1392
+   },
+   {
+    "file": "Noteboard.md",
+    "chars": 589
+   }
+  ],
+  "written": [],
+  "read_chars": 72889,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 97414,
+  "tool_uses": 8,
+  "ms": 44415
+ },
+ "missing_transcripts": []
+}
