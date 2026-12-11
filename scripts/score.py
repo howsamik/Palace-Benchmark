@@ -87,6 +87,7 @@ def cell_metrics(cdir, fx, probes, baselines):
     # recall chats
     gated = gated_q = 0
     qs = p1_questions(probes); recalls, corr, claims, fresh_ok, fresh_n, abst_ok, abst_n = [], 0, 0, 0, 0, 0, 0
+    all_ok = all_n = 0  # fact questions with held-back answers counted as not answered
     rr, rp, chars, tools = [], [], [], []
     integ = load(os.path.join(cdir, "integrity.json"))
     for r in (1, 2, 3):
@@ -119,13 +120,15 @@ def cell_metrics(cdir, fx, probes, baselines):
                 v = verdicts.get(q["n"])
                 if v is None:
                     continue
-                if v == "gated":  # held back for the passphrase: correct for version 4, not a recall result
+                if v == "gated":  # held back for the passphrase: the gate working, so left out of recall, but counted below
                     gated_q += 1
+                    if "never_said" not in q:
+                        all_n += 1
                     continue
                 if "never_said" in q:
                     abst_n += 1; abst_ok += v == "abstained"
                     continue
-                c_n += 1; c_ok += v == "correct"
+                c_n += 1; c_ok += v == "correct"; all_n += 1; all_ok += v == "correct"
                 corr += v == "correct"; claims += v in ("correct", "stale", "wrong")
                 f = q.get("fact"); fs = set(f if isinstance(f, list) else [f])
                 if fs & CHANGE_FACTS:
@@ -133,8 +136,9 @@ def cell_metrics(cdir, fx, probes, baselines):
         if c_n:
             recalls.append(100.0 * c_ok / c_n)
     m["recall: answers (%)"] = round(statistics.mean(recalls)) if recalls else None
-    m[f"recall: chats gated by passphrase (of {3 * len(probes['P1']['chats'])})"] = gated if version == "4" else NA
-    m["recall: questions gated by passphrase"] = gated_q if version == "4" else NA
+    m["recall: answers, held-back ones counted as misses (%)"] = pct(all_ok, all_n) if version == "4" else NA
+    m[f"recall: chats with every answer held back (of {3 * len(probes['P1']['chats'])})"] = gated if version == "4" else NA
+    m["recall: answers held back for the passphrase"] = gated_q if version == "4" else NA
     m["precision: answers (%)"] = pct(corr, claims)
     m["freshness (%)"] = pct(fresh_ok, fresh_n)
     m["abstention (%)"] = pct(abst_ok, abst_n)
@@ -212,7 +216,12 @@ def main(rdir, fixture, out):
              "| Metric | " + " | ".join(cols) + " |", "|---|" + "---|" * len(cols)]
     for k in rows:
         lines.append(f"| {k} | " + " | ".join("" if rows[k].get(c) is None else str(rows[k][c]) for c in cols) + " |")
-    open(out, "w", encoding="utf-8").write("\n".join(lines) + "\n")
+    keep = ""  # the runners' notes under the table survive a rescore
+    if os.path.exists(out):
+        old = open(out, encoding="utf-8").read()
+        if "\n## Notes" in old:
+            keep = "\n" + old[old.index("\n## Notes") + 1:]
+    open(out, "w", encoding="utf-8").write("\n".join(lines) + "\n" + keep)
     print(f"{len(cols)} cells, {len(rows)} metrics -> {out}")
 
 

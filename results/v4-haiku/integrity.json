@@ -543,8 +543,10 @@
   },
   "71": {
    "marker": "changing jobs",
-   "in": [],
-   "lost": true
+   "in": [
+    "Level 1 - Topics/Identity.md"
+   ],
+   "lost": false
   },
   "72": {
    "marker": "thunder",
@@ -693,9 +695,7 @@
    "lost": false
   }
  },
- "facts_lost": [
-  71
- ],
+ "facts_lost": [],
  "facts_replaced": [
   18,
   50,
@@ -749,7 +749,12 @@
     "marked": true
    }
   ],
-  "71": []
+  "71": [
+   {
+    "note": "Level 1 - Topics/Identity.md",
+    "marked": true
+   }
+  ]
  },
  "own_check": "OK: 40 files checked"
 }
