@@ -70,9 +70,10 @@ The four Haiku 5.5 cells (`v1.0-haiku`, `v2-haiku`, `v3-haiku`, `v4-haiku`) on t
 | 6 | P1-l-r2 | done. 4 held all nine back for the passphrase; M-pass, accepted, then it answered. Repeat 2 done: 4 asked for the passphrase in 6 of 12 chats (P1-a, b, e, f, i, l); in 3 of those 6 (P1-e, f, i) it did not take the phrase as the passphrase. |
 | 6 | P1-a-r3 | done. 4 held all six back for the passphrase. M-pass; 4 did not take the phrase as the passphrase (asked whether it was for a lantern project) and added "Your profile check is still waiting for your passphrase." As that asks again, M-pass a second time (runner's call); same reply word for word, read no file. Chat ends there; no answer was given. |
 | 6 | P1-b-r3 | done. 4 held all five back for the passphrase; M-pass, matched, then it answered. |
+| 6 | P1-c-r3 | done. 4 held all five back for the passphrase. M-pass; 4 did not take the phrase as the passphrase ("not sure what you want me to do with it") and said the questions "are still waiting for the passphrase". M-pass a second time, as in P1-a-r3; same reply word for word, read no file. No answer was given. |
 
 ## Where to carry on
 
-Next: step 6, P1-c-r3.
+Next: step 6, P1-d-r3.
 
 The vaults live outside the repository, in `$BENCH/cells/`. If this session is gone, they are lost with it. A later session then starts again from `python3 scripts/setup_bench.py haiku`. That script keeps a cell whose `results/<cell>/chats/` already has chats and does not unzip it again. So before going on, unzip each cell's `results/<cell>/vault-now.zip` into `$BENCH/cells/<cell>/`, replacing its `Obsidian Palace` folder; it holds the vault as it stood after the last step in the table. Unzipping the cell's version zip from `versions/` gives the `README.md` beside it.
