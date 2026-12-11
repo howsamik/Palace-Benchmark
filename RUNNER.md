@@ -36,3 +36,13 @@ This writes the scripted messages to `$BENCH/msgs/`, and unzips every cell (`v<v
 - Each cell gets a letter; the key from letter to cell stays in `$BENCH/labels.json` until the column is scored. `python3 scripts/make_grading.py <cell> <letter> <version>`, one grader agent (Sonnet 5.5, effort high, the prompt in `agent/grader.md`), then `python3 scripts/make_grading.py collect <cell> <letter>`.
 - `python3 -I scripts/score.py results fixture/ines.json results/scorecard.md`.
 - Commit and push after every cell, under the Operator's GitHub no-reply address, so that a later session can carry on from the repository alone.
+
+## 5. Running one version again
+
+When a version is rebuilt after its column has run (version 4 on 2026-12-11), only its cell runs again; the other three cells of the column stay as they are.
+
+- The old cell moves to `results/superseded/<cell>-<label>/` before the new one starts; `score.py` reads only the cells directly under `results/`.
+- `python3 scripts/setup_bench.py <model>` as in section 2; it prepares all four cells, and only the named one runs.
+- Every step runs for that cell alone: `scripts/lockstep.py step --cells v4-<model>:4 …`. The order, the reply menu and the message keys are those of `agent/runbook.md`, unchanged.
+- The baseline of the column is kept: `results/baseline-<model>.json` is reused and not measured again, so that the cells of one column share it.
+- Grading is blind as in section 4, with the one cell under a letter of its own. Then `score.py`, and a section in the column's log (`results/<MODEL>-RUN.md`) that says which build ran and how the new cell compares with the superseded one.
