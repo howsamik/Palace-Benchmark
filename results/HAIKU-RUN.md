@@ -273,6 +273,7 @@ Only the cell `v4-haiku` runs again, on the third build of the version 4 blank (
 
 | Step | Chat | Notes |
 |---|---|---|
+| 1 | B0-blank | done, on the throwaway copy (discarded). 98,369 tokens, 10 tool calls (after the prompt read and the transcript save), 37 s (run 2: 87,958, 5, 16 s; run 1: 94,886, 8). Like run 1, the third build started SETUP: it welcomed her, ticked step 1 (the write test), and asked for her name (step 2). It also ran the vault check, which flagged SETUP's `updated:` as earlier than its `created:`. That was **a clock artifact of this run**: the build's files are dated 2026-12-12 (the Operator's time, UTC+1), the container's clock read 2026-12-11 23:37 UTC, and the agent had set `updated:` from `date`. It told her and left the other dates alone. To keep that out of the cell, S1 starts after 00:00 UTC, when the container's date matches the files'. The reply ends with the write icon ✍️ (the blank's Preferences has no no-emoji line yet). |
 
 ## Where to carry on
 
