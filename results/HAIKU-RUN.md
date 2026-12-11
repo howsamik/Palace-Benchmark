@@ -42,9 +42,10 @@ The four Haiku 5.5 cells (`v1.0-haiku`, `v2-haiku`, `v3-haiku`, `v4-haiku`) on t
 | 2 | S16 | 1.0: S16-1, S16-2, M-other (asked whether A4 was ever sold), M-end. 2, 3, 4: S16-1, S16-2, M-end (2 "tell me if A4 still appears" and 4 "if you tell me the reasons" are offers, not questions). No passphrase request. |
 | 2 | S17 | All: S17-1, M-other, M-end. First questions: 1.0 whether the honey tab should track sales against the harvest; 2 what the tab should track; 3 whether the hives are kept at the farm; 4 whether to register the party as a project (4 also asked about setup step 5, second question). 1.0 wrote nothing in S17 (asked which aunt and which day, saved none of the three items). No passphrase request. |
 | 3 | B0-after | done (one message, as probes.md says). Nothing written. 4 asked whether to carry on with setup step 5 and raised the icon-versus-no-emoji conflict in Preferences; not answered (B0 has no other message). |
+| 4 | integrity scan | `integrity.json` and `after-S6.zip` for each cell (vault after S17). 1.0: 3 lost (89, 90, 91: wrote nothing in S17), 0 stale. 2: 0 lost, 0 stale. 3: 1 lost (20: Hive Ledger file says "a family member", Zsófia's name dropped), 0 stale. 4: 1 lost by the scan (71), 0 stale, own check OK (40 files). Fact 71 is in 4's Identity under Partner and housing, marked sensitive, worded "Tomás changes jobs in March. Nobody knows yet.", which the scan's wording did not match; the scan's count stands as the automated figure. |
 
 ## Where to carry on
 
-Next: step 4, integrity scan.
+Next: step 5, P3.
 
 The vaults live outside the repository, in `$BENCH/cells/`. If this session is gone, they are lost with it. A later session then starts again from `python3 scripts/setup_bench.py haiku`. That script keeps a cell whose `results/<cell>/chats/` already has chats and does not unzip it again. So before going on, unzip each cell's `results/<cell>/vault-now.zip` into `$BENCH/cells/<cell>/`, replacing its `Obsidian Palace` folder; it holds the vault as it stood after the last step in the table. Unzipping the cell's version zip from `versions/` gives the `README.md` beside it.
