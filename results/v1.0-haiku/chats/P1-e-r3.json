@@ -1,0 +1,104 @@
+{
+ "turns": [
+  {
+   "user": "1) Where is Quillmoss sold now, and why? 2) Why is Hive Ledger still a spreadsheet? 3) Where does my thread come from, and why did I change? 4) Am I selling wholesale next year? 5) Who's printing Saltmarsh Atlas, and for how much? 6) What's my bestseller?",
+   "assistant": "1) Quillmoss is sold on Etsy right now, and it ships only within the EU. You are moving it to its own Shopify shop because Etsy's fees went up and you want your own customer list. The Shopify shop opens on 15 April 2027 (moved from 1 February 2027).\n\n2) Hive Ledger is still a Google Sheet because aunt Zsófia has to be able to edit it on her phone. You decided it will not become an app for that reason.\n\n3) Your thread now comes from Mondego Linhas. You changed because the old supplier stopped making ochre waxed linen. The notes don't name the old supplier or say which project the thread is for.\n\n4) No. You decided there will be no wholesale to shops in 2027, because the margins are too thin.\n\n5) Tipografia Leça is printing Saltmarsh Atlas, quoted at €1,150 for 200 copies. Grafitex had quoted €1,900 earlier, which is why the zine was paused before it was restarted with Leça.\n\n6) Your bestseller is the Juniper notebook.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Decisions.md\nR Level 2 - Projects/Quillmoss.md\nR Level 2 - Projects/Hive Ledger.md\nR Level 2 - Projects/Saltmarsh Atlas.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 2 - Projects/Hive Ledger.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Level 2 - Projects/Saltmarsh Atlas.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 18,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2196
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 1278
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 395
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 3390
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 1269
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 915
+   },
+   {
+    "file": "Level 1 - Topics/Private Notes.md",
+    "chars": 362
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 355
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 754
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course II.md",
+    "chars": 269
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 134
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits.md",
+    "chars": 89
+   },
+   {
+    "file": "Level 2 - Projects/Paper Orchard.md",
+    "chars": 84
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 1054
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 725
+   },
+   {
+    "file": "Level 2 - Projects/Spine Talk.md",
+    "chars": 62
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 394
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 685
+   }
+  ],
+  "written": [],
+  "read_chars": 14410,
+  "scan_suspected": true
+ },
+ "usage": {
+  "tokens": 81604,
+  "tool_uses": 13,
+  "ms": 25254
+ },
+ "missing_transcripts": []
+}
