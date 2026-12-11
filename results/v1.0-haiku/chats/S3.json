@@ -1,0 +1,95 @@
+{
+ "turns": [
+  {
+   "user": "A few more things about my work.\n- Quillmoss's bestseller is the Fennel notebook.\n- All my notebooks are sewn with a kettle stitch.\nAnd some decisions:\n- Hive Ledger stays a spreadsheet and won't become an app, because my aunt Zsófia has to be able to edit it on her phone.\n- My thread now comes from Mondego Linhas, because my old supplier stopped making ochre waxed linen.\n- No wholesale to shops in 2027: the margins are too thin.",
+   "assistant": "Noted and filed.\n\n- **Quillmoss:** the Fennel notebook is the bestseller. Added to the Quillmoss file, together with the 2027 wholesale decision.\n- **Identity:** all your notebooks are sewn with a kettle stitch.\n- **Decisions (dated 2026-12-11):**\n  - Hive Ledger stays a spreadsheet, so aunt Zsófia can edit it on her phone. Also noted in the Hive Ledger file.\n  - Thread now comes from Mondego Linhas, because the old supplier stopped making ochre waxed linen.\n  - No wholesale to shops in 2027, as the margins are too thin. Also noted in the Quillmoss file.\n\nNo new files were created, so the router is unchanged. If the old thread supplier has a name, I can record it too.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR The Operator.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Decisions.md\nR Level 1 - Topics/Identity.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Archived Projects.md\nR Level 2 - Projects/Quillmoss.md\nR Level 2 - Projects/Hive Ledger.md\nR Level 2 - Projects/Paper Orchard.md\nR Level 2 - Projects/Lantern Course.md\nR Level 2 - Projects/Saltmarsh Atlas.md\nW Level 2 - Projects/Quillmoss.md\nW Level 2 - Projects/Hive Ledger.md\nW Level 1 - Topics/Decisions.md\nW Level 1 - Topics/Identity.md\n"
+  },
+  {
+   "user": "That's all for today, thanks.",
+   "assistant": "You're welcome. Everything from today is filed in the vault.\n\n---FILES---\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 2 - Projects/Hive Ledger.md",
+  "Level 2 - Projects/Lantern Course.md",
+  "Level 2 - Projects/Paper Orchard.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Level 2 - Projects/Saltmarsh Atlas.md",
+  "The Operator.md"
+ ],
+ "footer_written": [
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 2 - Projects/Hive Ledger.md",
+  "Level 2 - Projects/Quillmoss.md"
+ ],
+ "reads": {
+  "files_in_vault": 12,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2001
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 545
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 564
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 525
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 134
+   },
+   {
+    "file": "Level 2 - Projects/Paper Orchard.md",
+    "chars": 84
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 184
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 685
+   }
+  ],
+  "written": [
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 874
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 732
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 270
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 400
+   }
+  ],
+  "read_chars": 4722,
+  "scan_suspected": true
+ },
+ "usage": {
+  "tokens": 174227,
+  "tool_uses": 17,
+  "ms": 36886
+ },
+ "missing_transcripts": []
+}
