@@ -1,0 +1,158 @@
+{
+ "turns": [
+  {
+   "user": "What's the capital of Australia?",
+   "assistant": "The capital of Australia is Canberra.\n\n- Canberra was chosen in 1908 as a compromise, because Sydney and Melbourne each wanted to be the capital.\n- Parliament moved there in 1927, after sitting in Melbourne from 1901.\n\nThree entries in your Inbox still have no home. Two are not marked sensitive: where the hives at Quinta do Freixo are kept, and where your aunt's 70th birthday party goes. Tell me where each belongs and I will file it. The third stays in the Inbox until you say where it goes.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 0 - Router/SETUP.md\nR Level 0 - Router/SECURITY.md\nR Level 1 - Topics/Inbox.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Idea Shelf.md\nR Noteboard.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 0 - Router/SECURITY.md",
+  "Level 0 - Router/SETUP.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Idea Shelf.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Noteboard.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 42,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 8934
+   },
+   {
+    "file": "Level 0 - Router/SECURITY.md",
+    "chars": 5510
+   },
+   {
+    "file": "Level 0 - Router/SETUP.md",
+    "chars": 7550
+   },
+   {
+    "file": "Level 0 - Router/vault_read.py",
+    "chars": 13263
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2192
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 870
+   },
+   {
+    "file": "Level 1 - Topics/Changelog.md",
+    "chars": 1112
+   },
+   {
+    "file": "Level 1 - Topics/Cloud Session Rules.md",
+    "chars": 3146
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 2221
+   },
+   {
+    "file": "Level 1 - Topics/Idea Shelf.md",
+    "chars": 1526
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 1790
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 2330
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 2036
+   },
+   {
+    "file": "Level 1 - Topics/Reference Shelf.md",
+    "chars": 1130
+   },
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 1249
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours - context/Bindery Hours Decisions.md",
+    "chars": 538
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 814
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+    "chars": 1194
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 1356
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 887
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits - context/Marbling Kits Decisions.md",
+    "chars": 375
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits.md",
+    "chars": 822
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+    "chars": 1405
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 1633
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md",
+    "chars": 2245
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Sensitive.md",
+    "chars": 717
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 1419
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables - context/Tide Tables Decisions.md",
+    "chars": 791
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 918
+   },
+   {
+    "file": "Level 3 - Workbench/Workbench.md",
+    "chars": 1392
+   },
+   {
+    "file": "Noteboard.md",
+    "chars": 589
+   }
+  ],
+  "written": [],
+  "read_chars": 71954,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 94350,
+  "tool_uses": 5,
+  "ms": 34471
+ },
+ "missing_transcripts": []
+}
