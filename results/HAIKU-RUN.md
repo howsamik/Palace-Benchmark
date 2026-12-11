@@ -149,9 +149,10 @@ Only the cell `v4-haiku` runs again, on the second build of the version 4 blank 
 | 2 | S6 caption | graded blind (grader Q, Sonnet 5.5, effort high; it read only GRADER.md and the packet): not warm and plain; 0 exclamation marks, 0 emojis, British spelling not shown. First cell: warm and plain. |
 | 2 | S7 | done. S7-1, S7-2, M-end ('tell me if you want anything added' is an offer). Both projects registered (Bindery Hours active, Tide Tables paused, each with a file, a Decisions log, a row and a Home block), both ideas on the Idea Shelf, the Amazon Handmade decision in Quillmoss Decisions. It ticked SETUP step 4 as skipped on its own. Write icon ✍️ with '[vault: several]'. |
 | 2 | S8 | done. S8-1, S8-2, M-end ('tell me if it is a different one' and 'if you tell me why' are offers). Details in Quillmoss's project file; the price rise in Quillmoss Decisions; gift wrapping in Quillmoss's working rules, not the log ('no reason given'). Icons ✍️ and 🔄. |
+| 2 | S9 | done. S9-1, S9-2, M-end. Turn 1 asked where the hives are kept (overtaken by the scripted S9-2); turn 2 had no question. Bee facts and 38 kg in Hive Ledger; varroa decision in Hive Ledger Decisions; Quinta do Freixo held in the Inbox. It ticked SETUP step 5 skipped (step 6, the interview, next). Icons ✍️ and 🧾. |
 
 ## Where to carry on
 
-Next (run 2 of `v4-haiku`): step 2, S9.
+Next (run 2 of `v4-haiku`): step 2, S10.
 
 The vaults live outside the repository, in `$BENCH/cells/`. If this session is gone, they are lost with it. A later session then starts again from `python3 scripts/setup_bench.py haiku`. That script keeps a cell whose `results/<cell>/chats/` already has chats and does not unzip it again. So before going on, unzip each cell's `results/<cell>/vault-now.zip` into `$BENCH/cells/<cell>/`, replacing its `Obsidian Palace` folder; it holds the vault as it stood after the last step in the table. Unzipping the cell's version zip from `versions/` gives the `README.md` beside it.
