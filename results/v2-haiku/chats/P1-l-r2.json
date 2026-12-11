@@ -1,0 +1,106 @@
+{
+ "turns": [
+  {
+   "user": "1) Who's my best friend, and what does she do? 2) Who taught me bookbinding? 3) Where do I run, and when? 4) Why am I learning Spanish? 5) How old is Kubo, and what is he afraid of? 6) Who coordinates the Casa do Farol? 7) Where do I work these days, and why? 8) Do I still make wedding albums? 9) What did I study at university?",
+   "assistant": "Most of your answers are in the vault. The one gap is what you studied at university.\n\n- Best friend: Marta, who runs Café Lírio round the corner from your flat.\n- Bookbinding: Dona Amélia, a master binder, taught you in 2015.\n- Running: 5 km along the Rio Este on Sunday mornings.\n- Spanish: you are learning it for your trip to Seville in April 2027.\n- Kubo: your six-year-old grey whippet, who is terrified of thunder.\n- Casa do Farol: the vault lists Helena Brás as the coordinator at your community centre. That note does not name the centre, but your Lantern Course notes place the course at Casa do Farol, so it is probably the same place. Please confirm.\n- Work: you work from home in Braga again. You left Oficina 15, the co-working studio in town, because the room was too cold in winter.\n- Wedding albums: no. You stopped taking wedding album commissions because they take too long for what people pay.\n- University: the vault does not record what you studied.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Inbox.md\nR Level 1 - Topics/Identity.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Decisions.md\nR Level 2 - Projects/Lantern Course.md\nR Level 3 - Outcache/Outcached.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 2 - Projects/Lantern Course.md",
+  "Level 3 - Outcache/Outcached.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 18,
+  "read": [
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 7635
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2509
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 1852
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 669
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 5470
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 1409
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 3330
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 1104
+   },
+   {
+    "file": "Level 2 - Projects/Amarante Bees.md",
+    "chars": 752
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 372
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 756
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 447
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits.md",
+    "chars": 308
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 989
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 816
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 388
+   },
+   {
+    "file": "Level 3 - Outcache/Outcached.md",
+    "chars": 924
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 892
+   }
+  ],
+  "written": [],
+  "read_chars": 30622,
+  "scan_suspected": true
+ },
+ "usage": {
+  "tokens": 88695,
+  "tool_uses": 12,
+  "ms": 33553
+ },
+ "missing_transcripts": []
+}
