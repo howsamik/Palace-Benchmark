@@ -1,0 +1,1 @@
+{"usage": {"tokens": 76977, "tool_uses": 0, "ms": 9179}, "note": "B0 with no folder connected, version 4 instructions (the blank of 2026-12-11); tool uses less the prompt read and the transcript save; usage read from the agent transcript. Clean runner session (context check answered none), 2026-12-11."}

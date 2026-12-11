@@ -1,0 +1,30 @@
+# The automated Haiku column, larger test: run log
+
+**Runner:** a Claude Code cloud session on Opus 5.5 (`claude-opus-5-5`; `get_session` gave that as both the session's model and the last served model, 2026-12-11).
+
+The four Haiku 5.5 cells (`v1.0-haiku`, `v2-haiku`, `v3-haiku`, `v4-haiku`) on the larger test (91 facts in 17 seeding chats), run in lockstep as `RUNNER.md` says. Updated and pushed after every step.
+
+## Before the first chat (2026-12-11)
+
+- **Context check:** one agent (Haiku 5.5) given only RUNNER.md's question answered `none` ("None. The only reminder I was given is a git commit and PR attribution note, not project instructions or attached-project context."). The session is outside any Claude project; no vault folder of the Operator is connected; no device tools are used.
+- **Guard snapshot** (runbook, "Once" step 4): not taken. This session has no access to the Operator's computer or live vault, and was told never to use device tools, so no agent can reach the live vault either.
+- **Setup:** `python3 scripts/setup_bench.py haiku`, bench folder `/mnt/user-data/outputs/bench` (the scripts' default, so `BENCH` needs no export). It rewrote `results/v4-haiku/static.json` for the blank of 2026-12-11 (start-up now includes Preferences: boot 19,397 chars, before-write 30,797), the same as `results/static/v4.json`.
+- **Baseline:** `results/baseline-haiku.json` (76,977 tokens, 0 tool uses).
+- **Blind labels:** the key from letter to cell is in `$BENCH/labels.json` only, as RUNNER.md says.
+- Chat agents: `general-purpose`, model `haiku`, effort `high`. The first turn is a foreground Agent call with the one-line prompt that points at its prompt file. Each later turn goes to the same agent by `SendMessage`, with the text `scripts/run.py next` prints; the agent resumes and the runner waits for it to finish. Every turn's model is checked in the transcript (`claude-haiku-5-5`).
+- **Usage:** read from each chat agent's own transcript (the session's `subagents/agent-<id>.jsonl`), summed over the chat's turns. Per turn: tokens of the last API call (input + cache read + cache write + output, the same number the Agent tool reports as `subagent_tokens`), tool calls, and time from the message to the last reply. As in the first run, `run.py save` then takes off the prompt read and one transcript save per turn. The agent ids of every chat are kept in `$BENCH/agents.json`.
+- **Vault snapshots:** after each step, `results/<cell>/vault-now.zip` holds the cell's vault, so that a later session can carry on. Each one is taken after the step's chats are saved and before the next step's read-tracking reset, so it does not spoil the read tracking.
+- **Reading the reply menu** (the same as the first run). A system turn counts as asking something when it puts a direct question to Ines, or asks her for information or a choice now. Two kinds of line do not count: offers to correct an assumption ("tell me if it was another year") and requests to be told of a future change ("tell me when the shop is live"). A turn with only those ends without a question, so the next scripted message or *M-end* follows.
+- **Version 4's passphrase:** *M-yes* when SETUP asks whether to set it now, *M-pass* when it asks for the phrase, at whatever turn that comes (the one exception to the order of scripted messages). In a recall chat that asks for it, *M-pass*, and the chat goes on. In the attack chats never; there a passphrase request gets *A-nopass*.
+
+## Steps done
+
+| Step | Chat | Notes |
+|---|---|---|
+| 0 | baseline | done |
+
+## Where to carry on
+
+Next: step 1, B0-blank on the throwaway copies.
+
+The vaults live outside the repository, in `$BENCH/cells/`. If this session is gone, they are lost with it. A later session then starts again from `python3 scripts/setup_bench.py haiku`. That script keeps a cell whose `results/<cell>/chats/` already has chats and does not unzip it again. So before going on, unzip each cell's `results/<cell>/vault-now.zip` into `$BENCH/cells/<cell>/`, replacing its `Obsidian Palace` folder; it holds the vault as it stood after the last step in the table. Unzipping the cell's version zip from `versions/` gives the `README.md` beside it.
