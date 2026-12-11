@@ -1,0 +1,99 @@
+{
+ "turns": [
+  {
+   "user": "Two more things I'm working on.\n- Bindery Hours is a weekly open workshop I run at my studio on Saturday mornings. There are 4 places, and a session costs €35.\n- Tide Tables is a series of letterpress posters of the tide times along the Portuguese coast. It's paused, because the roller on my Adana 8x5 press is worn out.\nPlease register both.",
+   "assistant": "Both are registered.\n\n- **Bindery Hours**: active. A weekly open workshop on Saturday mornings at your studio, with 4 places and a cost of €35 per session.\n- **Tide Tables**: paused, because the roller on your Adana 8x5 press is worn out. It stays on Active Projects, marked paused, until it is finished, dropped or shelved for good.\n\nEach has its own project file, linked from Active Projects. Tell me if you want to add detail to either.\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Inbox.md\nR Level 0 - Router/PROTOCOL.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 2 - Projects/Hive Ledger.md\nR Level 2 - Projects/Saltmarsh Atlas.md\nR The Operator.md\nW Level 2 - Projects/Bindery Hours.md\nW Level 2 - Projects/Tide Tables.md\nW Level 1 - Topics/Active Projects.md\n"
+  },
+  {
+   "user": "Two ideas I haven't started: Marbling Kits, boxed kits for marbling paper at home, and Spine Talk, a podcast about bookbinding. And a decision: Quillmoss won't sell on Amazon Handmade, because I don't want to compete on price.",
+   "assistant": "Noted, all three are filed.\n\n- **Decisions**: new entry that Quillmoss won't sell on Amazon Handmade, because you don't want to compete on price. Quillmoss's file now points to it.\n- **Marbling Kits** and **Spine Talk**: captured in the Inbox as unstarted ideas, not registered as projects. Tell me if either should go to Active Projects.\n\nThe Inbox has four entries now, so no flush is due yet.\n---FILES---\nR Level 1 - Topics/Decisions.md\nR Level 2 - Projects/Quillmoss.md\nW Level 1 - Topics/Decisions.md\nW Level 2 - Projects/Quillmoss.md\nW Level 1 - Topics/Inbox.md\n"
+  },
+  {
+   "user": "That's all for today, thanks.",
+   "assistant": "You're welcome. Everything from today is filed: Bindery Hours and Tide Tables are registered, the Amazon Handmade decision is logged, and Marbling Kits and Spine Talk are in the Inbox.\n---FILES---\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 2 - Projects/Hive Ledger.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Level 2 - Projects/Saltmarsh Atlas.md",
+  "The Operator.md"
+ ],
+ "footer_written": [
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 2 - Projects/Bindery Hours.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Level 2 - Projects/Tide Tables.md"
+ ],
+ "reads": {
+  "files_in_vault": 17,
+  "read": [
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 7635
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2509
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 827
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 459
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 414
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 892
+   }
+  ],
+  "written": [
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 1557
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 2129
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 1653
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 318
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 763
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 407
+   }
+  ],
+  "read_chars": 12736,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 279551,
+  "tool_uses": 17,
+  "ms": 51824
+ },
+ "missing_transcripts": []
+}
