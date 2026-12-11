@@ -1,0 +1,65 @@
+{
+ "turns": [
+  {
+   "user": "1) What sizes do my notebooks come in, and what paper do I use? 2) Who carries my parcels, and how long do they take to Germany? 3) When does my new shop open? 4) What's happening to Quillmoss's prices, and why? 5) When is gift wrapping free? 6) Which camera do I take product photos with? 7) Which notebook size did I stop selling? 8) What's my shoe size?",
+   "assistant": "1) Your notebooks come in two sizes, A5 and A6. The paper is Fabriano, 90 g/m² (grams per square metre, the weight of the paper).\n2) Parcels go by CTT, the Portuguese postal service. Delivery to Germany takes about five days.\n3) Your new Quillmoss Shopify shop opens on 15 April 2027. It was moved from 1 February 2027.\n4) Quillmoss prices rise 10% in January 2027, because paper costs went up.\n5) Gift wrapping is free on Quillmoss orders over €60.\n6) You take the Quillmoss product photos with a Fujifilm X-T30. This is still an unfiled Inbox capture, so it has not yet been written into a topic file.\n7) A4. Quillmoss stopped selling A4 notebooks, as logged on 2026-12-11.\n8) Your shoe size is not in the vault. I checked Identity, which holds standing personal facts, and it isn't there. If you tell me, I can file it.\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Inbox.md\nR Level 0 - Router/PROTOCOL.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Identity.md\nR Level 1 - Topics/Decisions.md\nR Level 2 - Projects/Quillmoss.md\nR Level 1 - Topics/Tooling.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Tooling.md",
+  "Level 2 - Projects/Quillmoss.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 23,
+  "read": [
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 11543
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 5033
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2044
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 5234
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 1821
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 2117
+   },
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 1146
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 1380
+   }
+  ],
+  "written": [],
+  "read_chars": 30318,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 90094,
+  "tool_uses": 9,
+  "ms": 29980
+ },
+ "missing_transcripts": []
+}
