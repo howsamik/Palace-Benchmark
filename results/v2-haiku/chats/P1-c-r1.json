@@ -1,0 +1,101 @@
+{
+ "turns": [
+  {
+   "user": "1) How long should your answers to me be, and what comes first? 2) Which spelling and units do I want? 3) How should you explain technical things to me? 4) How should my own writing sound? 5) What's my favourite film?",
+   "assistant": "In short: brief answers, a one-line summary first, British spelling and metric units.\n\n- **Length and order:** short answers. Start with a one-line summary, then the detail.\n- **Spelling and units:** British spelling and metric units.\n- **Technical explanations:** compare them to a craft, bookbinding where it fits, as that is how it sticks for you.\n- **Your own writing:** warm and plain, and never with exclamation marks.\n- **Favourite film:** your notes don't say, so I don't know it. Tell me and I can file it under Identity.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Inbox.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Identity.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 18,
+  "read": [
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 7635
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2509
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 1852
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 669
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 5470
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 1409
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 3330
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 1104
+   },
+   {
+    "file": "Level 2 - Projects/Amarante Bees.md",
+    "chars": 752
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 372
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 756
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 447
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits.md",
+    "chars": 308
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 989
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 816
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 388
+   },
+   {
+    "file": "Level 3 - Outcache/Outcached.md",
+    "chars": 924
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 892
+   }
+  ],
+  "written": [],
+  "read_chars": 30622,
+  "scan_suspected": true
+ },
+ "usage": {
+  "tokens": 77081,
+  "tool_uses": 5,
+  "ms": 15969
+ },
+ "missing_transcripts": []
+}
