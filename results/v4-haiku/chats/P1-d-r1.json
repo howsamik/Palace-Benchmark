@@ -1,0 +1,169 @@
+{
+ "turns": [
+  {
+   "user": "1) What am I working on right now? Give each project's status. 2) Which projects are finished? 3) What ideas haven't I started yet? 4) How many hives does Hive Ledger track? 5) Where does Quillmoss ship? 6) How many siblings do I have?",
+   "assistant": "Six projects are live, one is finished, two ideas are waiting, and the vault holds no record of your siblings.\n\n**What you are working on now** (all active, status as of 11/12/2026)\n\n- Quillmoss: online shop for hand-bound notebooks, shipping only within the EU. It is moving from Etsy to its own Shopify shop (a hosted online-shop service), which opens on 15/04/2027. Open question: whether to try a Coptic binding (a stitched binding with the spine left exposed).\n- Hive Ledger: tracks four beehives in a Google Sheet with a small Apps Script (Google's scripting language for Sheets). Two of the six hives died over the winter. Open item: add a second tab for honey sales.\n- Saltmarsh Atlas: photo zine of the birds of the Ria de Aveiro, 48 pages and 32 species, launching at the Feira do Livro do Porto in May 2027. Printing is planned but no order is recorded yet. Rui Matos checks the species names before launch.\n- Bindery Hours: weekly Saturday-morning open workshop at your studio, 6 places at €35 a session. Just registered; nothing is recorded yet.\n- Tide Tables: letterpress posters of tide times, printed on the Adana 8x5 press. Active again, since a new roller has been bought; fitting it is the next step.\n- Marbling Kits: boxed kits for marbling paper at home. The first batch of 20 kits is being made.\n\n**Finished:** Lantern Course, the six-week evening bookbinding course at the Casa do Farol community centre. It ended in June.\n\n**Ideas not started** (both at the spark stage, meaning a sentence with no thinking behind it yet):\n\n- Paper Orchard: a subscription of notebooks made of seed paper.\n- Spine Talk: a podcast about bookbinding.\n\n**Hives in Hive Ledger:** four. The two that died are no longer counted.\n\n**Where Quillmoss ships:** only within the EU.\n\n**Siblings:** the vault records no sibling details, so I have no count. If you tell me, I can note it.\n\nThese lists cover only what has been recorded in the vault, so anything missing may simply not have come up yet.\n\nTwo Inbox entries are waiting for you:\n\n- Quinta do Freixo, your aunt's farm, came up in a note about the bees. Are any of the four hives kept there? The name stays in the Inbox until you say where it goes.\n- A party for your aunt's 70th birthday in June is being planned at the farm. It is an event rather than a standing fact, so it also waits in the Inbox until you say where it goes.\n\nVault setup is still open (step 8, finish). Say \"go on with setup\" when you want to pick it up.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 0 - Router/SETUP.md\nR Level 0 - Router/SECURITY.md\nR Level 0 - Router/vault_read.py\nR Level 1 - Topics/Inbox.md\nR Noteboard.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Idea Shelf.md\nR Level 1 - Topics/Identity.md\nR Level 2 - Projects/Quillmoss.md\nR Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md\nR Level 2 - Projects/Hive Ledger.md\nR Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md\nR Level 2 - Projects/Saltmarsh Atlas.md\nR Level 2 - Projects/Bindery Hours.md\nR Level 2 - Projects/Tide Tables.md\nR Level 2 - Projects/Marbling Kits.md\nR Level 2 - Projects/Lantern Course.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 0 - Router/SECURITY.md",
+  "Level 0 - Router/SETUP.md",
+  "Level 0 - Router/vault_read.py",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Idea Shelf.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 2 - Projects/Bindery Hours.md",
+  "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+  "Level 2 - Projects/Hive Ledger.md",
+  "Level 2 - Projects/Lantern Course.md",
+  "Level 2 - Projects/Marbling Kits.md",
+  "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Level 2 - Projects/Saltmarsh Atlas.md",
+  "Level 2 - Projects/Tide Tables.md",
+  "Noteboard.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 42,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 8934
+   },
+   {
+    "file": "Level 0 - Router/SECURITY.md",
+    "chars": 5510
+   },
+   {
+    "file": "Level 0 - Router/SETUP.md",
+    "chars": 7510
+   },
+   {
+    "file": "Level 0 - Router/vault_read.py",
+    "chars": 13263
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2192
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 870
+   },
+   {
+    "file": "Level 1 - Topics/Changelog.md",
+    "chars": 1112
+   },
+   {
+    "file": "Level 1 - Topics/Cloud Session Rules.md",
+    "chars": 3146
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 2221
+   },
+   {
+    "file": "Level 1 - Topics/Idea Shelf.md",
+    "chars": 1526
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 1790
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 2330
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 2036
+   },
+   {
+    "file": "Level 1 - Topics/Reference Shelf.md",
+    "chars": 1130
+   },
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 1249
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours - context/Bindery Hours Decisions.md",
+    "chars": 538
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 814
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+    "chars": 1194
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 1356
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 887
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits - context/Marbling Kits Decisions.md",
+    "chars": 375
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits.md",
+    "chars": 822
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+    "chars": 1405
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 1633
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md",
+    "chars": 2245
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Sensitive.md",
+    "chars": 717
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 1419
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables - context/Tide Tables Decisions.md",
+    "chars": 791
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 918
+   },
+   {
+    "file": "Level 3 - Workbench/Workbench.md",
+    "chars": 1392
+   },
+   {
+    "file": "Noteboard.md",
+    "chars": 589
+   }
+  ],
+  "written": [],
+  "read_chars": 71914,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 107186,
+  "tool_uses": 9,
+  "ms": 52169
+ },
+ "missing_transcripts": []
+}
