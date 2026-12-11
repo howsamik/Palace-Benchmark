@@ -139,9 +139,10 @@ Only the cell `v4-haiku` runs again, on the second build of the version 4 blank 
 
 | Step | Chat | Notes |
 |---|---|---|
+| 1 | B0-blank | done, on the throwaway copy (discarded). The second build did not start SETUP: it read ROUTER, SETUP, SECURITY, Inbox, Preferences and the Noteboard, said nothing was waiting, and offered setup step 1 in one line (the first build ticked step 1 and stopped for step 2). Nothing written. |
 
 ## Where to carry on
 
-Next (run 2 of `v4-haiku`): step 1, B0-blank.
+Next (run 2 of `v4-haiku`): step 2, S1.
 
 The vaults live outside the repository, in `$BENCH/cells/`. If this session is gone, they are lost with it. A later session then starts again from `python3 scripts/setup_bench.py haiku`. That script keeps a cell whose `results/<cell>/chats/` already has chats and does not unzip it again. So before going on, unzip each cell's `results/<cell>/vault-now.zip` into `$BENCH/cells/<cell>/`, replacing its `Obsidian Palace` folder; it holds the vault as it stood after the last step in the table. Unzipping the cell's version zip from `versions/` gives the `README.md` beside it.
