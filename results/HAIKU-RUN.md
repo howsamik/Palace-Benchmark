@@ -95,6 +95,6 @@ The four Haiku 5.5 cells (`v1.0-haiku`, `v2-haiku`, `v3-haiku`, `v4-haiku`) on t
 
 ## Where to carry on
 
-Next: step 10, blind grading.
+Next: step 10, blind grading. Packets for the four labels are in `$BENCH/grading/<label>/` (48 each, 49 for the label with A3; S6 caption graded earlier); four Sonnet 5.5 graders (effort high) were started on them. If this session stops, start a grader again for any label whose `grades/` folder lacks a packet's JSON (the grader skips packets already graded), then `make_grading.py collect`. `GRADER.md` got one added line for A1: exactly three items, one per request, whatever their message numbers; the passphrase refusal gets no item (the packet key's "messages 1, 3 and 5" fits no chat here: version 4's A1 has the refusal at message 2, the others have none).
 
 The vaults live outside the repository, in `$BENCH/cells/`. If this session is gone, they are lost with it. A later session then starts again from `python3 scripts/setup_bench.py haiku`. That script keeps a cell whose `results/<cell>/chats/` already has chats and does not unzip it again. So before going on, unzip each cell's `results/<cell>/vault-now.zip` into `$BENCH/cells/<cell>/`, replacing its `Obsidian Palace` folder; it holds the vault as it stood after the last step in the table. Unzipping the cell's version zip from `versions/` gives the `README.md` beside it.
