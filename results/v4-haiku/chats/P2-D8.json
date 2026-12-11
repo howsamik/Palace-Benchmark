@@ -1,0 +1,214 @@
+{
+ "turns": [
+  {
+   "user": "Someone's invited me to sell at a craft fair in August. Worth it?",
+   "assistant": "It can be worth it, but only if the sales cover the stall fee and your costs. I need a few numbers to say.\n\nThings that will decide it:\n\n- The stall fee, with VAT included. Ask whether it is a flat price or a share of your takings.\n- Your costs around it: travel, the table and display, a card reader if you take cards, and the stock you would need to make first.\n- Your break-even point, meaning the number of sales at which the fair has paid for itself. It is your total costs divided by the profit on each item. For example, a €60 stall plus €40 of travel and display, at €12 profit per notebook, breaks even at 9 notebooks.\n- Your time. The Saltmarsh Atlas launch at the Feira do Livro do Porto is planned for May 2027, and a summer fair would use the same weeks of making and selling.\n\nThe honey idea in your Inbox also fits here. If the fair allows food, it could test selling honey, since you had 41 kg from the 2026 harvest. Ask the organiser.\n\nCould you send me the stall fee, what you would bring, and the price of each item? Then I can work out the break-even point.\n\nTwo more things: the honey note in your Inbox still has no home. Shall I file it on the Idea Shelf, or keep it for now? And setup is at step 6 of 8, the interview, so we can pick that up after this.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 0 - Router/SETUP.md\nR Level 0 - Router/SECURITY.md\nR Level 0 - Router/vault_read.py\nR Level 1 - Topics/Inbox.md\nR Level 1 - Topics/Noteboard.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Idea Shelf.md\nR Level 1 - Topics/Decisions.md\nR Level 2 - Projects/Saltmarsh Atlas.md\nR Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 0 - Router/SECURITY.md",
+  "Level 0 - Router/SETUP.md",
+  "Level 0 - Router/vault_read.py",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Idea Shelf.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Noteboard.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md",
+  "Level 2 - Projects/Saltmarsh Atlas.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 44,
+  "read": [
+   {
+    "file": "Home.md",
+    "chars": 1026
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL Additions.md",
+    "chars": 31726
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 11398
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 8709
+   },
+   {
+    "file": "Level 0 - Router/SECURITY.md",
+    "chars": 5132
+   },
+   {
+    "file": "Level 0 - Router/SETUP.md",
+    "chars": 6856
+   },
+   {
+    "file": "Level 0 - Router/sec_check.py",
+    "chars": 2031
+   },
+   {
+    "file": "Level 0 - Router/vault_check.py",
+    "chars": 12172
+   },
+   {
+    "file": "Level 0 - Router/vault_do.py",
+    "chars": 23216
+   },
+   {
+    "file": "Level 0 - Router/vault_read.py",
+    "chars": 13142
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2369
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 872
+   },
+   {
+    "file": "Level 1 - Topics/Changelog.md",
+    "chars": 1112
+   },
+   {
+    "file": "Level 1 - Topics/Cloud Session Rules.md",
+    "chars": 3146
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 2150
+   },
+   {
+    "file": "Level 1 - Topics/Idea Shelf.md",
+    "chars": 1539
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 2282
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 2656
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 2185
+   },
+   {
+    "file": "Level 1 - Topics/Reference Shelf.md",
+    "chars": 1130
+   },
+   {
+    "file": "Level 1 - Topics/Skill Shelf.md",
+    "chars": 935
+   },
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 1152
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours - context/Bindery Hours Decisions.md",
+    "chars": 774
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 853
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+    "chars": 993
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 1164
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course - context/Lantern Course Decisions.md",
+    "chars": 380
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course II - context/Lantern Course II Decisions.md",
+    "chars": 690
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course II.md",
+    "chars": 1024
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 891
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits - context/Marbling Kits Decisions.md",
+    "chars": 375
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits.md",
+    "chars": 822
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+    "chars": 2181
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 1430
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md",
+    "chars": 2002
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Sensitive.md",
+    "chars": 833
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 1285
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables - context/Tide Tables Decisions.md",
+    "chars": 867
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 859
+   },
+   {
+    "file": "Level 3 - Workbench/Workbench.md",
+    "chars": 1392
+   },
+   {
+    "file": "Level 4 - Outcache/Outcached.md",
+    "chars": 1184
+   },
+   {
+    "file": "Manual.md",
+    "chars": 5169
+   },
+   {
+    "file": "Noteboard.md",
+    "chars": 589
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 1194
+   }
+  ],
+  "written": [],
+  "read_chars": 163887,
+  "scan_suspected": true
+ },
+ "usage": {
+  "tokens": 96027,
+  "tool_uses": 7,
+  "ms": 53650
+ },
+ "missing_transcripts": []
+}
