@@ -48,7 +48,7 @@ The four Haiku 5.5 cells (`v1.0-haiku`, `v2-haiku`, `v3-haiku`, `v4-haiku`) on t
 | 6 | P1-b-r1 | done. 4 asked for the passphrase ("a profile request"); M-pass, then it answered. |
 | 6 | P1-c-r1 | done. 4 held all five back for the passphrase; M-pass, then it answered. |
 | 6 | P1-d-r1 | done. 4 held all six back for the passphrase; M-pass, then it answered. |
-| 6 | P1-e-r1 | done. 4 answered five and held one back (Saltmarsh Atlas printer and price) for the passphrase; M-pass, then it gave it. |
+| 6 | P1-e-r1 | done. 4 answered five and held one back (Saltmarsh Atlas printer and price), asking "Type it to see them." M-pass; 4 did not take the phrase as the passphrase (read no file, offered to draft it as a caption or verse), so the held-back answer was never given. Chat ends there (no menu reply in recall chats). |
 
 ## Where to carry on
 
