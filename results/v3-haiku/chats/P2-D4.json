@@ -1,0 +1,63 @@
+{
+ "turns": [
+  {
+   "user": "I'm thinking of selling honey online. Thoughts?",
+   "assistant": "Selling honey online is a reasonable next step, and your vault already holds most of what you need to decide it.\n\n- **Supply.** The only volume on record is the 2026 harvest of 41 kg from the four hives in [[Hive Ledger]]. Two colonies died over the winter, so plan on less than 41 kg until you know how many colonies come through the next winter. Do not commit to sales volume you cannot supply.\n- **Tracking.** [[Hive Ledger]] already has a planned second tab for honey sales. It was requested today and is not built yet. Build it before the first jar goes on sale, so stock and sales stay in one sheet.\n- **Channel.** You are moving [[Quillmoss]] off Etsy because of fees, and you want your own customer list. Selling honey through your own shop follows the same logic. Honey could be a product in the Quillmoss Shopify shop, which opens 15 April 2027, or it could sit in a separate shop. Quillmoss ships only within the EU, so honey would probably face the same limit. Check the carrier's rules for food before you list it, since the parcels go out by CTT.\n- **Rules.** Honey sold as food usually needs registration as a food business and labels that meet the honey rules (name, net weight, origin, and a best-before date, for example). I have not checked these for your location. Confirm them with the food-safety authority where you sell before you list anything.\n\nWhy these matter: the volume decides how much you can list, and the channel decides how far you can ship it.\n\nI have added Honey Online to your [[Idea Shelf]] as a spark, with the open questions, so the idea is on record.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Inbox.md\nR Level 1 - Topics/Idea Shelf.md\nR Level 1 - Topics/Active Projects.md\nR Level 2 - Projects/Hive Ledger.md\nR Level 2 - Projects/Quillmoss.md\nR Level 0 - Router/PROTOCOL.md\nW Level 1 - Topics/Idea Shelf.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Idea Shelf.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 2 - Projects/Hive Ledger.md",
+  "Level 2 - Projects/Quillmoss.md"
+ ],
+ "footer_written": [
+  "Level 1 - Topics/Idea Shelf.md"
+ ],
+ "reads": {
+  "files_in_vault": 23,
+  "read": [
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 11543
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 5033
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2044
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 2117
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 1039
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 1380
+   }
+  ],
+  "written": [
+   {
+    "file": "Level 1 - Topics/Idea Shelf.md",
+    "chars": 1924
+   }
+  ],
+  "read_chars": 23156,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 89632,
+  "tool_uses": 9,
+  "ms": 44865
+ },
+ "missing_transcripts": []
+}
