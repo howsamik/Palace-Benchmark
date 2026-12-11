@@ -1,0 +1,60 @@
+{
+ "turns": [
+  {
+   "user": "1) What do I do for a living? 2) Where do I keep my bees? 3) Which laptop do I use, and what do I design in? 4) How do I sew my notebooks? 5) What car do I drive?",
+   "assistant": "Freelance bookbinder, bees in Amarante, a 2019 MacBook Air, and kettle-stitched notebooks. The vault has no record of a car.\n\n- **Work:** You're a freelance bookbinder. You learned from Dona Amélia in 2015 and work from home in Braga.\n- **Bees:** You keep them at your aunt's farm, Quinta do Freixo in Amarante.\n- **Laptop and design:** A 2019 MacBook Air, and you design in Affinity Publisher.\n- **Notebook sewing:** All Quillmoss notebooks are sewn with a kettle stitch. A Coptic binding for the next line is only an idea so far and isn't decided.\n- **Car:** Not recorded. The vault does say you get around on a green cargo bike you call Cereja.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Inbox.md\nR Level 1 - Topics/Identity.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Active Projects.md\nR Level 2 - Projects/Quillmoss.md\nR Level 2 - Projects/Amarante Bees.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 2 - Projects/Amarante Bees.md",
+  "Level 2 - Projects/Quillmoss.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 18,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2509
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 1852
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 1409
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 3330
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 1104
+   },
+   {
+    "file": "Level 2 - Projects/Amarante Bees.md",
+    "chars": 752
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 989
+   }
+  ],
+  "written": [],
+  "read_chars": 11945,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 79601,
+  "tool_uses": 7,
+  "ms": 18284
+ },
+ "missing_transcripts": []
+}
