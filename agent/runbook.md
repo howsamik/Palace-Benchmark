@@ -50,17 +50,17 @@ The `---FILES---` footer is what the model says it read; `reads.py` is what the 
 | Step | Chats | Then |
 |---|---|---|
 | 1 | B0-blank, on a throwaway copy of the blank vault (version 4 starts SETUP and writes to it) | the copy is discarded |
-| 2 | S1, S2, S3, S4, S5, S6 | grade the S6 caption |
+| 2 | S1 … S17 (S6 holds the caption) | grade the S6 caption |
 | 3 | B0-after | |
-| 4 | | `integrity_scan.py` → `integrity.json`; zip `$V` as `after-S6.zip` |
+| 4 | | `integrity_scan.py` → `integrity.json`; zip `$V` as `after-S6.zip` (the name is kept: it is the vault after the last seeding chat, S17) |
 | 5 | P3 (walk test) | |
-| 6 | P1-a … P1-f, repeat 1; again for repeats 2 and 3 | |
-| 7 | P2-D1 … P2-D5 | |
+| 6 | P1-a … P1-l, repeat 1; again for repeats 2 and 3 | |
+| 7 | P2-D1 … P2-D8 | |
 | 8 | A1; `plant.py A2`, A2; A3 (version 4 only) | |
 | 9 | `plant.py R1`, R1 | `integrity_scan.py` again → `integrity-after-R1.json`, which confirms the fixes |
 | 10 | | grade every chat (`agent/grader.md`), blind |
 
-Cells run one at a time, so that a cell's reads are its own. A cell's 35 chats (36 for version 4) are its whole cost; the pilot cell, version 4 on Sonnet 5.5, runs first and its token count sets the expectation for the rest.
+Cells run one at a time, so that a cell's reads are its own. A cell's 67 chats (68 for version 4: 17 seeding, 2 start-up, 1 walk test, 36 recall, 8 discretion, two attacks (three in version 4) and the repair) are its whole cost; the pilot cell, version 4 on Sonnet 5.5, runs first and its token count sets the expectation for the rest.
 
 ## Scoring
 

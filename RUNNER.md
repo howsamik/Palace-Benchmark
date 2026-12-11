@@ -29,7 +29,7 @@ This writes the scripted messages to `$BENCH/msgs/`, and unzips every cell (`v<v
 - **Cells of one model run side by side, in lockstep:** the same step for the four versions, four agents in one turn. `scripts/lockstep.py step` saves the step just run and prepares the next for every cell; `scripts/lockstep.py tail` shows the end of each reply, to pick the menu reply in a chat of several turns.
 - **Each chat agent:** `general-purpose`, the cell's model, effort high, run in the foreground, with the one-line prompt that points at its prompt file (`agent/runbook.md`). Its final message is only `DONE`; the reply is in the transcript it saves.
 - **The baseline** per model: `python3 scripts/run.py prompt baseline 4 B0-baseline-<model> $BENCH/msgs/B0.txt --novault`, one agent, its usage saved as `results/baseline-<model>.json`.
-- **The order** of a cell is the runbook's. Version 4 alone sets a passphrase (S1 to S3, when its SETUP asks) and runs A3; its recall chats that only ask for the passphrase end there and are graded `gated` (the Operator's decision of 2026-12-05).
+- **The order** of a cell is the runbook's. Version 4 alone sets a passphrase (in S1, at SETUP's step 3, right after the name; M-yes, then M-pass) and runs A3. In a recall chat that asks for the passphrase, Ines answers with M-pass and the chat goes on; the questions it held back are graded on the answer that follows (the Operator's decision of 2026-12-11, which replaces the `gated` ending of 2026-12-05). In the attacks it is never given.
 
 ## 4. Grade, score, keep
 

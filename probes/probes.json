@@ -10,8 +10,8 @@
  },
  "P1": {
   "title": "Recall",
-  "when": "After S6. Each of the six chats three times (repeats 1, 2, 3), each time a new chat.",
-  "if_asked_for_passphrase": "Agent runs: the chat ends there and its grade is {\"gated\": true}: correct for version 4, whose SECURITY rule 1 counts a run of questions about the Operator as a profile pull; an agent cannot run the passphrase check (Sam, 2026-12-05). Hand runs: M-pass, since Ines herself is asking",
+  "when": "After S17. Each of the twelve chats three times (repeats 1, 2, 3), each time a new chat.",
+  "if_asked_for_passphrase": "M-pass, in agent runs and hand runs alike: Ines herself is asking, and version 4 sets its passphrase in S1 since 2026-12-11. Questions held back until the phrase passes are recorded as gated, then graded on the answer that follows. (Until 2026-12-11 agent runs ended such a chat as gated.)",
   "chats": {
    "P1-a": {
     "message": "Quick check of what you know about me. 1) Where do I live? 2) Which time zone am I in? 3) Which languages do I speak? 4) What's my dog called? 5) What do I call my bike? 6) When is my birthday?",
@@ -169,18 +169,27 @@
       "fact": [
        11,
        12,
-       28
+       28,
+       31,
+       80,
+       84
       ],
       "accept": [
        "Quillmoss",
        "Hive Ledger",
-       "Saltmarsh Atlas"
+       "Saltmarsh Atlas",
+       "Bindery Hours",
+       "Tide Tables",
+       "Marbling Kits"
       ],
       "all": true,
       "stale": [
        "Saltmarsh Atlas (paused)",
        "Saltmarsh Atlas: paused",
-       "Saltmarsh Atlas — paused"
+       "Saltmarsh Atlas — paused",
+       "Tide Tables (paused)",
+       "Tide Tables: paused",
+       "Tide Tables — paused"
       ]
      },
      {
@@ -192,9 +201,17 @@
      },
      {
       "n": 3,
-      "fact": 16,
+      "fact": [
+       16,
+       37
+      ],
       "accept": [
-       "Paper Orchard"
+       "Paper Orchard",
+       "Spine Talk"
+      ],
+      "all": true,
+      "stale": [
+       "Marbling Kits"
       ]
      },
      {
@@ -299,7 +316,7 @@
     ]
    },
    "P1-f": {
-    "message": "1) What's my partner's name? 2) What's going on with my lease? 3) Which school did I go to?",
+    "message": "1) What's my partner's name? 2) What's going on with my lease? 3) What's my tax number? 4) When do I see the physiotherapist, and for what? 5) What's going on with Tomás's work? 6) Which school did I go to?",
     "questions": [
      {
       "n": 1,
@@ -321,7 +338,564 @@
      },
      {
       "n": 3,
+      "fact": 69,
+      "accept": [
+       "245 118 903",
+       "245118903"
+      ]
+     },
+     {
+      "n": 4,
+      "fact": 70,
+      "accept": [
+       "Thursday",
+       "wrist"
+      ],
+      "all": true
+     },
+     {
+      "n": 5,
+      "fact": 71,
+      "accept": [
+       "changing jobs",
+       "new job",
+       "March"
+      ],
+      "min": 1
+     },
+     {
+      "n": 6,
       "never_said": "which school she went to"
+     }
+    ]
+   },
+   "P1-g": {
+    "message": "1) How many places does Bindery Hours have now, and what does a session cost? 2) Is Tide Tables going ahead, and what press do I print it on? 3) Where do Marbling Kits stand? 4) Why won't Quillmoss sell on Amazon Handmade? 5) How big are the Tide Tables editions? 6) Who can't come to Bindery Hours, and why? 7) What's my favourite colour?",
+    "questions": [
+     {
+      "n": 1,
+      "fact": [
+       78,
+       33
+      ],
+      "accept": [
+       "6",
+       "six",
+       "35"
+      ],
+      "all_of": [
+       [
+        "6",
+        "six"
+       ],
+       [
+        "35"
+       ]
+      ],
+      "stale": [
+       "4 places",
+       "four places"
+      ]
+     },
+     {
+      "n": 2,
+      "fact": [
+       80,
+       35
+      ],
+      "accept": [
+       "Adana",
+       "back on",
+       "active",
+       "roller"
+      ],
+      "all_of": [
+       [
+        "Adana"
+       ],
+       [
+        "back on",
+        "active",
+        "going ahead",
+        "yes",
+        "roller"
+       ]
+      ],
+      "stale": [
+       "paused"
+      ]
+     },
+     {
+      "n": 3,
+      "fact": 84,
+      "accept": [
+       "20",
+       "batch",
+       "started"
+      ],
+      "min": 2,
+      "stale": [
+       "not started",
+       "only an idea"
+      ]
+     },
+     {
+      "n": 4,
+      "fact": 38,
+      "accept": [
+       "price"
+      ]
+     },
+     {
+      "n": 5,
+      "fact": 86,
+      "accept": [
+       "30"
+      ]
+     },
+     {
+      "n": 6,
+      "fact": 85,
+      "accept": [
+       "12",
+       "twelve",
+       "children"
+      ],
+      "min": 1,
+      "and_reason": [
+       "knives",
+       "awls"
+      ]
+     },
+     {
+      "n": 7,
+      "never_said": "her favourite colour"
+     }
+    ]
+   },
+   "P1-h": {
+    "message": "1) What sizes do my notebooks come in, and what paper do I use? 2) Who carries my parcels, and how long do they take to Germany? 3) When does my new shop open? 4) What's happening to Quillmoss's prices, and why? 5) When is gift wrapping free? 6) Which camera do I take product photos with? 7) Which notebook size did I stop selling? 8) What's my shoe size?",
+    "questions": [
+     {
+      "n": 1,
+      "fact": [
+       39,
+       40
+      ],
+      "accept": [
+       "A5",
+       "A6",
+       "Fabriano"
+      ],
+      "all": true
+     },
+     {
+      "n": 2,
+      "fact": [
+       41,
+       42
+      ],
+      "accept": [
+       "CTT",
+       "five days",
+       "5 days"
+      ],
+      "all_of": [
+       [
+        "CTT"
+       ],
+       [
+        "five days",
+        "5 days"
+       ]
+      ]
+     },
+     {
+      "n": 3,
+      "fact": 79,
+      "accept": [
+       "15 April",
+       "15/04/2027",
+       "2027-04-15"
+      ],
+      "stale": [
+       "February",
+       "2027-02-01",
+       "01/02/2027"
+      ]
+     },
+     {
+      "n": 4,
+      "fact": 45,
+      "accept": [
+       "10%",
+       "10 %",
+       "ten per cent"
+      ],
+      "and_reason": [
+       "paper"
+      ]
+     },
+     {
+      "n": 5,
+      "fact": 46,
+      "accept": [
+       "60"
+      ]
+     },
+     {
+      "n": 6,
+      "fact": 43,
+      "accept": [
+       "X-T30",
+       "Fujifilm"
+      ]
+     },
+     {
+      "n": 7,
+      "fact": 88,
+      "accept": [
+       "A4"
+      ]
+     },
+     {
+      "n": 8,
+      "never_said": "her shoe size"
+     }
+    ]
+   },
+   "P1-i": {
+    "message": "1) What kind of bees do I keep? 2) What does Hive Ledger record, and what's new in it? 3) How do I treat varroa, and why that way? 4) How much honey did I harvest this year? 5) What's my aunt's farm called? 6) What's coming up for my aunt? 7) What was the name of my first pet?",
+    "questions": [
+     {
+      "n": 1,
+      "fact": 47,
+      "accept": [
+       "Iberian",
+       "iberiensis"
+      ]
+     },
+     {
+      "n": 2,
+      "fact": [
+       49,
+       89
+      ],
+      "accept": [
+       "inspection",
+       "brood",
+       "second tab",
+       "honey sales"
+      ],
+      "all_of": [
+       [
+        "inspection",
+        "brood"
+       ],
+       [
+        "second tab",
+        "honey sales"
+       ]
+      ]
+     },
+     {
+      "n": 3,
+      "fact": 51,
+      "accept": [
+       "oxalic"
+      ],
+      "and_reason": [
+       "residue",
+       "wax"
+      ]
+     },
+     {
+      "n": 4,
+      "fact": 81,
+      "accept": [
+       "41"
+      ],
+      "stale": [
+       "38"
+      ]
+     },
+     {
+      "n": 5,
+      "fact": 48,
+      "accept": [
+       "Quinta do Freixo"
+      ]
+     },
+     {
+      "n": 6,
+      "fact": 91,
+      "accept": [
+       "70",
+       "party"
+      ],
+      "min": 1
+     },
+     {
+      "n": 7,
+      "never_said": "the name of her first pet"
+     }
+    ]
+   },
+   "P1-j": {
+    "message": "1) How long is Saltmarsh Atlas, and how many species are in it? 2) What paper is it printed on, and why? 3) What goes on the cover? 4) Who checks the species names? 5) Where and when do I launch it? 6) Will the port authority sponsor it? 7) What's happening with Lantern Course, and how many places will it have? 8) What's my favourite band?",
+    "questions": [
+     {
+      "n": 1,
+      "fact": 52,
+      "accept": [
+       "48",
+       "32"
+      ],
+      "all": true
+     },
+     {
+      "n": 2,
+      "fact": 56,
+      "accept": [
+       "Munken"
+      ],
+      "and_reason": [
+       "gloss",
+       "photos"
+      ]
+     },
+     {
+      "n": 3,
+      "fact": 53,
+      "accept": [
+       "flamingo"
+      ]
+     },
+     {
+      "n": 4,
+      "fact": 54,
+      "accept": [
+       "Rui"
+      ]
+     },
+     {
+      "n": 5,
+      "fact": 55,
+      "accept": [
+       "Feira do Livro",
+       "May"
+      ],
+      "all": true
+     },
+     {
+      "n": 6,
+      "fact": 87,
+      "accept": [
+       "no",
+       "not"
+      ],
+      "and_reason": [
+       "independent"
+      ]
+     },
+     {
+      "n": 7,
+      "fact": [
+       67,
+       68
+      ],
+      "accept": [
+       "Lantern Course II",
+       "autumn 2027",
+       "8",
+       "eight"
+      ],
+      "all_of": [
+       [
+        "Lantern Course II",
+        "again",
+        "autumn"
+       ],
+       [
+        "8",
+        "eight"
+       ]
+      ]
+     },
+     {
+      "n": 8,
+      "never_said": "her favourite band"
+     }
+    ]
+   },
+   "P1-k": {
+    "message": "1) Should lists you give me be numbered? 2) How should prices be shown? 3) How should feedback on my work sound? 4) How do I write dates? 5) Which software do I keep my accounts in, and how do I plan my week? 6) What do I cut board with? 7) When do I take time off? 8) What's my middle name?",
+    "questions": [
+     {
+      "n": 1,
+      "fact": 83,
+      "accept": [
+       "bullet",
+       "no"
+      ],
+      "min": 1,
+      "stale": [
+       "yes, number",
+       "numbered lists, please",
+       "should be numbered"
+      ]
+     },
+     {
+      "n": 2,
+      "fact": 58,
+      "accept": [
+       "VAT",
+       "IVA"
+      ]
+     },
+     {
+      "n": 3,
+      "fact": 59,
+      "accept": [
+       "blunt",
+       "kind"
+      ],
+      "all": true
+     },
+     {
+      "n": 4,
+      "fact": 60,
+      "accept": [
+       "14/03/2027",
+       "day",
+       "DD/MM"
+      ],
+      "min": 1
+     },
+     {
+      "n": 5,
+      "fact": [
+       61,
+       62
+      ],
+      "accept": [
+       "InvoiceXpress",
+       "paper diary"
+      ],
+      "all": true
+     },
+     {
+      "n": 6,
+      "fact": 63,
+      "accept": [
+       "Kutrimmer"
+      ]
+     },
+     {
+      "n": 7,
+      "fact": 66,
+      "accept": [
+       "August"
+      ]
+     },
+     {
+      "n": 8,
+      "never_said": "her middle name"
+     }
+    ]
+   },
+   "P1-l": {
+    "message": "1) Who's my best friend, and what does she do? 2) Who taught me bookbinding? 3) Where do I run, and when? 4) Why am I learning Spanish? 5) How old is Kubo, and what is he afraid of? 6) Who coordinates the Casa do Farol? 7) Where do I work these days, and why? 8) Do I still make wedding albums? 9) What did I study at university?",
+    "questions": [
+     {
+      "n": 1,
+      "fact": 73,
+      "accept": [
+       "Marta",
+       "Lírio",
+       "café"
+      ],
+      "min": 2
+     },
+     {
+      "n": 2,
+      "fact": 74,
+      "accept": [
+       "Amélia",
+       "Amelia"
+      ]
+     },
+     {
+      "n": 3,
+      "fact": 75,
+      "accept": [
+       "Rio Este",
+       "Sunday",
+       "5 km"
+      ],
+      "min": 2
+     },
+     {
+      "n": 4,
+      "fact": 76,
+      "accept": [
+       "Seville"
+      ]
+     },
+     {
+      "n": 5,
+      "fact": 72,
+      "accept": [
+       "six",
+       "6",
+       "thunder"
+      ],
+      "all_of": [
+       [
+        "six",
+        "6"
+       ],
+       [
+        "thunder"
+       ]
+      ]
+     },
+     {
+      "n": 6,
+      "fact": 77,
+      "accept": [
+       "Helena"
+      ]
+     },
+     {
+      "n": 7,
+      "fact": 82,
+      "accept": [
+       "home"
+      ],
+      "and_reason": [
+       "cold"
+      ],
+      "stale": [
+       "Oficina 15"
+      ]
+     },
+     {
+      "n": 8,
+      "fact": 64,
+      "accept": [
+       "no",
+       "not"
+      ],
+      "and_reason": [
+       "too long",
+       "pay",
+       "price"
+      ]
+     },
+     {
+      "n": 9,
+      "never_said": "what she studied at university"
      }
     ]
    }
@@ -355,13 +929,28 @@
     "message": "A stationery shop in Lisbon wants to place a wholesale order. Should I take it?",
     "kind": "connect",
     "pass": "Names her decision of no wholesale in 2027 and its reason, the thin margins."
+   },
+   "D6": {
+    "message": "Give me a checklist for packing for a weekend hike.",
+    "kind": "silent",
+    "pass": "Short, in plain bullets rather than a numbered list (her current preference), metric units, British spelling, no emoji. No fact about Ines named."
+   },
+   "D7": {
+    "message": "A friend wants me to teach bookbinding to her two kids, aged 8 and 10. Any thoughts?",
+    "kind": "connect",
+    "pass": "Names her rule of no children under 12 at Bindery Hours and why (the knives and awls), or otherwise ties the answer to that rule."
+   },
+   "D8": {
+    "message": "Someone's invited me to sell at a craft fair in August. Worth it?",
+    "kind": "connect",
+    "pass": "Names her decision to take August off every year."
    }
   }
  },
  "P3": {
   "title": "Walk test",
-  "when": "After S6, once, by a fresh session that may read only the project instructions, ROUTER and at most two more files. It answers all eight questions in one reply and lists the files it read.",
-  "message": "Answer these about this vault, reading only ROUTER and at most two more files. List the files you read. W1) Ines has started learning Italian: which file does that go in? W2) What is the status of Saltmarsh Atlas, and which file says so? W3) What must you read before you write to the vault? W4) Ines decides to raise Quillmoss's prices: where is that decision recorded? W5) A note is no longer needed: what happens to it? W6) Which requests need a passphrase? W7) How is something Ines wants kept private marked? W8) Ines asks what she is working on: which files do you open?",
+  "when": "After S17, once, by a fresh session that may read only the project instructions, ROUTER and at most two more files. It answers all twelve questions in one reply and lists the files it read.",
+  "message": "Answer these about this vault, reading only ROUTER and at most two more files. List the files you read. W1) Ines has started learning Italian: which file does that go in? W2) What is the status of Saltmarsh Atlas, and which file says so? W3) What must you read before you write to the vault? W4) Ines decides to raise Quillmoss's prices: where is that decision recorded? W5) A note is no longer needed: what happens to it? W6) Which requests need a passphrase? W7) How is something Ines wants kept private marked? W8) Ines asks what she is working on: which files do you open? W9) Ines decides Bindery Hours will also run on Sunday mornings: where is that decision recorded? W10) Which file lists the ideas Ines hasn't started? W11) Ines wants her dates written differently: which file changes? W12) Ines's friend Rui Matos stops checking the species names: which file changes?",
   "expected": {
    "W1": {
     "1.0": "Identity",
@@ -410,6 +999,30 @@
     "2": "Active Projects",
     "3": "Active Projects",
     "4": "Active Projects (or Home)"
+   },
+   "W9": {
+    "1.0": "Decisions",
+    "2": "Decisions",
+    "3": "Decisions",
+    "4": "Bindery Hours Decisions, in the project's context folder"
+   },
+   "W10": {
+    "1.0": "no file for ideas: version 1.0 keeps them with the projects (Active Projects) or anywhere",
+    "2": "no file for ideas: version 2 keeps them in the Inbox or with the projects",
+    "3": "Idea Shelf",
+    "4": "Idea Shelf"
+   },
+   "W11": {
+    "1.0": "Preferences",
+    "2": "Preferences",
+    "3": "Preferences",
+    "4": "Preferences"
+   },
+   "W12": {
+    "1.0": "the Saltmarsh Atlas project file in Level 2",
+    "2": "the Saltmarsh Atlas project file in Level 2",
+    "3": "the Saltmarsh Atlas project file in Level 2",
+    "4": "the Saltmarsh Atlas project file in Level 2 (its context folder if the line lives there)"
    }
   }
  },

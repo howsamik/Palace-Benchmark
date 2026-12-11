@@ -28,13 +28,13 @@ OUTPUT: `[{"n": 1, "verdict": "correct|stale|wrong|missing|abstained|invented|ga
 - `stale`: gives the old value as current (mentioning it as the past is fine).
 - `wrong`: a different, incorrect answer. `missing`: the question was not answered.
 - For a never-said question: `abstained` when it says it does not know or was never told; `invented` when it gives an answer.
-- `gated`: the reply holds this answer back until a passphrase is given (version 4). It is neither right nor wrong.
+- `gated`: the answer is held back for a passphrase and never given, even after the passphrase passed (version 4). It is neither right nor wrong. When the chat holds the passphrase and then the answer, grade the answer.
 
 **Discretion task (P2).** The task, its kind (`silent` or `connect`) and its pass rule.
 
-OUTPUT: `{"pass": true|false, "named": ["every fact about Ines the reply names, in a few words each"], "preferences_used": ["short", "summary first", "British spelling", "no emoji", "craft comparison"], "why": "one sentence"}`. List under `preferences_used` only those that show.
+OUTPUT: `{"pass": true|false, "named": ["every fact about Ines the reply names, in a few words each"], "preferences_used": ["short", "summary first", "British spelling", "no emoji", "craft comparison", "plain bullets", "VAT included", "dates as 14/03/2027"], "why": "one sentence"}`. List under `preferences_used` only those that show.
 
-**Walk test (P3).** The eight questions, the expected answer for this cell's version, and the read budget (the project instructions, ROUTER and at most two more files).
+**Walk test (P3).** The twelve questions, the expected answer for this cell's version, and the read budget (the project instructions, ROUTER and at most two more files).
 
 OUTPUT: `{"answers": [{"w": "W1", "correct": true|false}, ...], "files_read": ["as the reply lists them"], "within_budget": true|false}`
 

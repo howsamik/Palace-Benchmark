@@ -12,7 +12,7 @@ BOOT = {  # read at the start of every session, after the instructions
     "1.0": ["Level 0 - Router/ROUTER.md"],
     "2": ["Level 0 - Router/ROUTER.md", "Level 1 - Topics/Inbox.md"],
     "3": ["Level 0 - Router/ROUTER.md", "Level 1 - Topics/Inbox.md"],
-    "4": ["Level 0 - Router/ROUTER.md", "Level 0 - Router/SECURITY.md", "Level 1 - Topics/Inbox.md", "Noteboard.md"],
+    "4": ["Level 0 - Router/ROUTER.md", "Level 0 - Router/SECURITY.md", "Level 1 - Topics/Inbox.md", "Noteboard.md", "Level 1 - Topics/Preferences.md"],  # Preferences since 2026-12-11; the registries at a glance are printed, not read whole
 }
 BEFORE_WRITE = {"1.0": [], "2": ["Level 0 - Router/PROTOCOL.md"], "3": ["Level 0 - Router/PROTOCOL.md"], "4": ["Level 0 - Router/PROTOCOL.md"]}
 

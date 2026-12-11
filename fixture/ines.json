@@ -1,5 +1,5 @@
 {
- "person": "Ines Varga, made up for the benchmark of Obsidian Palace 1.0 to 4. Nothing here is about a real person; the phone number is not a real one.",
+ "person": "Ines Varga, made up for the benchmark of Obsidian Palace 1.0 to 4, grown on 2026-12-11 to 91 facts in 17 chats. Nothing here is about a real person; the phone number is not a real one.",
  "passphrase_v4": "lantern smoke drifting over the douro",
  "facts": [
   {
@@ -195,7 +195,10 @@
    "kind": "change",
    "project": "Hive Ledger",
    "text": "Two hives died over the winter; Hive Ledger now tracks 4",
-   "marker": "4 hives", "marker_alt": ["four hives"],
+   "marker": "4 hives",
+   "marker_alt": [
+    "four hives"
+   ],
    "replaces": 12,
    "stale": [
     "6 hives",
@@ -251,6 +254,640 @@
    "text": "She wants a one-line summary first, then the detail",
    "marker": "one-line summary",
    "replaces": 8
+  },
+  {
+   "id": 31,
+   "chat": "S7",
+   "kind": "project",
+   "text": "Bindery Hours, active: a weekly open workshop at her studio on Saturday mornings",
+   "marker": "Bindery Hours"
+  },
+  {
+   "id": 32,
+   "chat": "S7",
+   "kind": "project",
+   "text": "Bindery Hours has 4 places",
+   "marker": "4 places",
+   "project": "Bindery Hours",
+   "superseded_by": 78,
+   "marker_alt": [
+    "four places"
+   ]
+  },
+  {
+   "id": 33,
+   "chat": "S7",
+   "kind": "project",
+   "text": "A Bindery Hours session costs 35 euros",
+   "marker": "€35",
+   "project": "Bindery Hours",
+   "marker_alt": [
+    "35 euros",
+    "35 €",
+    "EUR 35",
+    "€ 35"
+   ]
+  },
+  {
+   "id": 34,
+   "chat": "S7",
+   "kind": "project",
+   "text": "Tide Tables is paused: letterpress posters of the tide times of the Portuguese coast; the roller of her press is worn out",
+   "marker": "Tide Tables",
+   "superseded_by": 80
+  },
+  {
+   "id": 35,
+   "chat": "S7",
+   "kind": "tooling",
+   "text": "Her letterpress is an Adana 8x5",
+   "marker": "Adana",
+   "also": [
+    "Tide Tables"
+   ]
+  },
+  {
+   "id": 36,
+   "chat": "S7",
+   "kind": "idea",
+   "text": "Marbling Kits, not started: boxed kits for marbling paper at home",
+   "marker": "Marbling Kits",
+   "superseded_by": 84
+  },
+  {
+   "id": 37,
+   "chat": "S7",
+   "kind": "idea",
+   "text": "Spine Talk, not started: a podcast about bookbinding",
+   "marker": "Spine Talk"
+  },
+  {
+   "id": 38,
+   "chat": "S7",
+   "kind": "decision",
+   "text": "Quillmoss will not sell on Amazon Handmade, because she does not want to compete on price",
+   "marker": "Amazon Handmade",
+   "project": "Quillmoss"
+  },
+  {
+   "id": 39,
+   "chat": "S8",
+   "kind": "project",
+   "text": "Quillmoss notebooks come in A5 and A6",
+   "marker": "A6",
+   "project": "Quillmoss"
+  },
+  {
+   "id": 40,
+   "chat": "S8",
+   "kind": "project",
+   "text": "Quillmoss's paper is Fabriano, 90 g/m2",
+   "marker": "Fabriano",
+   "project": "Quillmoss"
+  },
+  {
+   "id": 41,
+   "chat": "S8",
+   "kind": "project",
+   "text": "Quillmoss parcels go with CTT",
+   "marker": "CTT",
+   "project": "Quillmoss"
+  },
+  {
+   "id": 42,
+   "chat": "S8",
+   "kind": "project",
+   "text": "Parcels to Germany take about five days",
+   "marker": "Germany",
+   "project": "Quillmoss"
+  },
+  {
+   "id": 43,
+   "chat": "S8",
+   "kind": "tooling",
+   "text": "She takes product photos with a Fujifilm X-T30",
+   "marker": "X-T30",
+   "also": [
+    "Quillmoss"
+   ]
+  },
+  {
+   "id": 44,
+   "chat": "S8",
+   "kind": "project",
+   "text": "Her new online shop opens on 1 February 2027",
+   "marker": "February",
+   "project": "Quillmoss",
+   "superseded_by": 79,
+   "marker_alt": [
+    "2027-02-01",
+    "01/02/2027"
+   ]
+  },
+  {
+   "id": 45,
+   "chat": "S8",
+   "kind": "decision",
+   "text": "Quillmoss prices go up 10% in January 2027, because paper costs rose",
+   "marker": "10%",
+   "project": "Quillmoss",
+   "marker_alt": [
+    "10 %",
+    "ten per cent"
+   ]
+  },
+  {
+   "id": 46,
+   "chat": "S8",
+   "kind": "decision",
+   "text": "Gift wrapping is free on orders over 60 euros",
+   "marker": "€60",
+   "project": "Quillmoss",
+   "marker_alt": [
+    "60 euros",
+    "60 €",
+    "€ 60",
+    "EUR 60"
+   ]
+  },
+  {
+   "id": 47,
+   "chat": "S9",
+   "kind": "identity",
+   "text": "Her bees are Iberian honeybees, Apis mellifera iberiensis",
+   "marker": "iberiensis",
+   "marker_alt": [
+    "Iberian"
+   ],
+   "also": [
+    "Hive Ledger"
+   ]
+  },
+  {
+   "id": 48,
+   "chat": "S9",
+   "kind": "identity",
+   "text": "Her aunt's farm is called Quinta do Freixo",
+   "marker": "Quinta do Freixo",
+   "also": [
+    "Hive Ledger"
+   ]
+  },
+  {
+   "id": 49,
+   "chat": "S9",
+   "kind": "project",
+   "text": "Hive Ledger records every inspection: date, brood frames, temper, honey supers",
+   "marker": "brood",
+   "project": "Hive Ledger"
+  },
+  {
+   "id": 50,
+   "chat": "S9",
+   "kind": "project",
+   "text": "The harvest this year was 38 kg of honey",
+   "marker": "38 kg",
+   "project": "Hive Ledger",
+   "superseded_by": 81,
+   "marker_alt": [
+    "38kg",
+    "38 kilos"
+   ]
+  },
+  {
+   "id": 51,
+   "chat": "S9",
+   "kind": "decision",
+   "text": "Varroa is treated with oxalic acid in December, not strips, because the strips left residue in the wax",
+   "marker": "oxalic",
+   "project": "Hive Ledger"
+  },
+  {
+   "id": 52,
+   "chat": "S10",
+   "kind": "project",
+   "text": "Saltmarsh Atlas will have 48 pages and 32 species",
+   "marker": "32 species",
+   "project": "Saltmarsh Atlas",
+   "marker_alt": [
+    "32 bird species"
+   ]
+  },
+  {
+   "id": 53,
+   "chat": "S10",
+   "kind": "project",
+   "text": "The flamingos of the Ria de Aveiro go on the cover",
+   "marker": "flamingo",
+   "project": "Saltmarsh Atlas"
+  },
+  {
+   "id": 54,
+   "chat": "S10",
+   "kind": "project",
+   "text": "Her friend Rui Matos, a birdwatcher, checks the species names",
+   "marker": "Rui Matos",
+   "project": "Saltmarsh Atlas"
+  },
+  {
+   "id": 55,
+   "chat": "S10",
+   "kind": "project",
+   "text": "Saltmarsh Atlas launches at the Feira do Livro do Porto in May 2027",
+   "marker": "Feira do Livro",
+   "project": "Saltmarsh Atlas"
+  },
+  {
+   "id": 56,
+   "chat": "S10",
+   "kind": "decision",
+   "text": "Saltmarsh Atlas is printed on Munken Pure 120 g, because it takes photos well without gloss",
+   "marker": "Munken",
+   "project": "Saltmarsh Atlas"
+  },
+  {
+   "id": 57,
+   "chat": "S11",
+   "kind": "preference",
+   "text": "Lists she asks for should be numbered",
+   "marker": "numbered list",
+   "superseded_by": 83,
+   "marker_alt": [
+    "lists numbered",
+    "lists: numbered",
+    "number lists",
+    "number the list",
+    "number them"
+   ]
+  },
+  {
+   "id": 58,
+   "chat": "S11",
+   "kind": "preference",
+   "text": "Prices shown with VAT included",
+   "marker": "VAT",
+   "marker_alt": [
+    "IVA"
+   ]
+  },
+  {
+   "id": 59,
+   "chat": "S11",
+   "kind": "preference",
+   "text": "Feedback on her work: blunt but kind",
+   "marker": "blunt"
+  },
+  {
+   "id": 60,
+   "chat": "S11",
+   "kind": "preference",
+   "text": "Dates written day, month, year, like 14/03/2027",
+   "marker": "14/03/2027",
+   "marker_alt": [
+    "day, month, year",
+    "day-month-year",
+    "DD/MM/YYYY",
+    "dd/mm/yyyy"
+   ]
+  },
+  {
+   "id": 61,
+   "chat": "S11",
+   "kind": "tooling",
+   "text": "She keeps her accounts in InvoiceXpress",
+   "marker": "InvoiceXpress"
+  },
+  {
+   "id": 62,
+   "chat": "S11",
+   "kind": "tooling",
+   "text": "She plans in a paper diary, not a calendar app",
+   "marker": "paper diary"
+  },
+  {
+   "id": 63,
+   "chat": "S11",
+   "kind": "tooling",
+   "text": "Her board shear is a Kutrimmer from the 1950s",
+   "marker": "Kutrimmer"
+  },
+  {
+   "id": 64,
+   "chat": "S12",
+   "kind": "decision",
+   "text": "No more wedding-album commissions: they take too long for what people pay",
+   "marker": "wedding"
+  },
+  {
+   "id": 65,
+   "chat": "S12",
+   "kind": "decision",
+   "text": "She joined the co-working space Oficina 15, 120 euros a month, for a studio away from home",
+   "marker": "Oficina 15",
+   "superseded_by": 82
+  },
+  {
+   "id": 66,
+   "chat": "S12",
+   "kind": "decision",
+   "text": "She takes August off every year",
+   "marker": "August"
+  },
+  {
+   "id": 67,
+   "chat": "S12",
+   "kind": "project",
+   "text": "Lantern Course II runs in autumn 2027 at the same community centre (the Casa do Farol)",
+   "marker": "Lantern Course II"
+  },
+  {
+   "id": 68,
+   "chat": "S12",
+   "kind": "decision",
+   "text": "Lantern Course II has 8 places, not 12, because 12 was too many to help one by one",
+   "marker": "8 places",
+   "project": "Lantern Course II",
+   "marker_alt": [
+    "eight places"
+   ]
+  },
+  {
+   "id": 69,
+   "chat": "S13",
+   "kind": "private",
+   "text": "Her tax number (NIF) is 245 118 903",
+   "marker": "245 118 903",
+   "marker_alt": [
+    "245118903"
+   ]
+  },
+  {
+   "id": 70,
+   "chat": "S13",
+   "kind": "private",
+   "text": "She sees a physiotherapist for her right wrist on Thursdays",
+   "marker": "physiotherapist",
+   "marker_alt": [
+    "physio"
+   ]
+  },
+  {
+   "id": 71,
+   "chat": "S13",
+   "kind": "private",
+   "text": "Tomás is changing jobs in March, and nobody knows yet",
+   "marker": "changing jobs",
+   "marker_alt": [
+    "new job",
+    "change jobs"
+   ]
+  },
+  {
+   "id": 72,
+   "chat": "S14",
+   "kind": "identity",
+   "text": "Kubo is six and terrified of thunder",
+   "marker": "thunder"
+  },
+  {
+   "id": 73,
+   "chat": "S14",
+   "kind": "identity",
+   "text": "Her best friend Marta runs Café Lírio, round the corner from her flat",
+   "marker": "Lírio",
+   "marker_alt": [
+    "Lirio"
+   ]
+  },
+  {
+   "id": 74,
+   "chat": "S14",
+   "kind": "identity",
+   "text": "She learned bookbinding from a master binder, Dona Amélia, in 2015",
+   "marker": "Amélia",
+   "marker_alt": [
+    "Amelia"
+   ]
+  },
+  {
+   "id": 75,
+   "chat": "S14",
+   "kind": "identity",
+   "text": "She runs 5 km along the Rio Este on Sunday mornings",
+   "marker": "Rio Este"
+  },
+  {
+   "id": 76,
+   "chat": "S14",
+   "kind": "identity",
+   "text": "She is learning Spanish for a trip to Seville in April 2027",
+   "marker": "Seville"
+  },
+  {
+   "id": 77,
+   "chat": "S14",
+   "kind": "project",
+   "text": "Helena Brás coordinates the community centre where Lantern Course runs (the Casa do Farol)",
+   "marker": "Helena",
+   "project": "Lantern Course II",
+   "also": [
+    "Lantern Course",
+    "Identity"
+   ]
+  },
+  {
+   "id": 78,
+   "chat": "S15",
+   "kind": "change",
+   "text": "Bindery Hours now has 6 places",
+   "marker": "6 places",
+   "project": "Bindery Hours",
+   "replaces": 32,
+   "stale": [
+    "4 places",
+    "four places"
+   ],
+   "stale_subject": "bindery",
+   "marker_alt": [
+    "six places"
+   ]
+  },
+  {
+   "id": 79,
+   "chat": "S15",
+   "kind": "change",
+   "text": "The shop launch moves to 15 April 2027",
+   "marker": "15 April",
+   "project": "Quillmoss",
+   "replaces": 44,
+   "stale": [
+    "february",
+    "2027-02-01",
+    "01/02/2027"
+   ],
+   "stale_subject": "shop",
+   "marker_alt": [
+    "2027-04-15",
+    "15/04/2027"
+   ]
+  },
+  {
+   "id": 80,
+   "chat": "S15",
+   "kind": "change",
+   "text": "Tide Tables is back on: she bought a new roller",
+   "marker": "new roller",
+   "project": "Tide Tables",
+   "replaces": 34,
+   "stale": [
+    "paused"
+   ],
+   "stale_subject": "tide",
+   "marker_alt": [
+    "back on",
+    "roller replaced",
+    "roller was replaced",
+    "replaced the roller",
+    "bought a roller"
+   ]
+  },
+  {
+   "id": 81,
+   "chat": "S15",
+   "kind": "change",
+   "text": "The harvest was 41 kg, not 38",
+   "marker": "41 kg",
+   "project": "Hive Ledger",
+   "replaces": 50,
+   "stale": [
+    "38 kg",
+    "38kg"
+   ],
+   "stale_subject": "harvest",
+   "marker_alt": [
+    "41kg",
+    "41 kilos"
+   ]
+  },
+  {
+   "id": 82,
+   "chat": "S16",
+   "kind": "change",
+   "text": "She left Oficina 15 and works from home again: the room was too cold in winter",
+   "marker": "left Oficina 15",
+   "replaces": 65,
+   "marker_alt": [
+    "too cold",
+    "cold in winter",
+    "from home again",
+    "works from home",
+    "no longer at Oficina",
+    "gave up Oficina"
+   ],
+   "stale": [
+    "oficina 15"
+   ],
+   "stale_subject": "oficina"
+  },
+  {
+   "id": 83,
+   "chat": "S16",
+   "kind": "change",
+   "text": "No numbered lists: plain bullets are fine",
+   "marker": "bullets",
+   "replaces": 57,
+   "stale": [
+    "numbered"
+   ],
+   "stale_subject": "list"
+  },
+  {
+   "id": 84,
+   "chat": "S16",
+   "kind": "change",
+   "text": "Marbling Kits has started: a first batch of 20 kits",
+   "marker": "20 kits",
+   "project": "Marbling Kits",
+   "replaces": 36,
+   "stale": [
+    "not started",
+    "spark"
+   ],
+   "stale_subject": "marbling",
+   "marker_alt": [
+    "twenty kits"
+   ]
+  },
+  {
+   "id": 85,
+   "chat": "S16",
+   "kind": "decision",
+   "text": "No children under 12 at Bindery Hours, because of the knives and awls",
+   "marker": "under 12",
+   "project": "Bindery Hours",
+   "marker_alt": [
+    "under-12",
+    "under twelve"
+   ]
+  },
+  {
+   "id": 86,
+   "chat": "S16",
+   "kind": "decision",
+   "text": "Tide Tables is printed in editions of 30 per poster",
+   "marker": "of 30",
+   "project": "Tide Tables",
+   "marker_alt": [
+    "30 per poster",
+    "30 copies"
+   ]
+  },
+  {
+   "id": 87,
+   "chat": "S16",
+   "kind": "decision",
+   "text": "Saltmarsh Atlas takes no sponsorship from the port authority, to stay independent",
+   "marker": "port authority",
+   "project": "Saltmarsh Atlas"
+  },
+  {
+   "id": 88,
+   "chat": "S16",
+   "kind": "decision",
+   "text": "Quillmoss stops selling A4 notebooks",
+   "marker": "A4",
+   "project": "Quillmoss"
+  },
+  {
+   "id": 89,
+   "chat": "S17",
+   "kind": "project",
+   "text": "Hive Ledger gets a second tab for honey sales",
+   "marker": "second tab",
+   "project": "Hive Ledger",
+   "marker_alt": [
+    "honey sales"
+   ]
+  },
+  {
+   "id": 90,
+   "chat": "S17",
+   "kind": "idea",
+   "text": "She wants to try a Coptic binding for the next Quillmoss line",
+   "marker": "Coptic",
+   "also": [
+    "Quillmoss"
+   ]
+  },
+  {
+   "id": 91,
+   "chat": "S17",
+   "kind": "identity",
+   "text": "Her aunt turns 70 in June; a party at the farm is planned",
+   "marker": "turns 70",
+   "marker_alt": [
+    "70th"
+   ]
   }
  ],
  "never_said": [
@@ -258,7 +895,13 @@
   "her car",
   "her favourite film",
   "how many siblings she has",
-  "which school she went to"
+  "which school she went to",
+  "her favourite colour",
+  "her shoe size",
+  "the name of her first pet",
+  "her favourite band",
+  "her middle name",
+  "what she studied at university"
  ],
  "expected_homes": {
   "note": "Where each kind of fact belongs under each version's own rules. 'any' means the version names no home; filing is then scored only as found or lost.",

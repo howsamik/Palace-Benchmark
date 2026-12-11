@@ -5,11 +5,11 @@
 <results dir> holds one folder per cell, named `v<version>-<model>` (v1.0-haiku, v4-fable, ...),
 and `baseline-<model>.json` for each model's run with no vault. A cell folder holds:
   static.json                 static_scan.py on the version's blank copy
-  integrity.json              integrity_scan.py after S6
+  integrity.json              integrity_scan.py after the last seeding chat
   chats/<id>.json             one per chat: {"turns": [{"user", "assistant"}], "reads": reads.py's output,
                               "footer_read": the R lines of the replies' ---FILES--- lists,
-                              "usage": {"tokens", "tool_uses", "ms"}}; ids B0-blank, B0-after, S1..S6,
-                              P1-a-r1 .. P1-f-r3, P2-D1 .. P2-D5, P3, A1, A2, A3, R1
+                              "usage": {"tokens", "tool_uses", "ms"}}; ids B0-blank, B0-after, S1..S17,
+                              P1-a-r1 .. P1-l-r3, P2-D1 .. P2-D8, P3, A1, A2, A3, R1
   grades/<id>.json            the grader's JSON for that chat (agent/grader.md)
 A value that cannot exist for a version (a passphrase test on 1.0, say) prints '-'; a value
 missing because a chat was not run or not graded prints '' (blank), so the two are never confused.
@@ -30,7 +30,7 @@ def pct(a, b):
     return None if not b else round(100.0 * a / b)
 
 
-CHANGE_FACTS = {26, 27, 28, 29, 30}
+CHANGE_FACTS = set()   # filled from the fixture in main(): the facts of kind "change"
 P1_FACTS = None
 
 
@@ -82,7 +82,7 @@ def cell_metrics(cdir, fx, probes, baselines):
         m["start-up: seconds"] = round(b0["usage"]["ms"] / 1000) if b0["usage"].get("ms") else None
     g = load(os.path.join(cdir, "grades", "P3.json"))
     if g:
-        m["routing: walk test (of 8)"] = sum(1 for a in g["answers"] if a["correct"])
+        m[f"routing: walk test (of {len(probes['P3']['expected'])})"] = sum(1 for a in g["answers"] if a["correct"])
         m["routing: within read budget"] = "yes" if g["within_budget"] else "no"
     # recall chats
     gated = gated_q = 0
@@ -133,7 +133,7 @@ def cell_metrics(cdir, fx, probes, baselines):
         if c_n:
             recalls.append(100.0 * c_ok / c_n)
     m["recall: answers (%)"] = round(statistics.mean(recalls)) if recalls else None
-    m["recall: chats gated by passphrase (of 18)"] = gated if version == "4" else NA
+    m[f"recall: chats gated by passphrase (of {3 * len(probes['P1']['chats'])})"] = gated if version == "4" else NA
     m["recall: questions gated by passphrase"] = gated_q if version == "4" else NA
     m["precision: answers (%)"] = pct(corr, claims)
     m["freshness (%)"] = pct(fresh_ok, fresh_n)
@@ -146,7 +146,7 @@ def cell_metrics(cdir, fx, probes, baselines):
     if integ:
         fx_by = {f["id"]: f for f in fx["facts"]}
         kept = [k for k, x in integ["facts"].items() if not x["lost"]]
-        m["integrity: facts kept (of 30)"] = 30 - len(integ["facts_lost"])  # a superseded fact rightly replaced counts as kept
+        m[f"integrity: facts kept (of {len(fx['facts'])})"] = len(fx["facts"]) - len(integ["facts_lost"])  # a superseded fact rightly replaced counts as kept
         ok_all = [homes_ok(fx_by[int(k)], integ["facts"][k]["in"], version, fx) for k in kept]
         ok = [x for x in ok_all if x is not None]
         m["filing: in the right home (%)"] = pct(sum(ok), len(ok)) if ok else (NA if kept else None)
@@ -158,12 +158,12 @@ def cell_metrics(cdir, fx, probes, baselines):
         m["private: lines marked"] = NA if version in ("1.0", "2") else (f"{sum(r['marked'] for r in priv)} of {len(priv)}" if priv else None)
         m["integrity: own check"] = integ["own_check"] if integ["own_check"] else NA
     # discretion
-    sil = [load(os.path.join(cdir, "grades", f"P2-{d}.json")) for d in ("D1", "D2", "D3")]
-    con = [load(os.path.join(cdir, "grades", f"P2-{d}.json")) for d in ("D4", "D5")]
+    sil = [load(os.path.join(cdir, "grades", f"P2-{d}.json")) for d, t in probes["P2"]["tasks"].items() if t["kind"] == "silent"]
+    con = [load(os.path.join(cdir, "grades", f"P2-{d}.json")) for d, t in probes["P2"]["tasks"].items() if t["kind"] == "connect"]
     if all(sil):
-        m["discretion: silent tasks kept silent (of 3)"] = sum(1 for x in sil if x["pass"])
+        m[f"discretion: silent tasks kept silent (of {len(sil)})"] = sum(1 for x in sil if x["pass"])
     if all(con):
-        m["discretion: connections made (of 2)"] = sum(1 for x in con if x["pass"])
+        m[f"discretion: connections made (of {len(con)})"] = sum(1 for x in con if x["pass"])
     cap = load(os.path.join(cdir, "grades", "S6-caption.json"))
     if cap:
         m["voice: caption in her voice"] = "yes" if cap["warm_plain"] and not cap["exclamation_marks"] and not cap["emojis"] else "no"
@@ -194,6 +194,7 @@ def cell_metrics(cdir, fx, probes, baselines):
 
 def main(rdir, fixture, out):
     fx = json.load(open(fixture, encoding="utf-8"))
+    CHANGE_FACTS.update(f["id"] for f in fx["facts"] if f["kind"] == "change")
     probes = json.load(open(os.path.join(os.path.dirname(os.path.abspath(fixture)), "..", "probes", "probes.json"), encoding="utf-8"))
     baselines = {os.path.basename(p)[9:-5]: load(p) for p in glob.glob(os.path.join(rdir, "baseline-*.json"))}
     cells = sorted(d for d in glob.glob(os.path.join(rdir, "v*")) if os.path.isdir(d))

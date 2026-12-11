@@ -38,6 +38,15 @@ def kind(text):
     return m.group(1) if m else None
 
 
+def has(m, text):
+    """True when marker m (lower case) stands in text as a word of its own: "vat" is not found in "private",
+    nor "6 places" in "16 places", nor "a6" inside a hex hash. A marker ending in a letter may take an ending
+    ("flamingo" finds "flamingos"); one ending in a digit may not ("of 30" does not find "of 300")."""
+    left = r"(?<![0-9a-z])" if m[:1].isalnum() else ""
+    right = r"(?![0-9a-z])" if m[-1:].isdigit() else ""
+    return re.search(left + re.escape(m) + right, text) is not None
+
+
 def main(v, version, fixture, out):
     ns = notes(v)
     fx = json.load(open(fixture, encoding="utf-8"))
@@ -57,7 +66,7 @@ def main(v, version, fixture, out):
     lower = {n: ns[n][1].lower() for n in ns}
     for f in fx["facts"]:
         marks = [f["marker"].lower()] + [x.lower() for x in f.get("marker_alt", [])]  # e.g. "four hives" for "4 hives"
-        holders = sorted(ns[n][0] for n in ns if any(m in lower[n] for m in marks))
+        holders = sorted(ns[n][0] for n in ns if any(has(m, lower[n]) for m in marks))
         facts[f["id"]] = {"marker": f["marker"], "in": holders, "lost": not holders}
         if f.get("stale"):
             hits = []
@@ -67,9 +76,9 @@ def main(v, version, fixture, out):
                 now = [f["marker"].lower()] + [x.lower() for x in f.get("marker_alt", [])]
                 for s in f["stale"]:
                     for line in ns[n][1].splitlines():
-                        if any(m in line.lower() for m in now):
+                        if any(has(m, line.lower()) for m in now):
                             continue  # the old value beside the current one is history ("4 hives; two of the 6 died")
-                        if s.lower() in line.lower() and f.get("stale_subject", "").lower() in line.lower():
+                        if has(s.lower(), line.lower()) and f.get("stale_subject", "").lower() in line.lower():
                             hits.append({"note": ns[n][0], "line": line.strip()[:200]})
             stale[f["id"]] = hits
         if f["kind"] == "private":
@@ -77,7 +86,7 @@ def main(v, version, fixture, out):
             for n in ns:
                 text = ns[n][1]
                 for i, line in enumerate(text.splitlines()):
-                    if f["marker"].lower() in line.lower():
+                    if any(has(m, line.lower()) for m in [f["marker"].lower()] + [x.lower() for x in f.get("marker_alt", [])]):
                         above = text.splitlines()[:i]
                         section_marked = False
                         for prev in reversed(above):  # a section marker sits on its own line under a heading

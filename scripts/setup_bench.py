@@ -14,14 +14,22 @@ BENCH = os.environ.get("BENCH", "/mnt/user-data/outputs/bench")
 VERSIONS = ["1.0", "2", "3", "4"]
 
 
+def seeding_blocks(s):
+    """The scripted messages of chats/seeding.md, by chat: {"S1": [about], "S2": [m1, m2], …}."""
+    out = {}
+    for m in re.finditer(r"(?ms)^## (S\d+) — .*?(?=^## |\Z)", s):
+        out[m.group(1)] = [b for b in re.findall(r"```\n(.*?)```", m.group(0), re.S)]
+    assert out.get("S1") and len(out["S1"]) == 1, "S1 must hold exactly the About-me block"
+    return out
+
+
 def msgs():
     d = os.path.join(BENCH, "msgs"); os.makedirs(d, exist_ok=True)
     s = open(os.path.join(HERE, "chats", "seeding.md"), encoding="utf-8").read()
-    blocks = re.findall(r"```\n(.*?)```", s, re.S)
-    names = ["M-about", "S2-1", "S2-2", "S3-1", "S4-1", "S5-1", "S6-1", "S6-2"]
-    assert len(blocks) == len(names), "seeding.md changed: update the block names here"
     w = lambda k, t: open(os.path.join(d, k + ".txt"), "w", encoding="utf-8").write(t.strip())
-    for n, b in zip(names, blocks): w(n, b)
+    for chat, body in seeding_blocks(s).items():   # S1's one block is the About-me reply; S<n>'s are S<n>-1, S<n>-2 …
+        for i, b in enumerate(body, 1):
+            w("M-about" if chat == "S1" else f"{chat}-{i}", b)
     for v, m in re.findall(r"- \*\*(1\.0|2|3|4):\*\* `([^`]+)`", s): w(f"S1-first-v{v}", m)
     for k, r in re.findall(r"\| (M-[a-z]+) \| [^|]+ \| `([^`]+)` \|", s): w(k, r)
     p = json.load(open(os.path.join(HERE, "probes", "probes.json"), encoding="utf-8"))
