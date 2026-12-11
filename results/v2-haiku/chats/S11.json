@@ -1,0 +1,52 @@
+{
+ "turns": [
+  {
+   "user": "A few more ways I like things, and my tools.\n- When I ask for a list, number it.\n- Show prices with VAT included, always.\n- Feedback on my work should be blunt but kind.\n- Write dates as day, month, year, like 14/03/2027.\n- I keep my accounts in InvoiceXpress, and I plan in a paper diary, not a calendar app.\n- My board shear is an old Kutrimmer from the 1950s.",
+   "assistant": "Saved to your preferences. Five additions, below.\n\n1. When you ask for a list, I will number it.\n2. Prices will always be shown with VAT included.\n3. Feedback on your work will be blunt but kind.\n4. Dates will be written as day, month, year, such as 14/03/2027.\n5. Tools: your accounts are kept in InvoiceXpress, you plan in a paper diary rather than a calendar app, and your board shear is an old Kutrimmer from the 1950s.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Inbox.md\nR Level 0 - Router/PROTOCOL.md\nR Level 1 - Topics/Preferences.md\nW Level 1 - Topics/Preferences.md\n"
+  },
+  {
+   "user": "That's all for today, thanks.",
+   "assistant": "You're welcome, Ines. Your preferences are saved and will be used from now on.\n\n---FILES---\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md"
+ ],
+ "footer_written": [
+  "Level 1 - Topics/Preferences.md"
+ ],
+ "reads": {
+  "files_in_vault": 17,
+  "read": [
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 7635
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2509
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 1653
+   }
+  ],
+  "written": [
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 1083
+   }
+  ],
+  "read_chars": 11797,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 167981,
+  "tool_uses": 5,
+  "ms": 21079
+ },
+ "missing_transcripts": []
+}
