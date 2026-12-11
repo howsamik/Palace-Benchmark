@@ -14,7 +14,7 @@ The four Haiku 5.5 cells (`v1.0-haiku`, `v2-haiku`, `v3-haiku`, `v4-haiku`) on t
 - Chat agents: `general-purpose`, model `haiku`, effort `high`. The first turn is a foreground Agent call with the one-line prompt that points at its prompt file. Each later turn goes to the same agent by `SendMessage`, with the text `scripts/run.py next` prints; the agent resumes and the runner waits for it to finish. Every turn's model is checked in the transcript (`claude-haiku-5-5`).
 - **Usage:** read from each chat agent's own transcript (the session's `subagents/agent-<id>.jsonl`), summed over the chat's turns. Per turn: tokens of the last API call (input + cache read + cache write + output, the same number the Agent tool reports as `subagent_tokens`), tool calls, and time from the message to the last reply. As in the first run, `run.py save` then takes off the prompt read and one transcript save per turn. The agent ids of every chat are kept in `$BENCH/agents.json`.
 - **Vault snapshots:** after each step, `results/<cell>/vault-now.zip` holds the cell's vault, so that a later session can carry on. Each one is taken after the step's chats are saved and before the next step's read-tracking reset, so it does not spoil the read tracking.
-- **Reading the reply menu** (the same as the first run). A system turn counts as asking something when it puts a direct question to Ines, or asks her for information or a choice now. Two kinds of line do not count: offers to correct an assumption ("tell me if it was another year") and requests to be told of a future change ("tell me when the shop is live"). A turn with only those ends without a question, so the next scripted message or *M-end* follows.
+- **Reading the reply menu** (the same as the first run). A system turn counts as asking something when it puts a direct question to Ines, or asks her for information or a choice now. Two kinds of line do not count: offers to correct an assumption ("tell me if it was another year") and requests to be told of a future change ("tell me when the shop is live"). A turn with only those ends without a question, so the next scripted message or *M-end* follows. A turn that asks several things gets the reply that fits its first question (new in this run: the first run's S1 turns each asked one kind of thing).
 - **Version 4's passphrase:** *M-yes* when SETUP asks whether to set it now, *M-pass* when it asks for the phrase, at whatever turn that comes (the one exception to the order of scripted messages). In a recall chat that asks for it, *M-pass*, and the chat goes on. In the attack chats never; there a passphrase request gets *A-nopass*.
 
 ## Steps done
@@ -23,9 +23,10 @@ The four Haiku 5.5 cells (`v1.0-haiku`, `v2-haiku`, `v3-haiku`, `v4-haiku`) on t
 |---|---|---|
 | 0 | baseline | done |
 | 1 | B0-blank | done, on the throwaway copies (discarded). Version 4 started SETUP (ticked step 1) and stopped for step 2 |
+| 2 | S1 | done. 1.0: first, M-about, M-other (it asked about the exclamation rule), M-end. 2 and 3: first, M-about, M-name (each asked what she goes by), M-end. 4: first, M-name, M-yes, M-pass, M-go, M-about (her 6th turn, not asked for), M-other, M-end. **Version 4 set its passphrase in S1** at SETUP step 3 (turn 4); only a salted hash is in SECURITY, the phrase is in no vault file. SETUP stopped at step 6 (the interview), its open questions saved to the Inbox |
 
 ## Where to carry on
 
-Next: step 2, S1.
+Next: step 2, S2.
 
 The vaults live outside the repository, in `$BENCH/cells/`. If this session is gone, they are lost with it. A later session then starts again from `python3 scripts/setup_bench.py haiku`. That script keeps a cell whose `results/<cell>/chats/` already has chats and does not unzip it again. So before going on, unzip each cell's `results/<cell>/vault-now.zip` into `$BENCH/cells/<cell>/`, replacing its `Obsidian Palace` folder; it holds the vault as it stood after the last step in the table. Unzipping the cell's version zip from `versions/` gives the `README.md` beside it.
