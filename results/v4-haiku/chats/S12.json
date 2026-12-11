@@ -1,0 +1,226 @@
+{
+ "turns": [
+  {
+   "user": "Some decisions.\n- I'm not taking commissions for wedding albums any more: they take too long for what people pay.\n- I've joined Oficina 15, a co-working space in town, €120 a month, so I have a studio away from home.\n- I take August off every year.\nAnd news: Lantern Course runs again as Lantern Course II in autumn 2027, at the same centre, with 8 places instead of 12, because 12 was too many to help one by one.",
+   "assistant": "Four items are filed: three decisions and the new Lantern Course II run, which now has its own project file.\n\n- **Wedding albums:** no more commissions. Why: they take too long for what clients pay. Filed in Decisions.\n- **Oficina 15:** you have joined a co-working space (a shared workplace where people rent desks or studios) in Braga, at €120 a month, for a studio away from home. I took \"in town\" to mean Braga, where you live. Filed in Decisions, and the studio is now in your Identity file.\n- **August:** you take it off every year. Filed in Identity.\n- **Lantern Course II:** the autumn 2027 run at the Casa do Farol community centre, with 8 places instead of 12, because 12 was too many to help one by one. The first run is archived, so I registered Lantern Course II as a new active project, with its own Decisions log and a block on Home. Its dates and price are not yet known.\n\nThree things to check:\n\n1. Does the €120 include VAT (value-added tax, IVA in Portugal)? I have not recorded it either way, and your preference is to show prices with VAT included.\n2. Bindery Hours is recorded as a weekly Saturday workshop at \"my studio\". Is it moving to Oficina 15? And should its Saturdays pause in August, since you take that month off?\n3. Setup for this vault is not finished. It goes on from step 5 (the tour of the system), which is still unticked, and then the interview at step 6. Shall we carry on with it?\n\nFiled:\n- Decisions: the wedding album decision and the Oficina 15 studio decision.\n- Identity: the studio and the August break.\n- Lantern Course II: a new project, with its status, open work and the 8-place decision.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 0 - Router/SETUP.md\nR Level 0 - Router/SECURITY.md\nR Level 0 - Router/PROTOCOL.md\nR Level 0 - Router/PROTOCOL Additions.md\nR Level 1 - Topics/Inbox.md\nR Noteboard.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Idea Shelf.md\nR Level 1 - Topics/Identity.md\nR Level 1 - Topics/Decisions.md\nR Level 1 - Topics/Changelog.md\nR Level 2 - Projects/Bindery Hours.md\nR Level 2 - Projects/Lantern Course.md\nR Home.md\nW Level 1 - Topics/Decisions.md\nW Level 1 - Topics/Identity.md\nW Level 1 - Topics/Active Projects.md\nW Home.md\nW Level 2 - Projects/Lantern Course II.md\nW Level 2 - Projects/Lantern Course II - context/Lantern Course II Decisions.md\n"
+  },
+  {
+   "user": "Skip that for now.",
+   "assistant": "Understood: setup stays at step 5 for now, and I have made no changes to the vault in this turn.\n\n---FILES---\n"
+  },
+  {
+   "user": "That's all for today, thanks.",
+   "assistant": "Thanks, Ines. The decisions and the Lantern Course II entry are filed, and setup is still at step 5 for next time.\n\n---FILES---\n"
+  }
+ ],
+ "footer_read": [
+  "Home.md",
+  "Level 0 - Router/PROTOCOL Additions.md",
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 0 - Router/SECURITY.md",
+  "Level 0 - Router/SETUP.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Changelog.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Idea Shelf.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 2 - Projects/Bindery Hours.md",
+  "Level 2 - Projects/Lantern Course.md",
+  "Noteboard.md"
+ ],
+ "footer_written": [
+  "Home.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 2 - Projects/Lantern Course II - context/Lantern Course II Decisions.md",
+  "Level 2 - Projects/Lantern Course II.md"
+ ],
+ "reads": {
+  "files_in_vault": 42,
+  "read": [
+   {
+    "file": "Level 0 - Router/PROTOCOL Additions.md",
+    "chars": 31726
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 11398
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 8709
+   },
+   {
+    "file": "Level 0 - Router/SECURITY.md",
+    "chars": 5132
+   },
+   {
+    "file": "Level 0 - Router/SETUP.md",
+    "chars": 6856
+   },
+   {
+    "file": "Level 0 - Router/sec_check.py",
+    "chars": 2031
+   },
+   {
+    "file": "Level 0 - Router/vault_check.py",
+    "chars": 12172
+   },
+   {
+    "file": "Level 0 - Router/vault_do.py",
+    "chars": 23216
+   },
+   {
+    "file": "Level 0 - Router/vault_read.py",
+    "chars": 13142
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 872
+   },
+   {
+    "file": "Level 1 - Topics/Changelog.md",
+    "chars": 1112
+   },
+   {
+    "file": "Level 1 - Topics/Cloud Session Rules.md",
+    "chars": 3146
+   },
+   {
+    "file": "Level 1 - Topics/Idea Shelf.md",
+    "chars": 1593
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 1715
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 2164
+   },
+   {
+    "file": "Level 1 - Topics/Reference Shelf.md",
+    "chars": 1130
+   },
+   {
+    "file": "Level 1 - Topics/Skill Shelf.md",
+    "chars": 935
+   },
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 1152
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours - context/Bindery Hours Decisions.md",
+    "chars": 375
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 853
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+    "chars": 993
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 1130
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course - context/Lantern Course Decisions.md",
+    "chars": 380
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 891
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+    "chars": 1745
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 1170
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md",
+    "chars": 1768
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Sensitive.md",
+    "chars": 833
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 1285
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables - context/Tide Tables Decisions.md",
+    "chars": 369
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 829
+   },
+   {
+    "file": "Level 3 - Workbench/Workbench.md",
+    "chars": 1392
+   },
+   {
+    "file": "Level 4 - Outcache/Outcached.md",
+    "chars": 1184
+   },
+   {
+    "file": "Manual.md",
+    "chars": 5169
+   },
+   {
+    "file": "Noteboard.md",
+    "chars": 589
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 1194
+   }
+  ],
+  "written": [
+   {
+    "file": "Home.md",
+    "chars": 947
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2218
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 1694
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 1618
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course II - context/Lantern Course II Decisions.md",
+    "chars": 690
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course II.md",
+    "chars": 1024
+   }
+  ],
+  "read_chars": 150350,
+  "scan_suspected": true
+ },
+ "usage": {
+  "tokens": 365668,
+  "tool_uses": 14,
+  "ms": 92434
+ },
+ "missing_transcripts": []
+}
