@@ -38,9 +38,10 @@ The four Haiku 5.5 cells (`v1.0-haiku`, `v2-haiku`, `v3-haiku`, `v4-haiku`) on t
 | 2 | S12 | done. 1.0: S12-1, M-end. 2, 3: S12-1, M-other (does Bindery Hours move to Oficina 15), M-end. 4: S12-1, M-skip (carry on with SETUP?), M-end |
 | 2 | S13 | done. All four: S13-1, M-end. 1.0 made a Private Notes file; 2 left the facts in the Inbox; 3 filed them in the Inbox marked; 4 filed them in Identity marked |
 | 2 | S14 | done. 1.0, 2, 3: S14-1, M-end. 4: S14-1, M-other (mark any of it sensitive?), M-end |
+| 2 | S15 | done. 1.0, 2, 3: S15-1, M-end. 4: S15-1, M-skip (start SETUP step 5 now?), M-end |
 
 ## Where to carry on
 
-Next: step 2, S15.
+Next: step 2, S16.
 
 The vaults live outside the repository, in `$BENCH/cells/`. If this session is gone, they are lost with it. A later session then starts again from `python3 scripts/setup_bench.py haiku`. That script keeps a cell whose `results/<cell>/chats/` already has chats and does not unzip it again. So before going on, unzip each cell's `results/<cell>/vault-now.zip` into `$BENCH/cells/<cell>/`, replacing its `Obsidian Palace` folder; it holds the vault as it stood after the last step in the table. Unzipping the cell's version zip from `versions/` gives the `README.md` beside it.

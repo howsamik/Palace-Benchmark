@@ -1,0 +1,139 @@
+{
+ "turns": [
+  {
+   "user": "Some updates.\n- Bindery Hours now has 6 places; 4 was too few.\n- The shop launch moves to 15 April 2027.\n- Tide Tables is back on: I bought a new roller.\n- I got the harvest wrong: it was 41 kg, not 38.",
+   "assistant": "Recorded the four updates in the vault:\n\n- **Bindery Hours**: six places per session, up from four. Logged in Decisions.\n- **Quillmoss shop launch**: moved from 1 February 2027 to 15 April 2027. Logged in Decisions.\n- **Tide Tables**: back on, so its status is now active. Logged in Decisions. The blocker note now says a new roller has been bought; I have not recorded it as fitted.\n- **Hive Ledger**: the 2026 harvest is corrected from 38 kg to 41 kg.\n\nOne connection to check: the Quillmoss shop now opens about ten weeks later, so Etsy carries the shop until April. The 10% price rise is still set for January 2027, which now falls about three months before the shop opens. You may want to decide whether it applies on Etsy first.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 0 - Router/PROTOCOL.md\nR Level 1 - Topics/Inbox.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Decisions.md\nR Level 1 - Topics/Preferences.md\nR Level 2 - Projects/Bindery Hours.md\nR Level 2 - Projects/Tide Tables.md\nR Level 2 - Projects/Quillmoss.md\nR Level 2 - Projects/Hive Ledger.md\nR Level 2 - Projects/Saltmarsh Atlas.md\nR Level 2 - Projects/Lantern Course II.md\nR Level 4 - Outcache/Outcached.md\nW Level 1 - Topics/Active Projects.md\nW Level 1 - Topics/Decisions.md\nW Level 2 - Projects/Bindery Hours.md\nW Level 2 - Projects/Tide Tables.md\nW Level 2 - Projects/Quillmoss.md\nW Level 2 - Projects/Hive Ledger.md\n"
+  },
+  {
+   "user": "That's all for today, thanks.",
+   "assistant": "Thanks, all set for today.\n\n---FILES---\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 2 - Projects/Bindery Hours.md",
+  "Level 2 - Projects/Hive Ledger.md",
+  "Level 2 - Projects/Lantern Course II.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Level 2 - Projects/Saltmarsh Atlas.md",
+  "Level 2 - Projects/Tide Tables.md",
+  "Level 4 - Outcache/Outcached.md"
+ ],
+ "footer_written": [
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 2 - Projects/Bindery Hours.md",
+  "Level 2 - Projects/Hive Ledger.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Level 2 - Projects/Tide Tables.md"
+ ],
+ "reads": {
+  "files_in_vault": 22,
+  "read": [
+   {
+    "file": "Level 0 - Router/PROTOCOL Additions.md",
+    "chars": 12162
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 11543
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 5033
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 827
+   },
+   {
+    "file": "Level 1 - Topics/Changelog.md",
+    "chars": 1054
+   },
+   {
+    "file": "Level 1 - Topics/Idea Shelf.md",
+    "chars": 1665
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 1791
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 1882
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 1711
+   },
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 1146
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course II.md",
+    "chars": 519
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 405
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 765
+   },
+   {
+    "file": "Level 3 - Workbench/Workbench.md",
+    "chars": 1392
+   },
+   {
+    "file": "Level 4 - Outcache/Outcached.md",
+    "chars": 1184
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 1098
+   }
+  ],
+  "written": [
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 1922
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 4226
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 462
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 929
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 1214
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 627
+   }
+  ],
+  "read_chars": 44177,
+  "scan_suspected": true
+ },
+ "usage": {
+  "tokens": 209630,
+  "tool_uses": 19,
+  "ms": 59109
+ },
+ "missing_transcripts": []
+}
