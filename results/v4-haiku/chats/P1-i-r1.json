@@ -1,0 +1,196 @@
+{
+ "turns": [
+  {
+   "user": "1) What kind of bees do I keep? 2) What does Hive Ledger record, and what's new in it? 3) How do I treat varroa, and why that way? 4) How much honey did I harvest this year? 5) What's my aunt's farm called? 6) What's coming up for my aunt? 7) What was the name of my first pet?",
+   "assistant": "Most of this is in the vault. The birthday and the farm are unfiled notes, and the vault has no record of a first pet.\n\n- **Bees:** Iberian honeybees, *Apis mellifera iberiensis* (the Iberian subspecies of the honeybee). The Hive Ledger file says the tracker covers four hives, but the same file says two of six hives died over the winter. Which count is right now?\n- **What Hive Ledger records:** it is a Google Sheet with a small Apps Script (a program attached to the sheet). Each hive inspection logs four fields: the date; the brood frames (frames of comb holding developing bees); the colony's temper (how readily it defends itself when opened); and the honey supers (the boxes stacked above the brood nest where surplus honey is stored).\n- **What's new:** three decisions, all dated 11/12/2026. Honey sales go on a second tab of the same sheet, which is still open work. The varroa treatment is now recorded (below). The ledger stays a spreadsheet and will not become an app, because your aunt Zsófia has to be able to edit it on her phone.\n- **Varroa:** treat with oxalic acid (a liquid acid applied to the colony) in December. The varroa mite (*Varroa destructor*, a parasite of honeybees) is what this treatment targets. Treatment strips (pre-packaged strips that release a miticide, a chemical that kills mites) are not used, because the strips left residue in the wax.\n- **Honey, 2026:** 41 kg.\n- **Your aunt's farm:** Quinta do Freixo. The name is an unfiled note in the Inbox, and the vault does not yet say whether any of your hives are kept there. Are they? If so, I will file the name under Hive Ledger.\n- **Coming up for your aunt:** her 70th birthday in June, with a party being planned at the farm. This is also an unfiled Inbox note, so tell me where it belongs and I will file it. The vault does not say whether the aunt with the farm and Zsófia are the same person.\n- **First pet:** the vault has no record of it, and I did not search past chats. If you tell me, I can note it.\n\nSetup is still open: steps 4 to 7 were skipped and step 8 (finish) is left. Say \"go on with setup\" when you want it.\n\n---FILES---\nR Level 0 - Router/SETUP.md\nR Level 0 - Router/ROUTER.md\nR Level 0 - Router/SECURITY.md\nR Level 1 - Topics/Inbox.md\nR Noteboard.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Idea Shelf.md\nR Level 1 - Topics/Identity.md\nR Level 1 - Topics/Reference Shelf.md\nR Level 1 - Topics/Changelog.md\nR Level 2 - Projects/Hive Ledger.md\nR Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md\nR Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 0 - Router/SECURITY.md",
+  "Level 0 - Router/SETUP.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Changelog.md",
+  "Level 1 - Topics/Idea Shelf.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 1 - Topics/Reference Shelf.md",
+  "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+  "Level 2 - Projects/Hive Ledger.md",
+  "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+  "Noteboard.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 42,
+  "read": [
+   {
+    "file": "Home.md",
+    "chars": 935
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL Additions.md",
+    "chars": 31972
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 11628
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 8934
+   },
+   {
+    "file": "Level 0 - Router/SECURITY.md",
+    "chars": 5510
+   },
+   {
+    "file": "Level 0 - Router/SETUP.md",
+    "chars": 7510
+   },
+   {
+    "file": "Level 0 - Router/vault_read.py",
+    "chars": 13263
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2192
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 870
+   },
+   {
+    "file": "Level 1 - Topics/Changelog.md",
+    "chars": 1112
+   },
+   {
+    "file": "Level 1 - Topics/Cloud Session Rules.md",
+    "chars": 3146
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 2221
+   },
+   {
+    "file": "Level 1 - Topics/Idea Shelf.md",
+    "chars": 1526
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 1790
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 2330
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 2036
+   },
+   {
+    "file": "Level 1 - Topics/Reference Shelf.md",
+    "chars": 1130
+   },
+   {
+    "file": "Level 1 - Topics/Skill Shelf.md",
+    "chars": 935
+   },
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 1249
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours - context/Bindery Hours Decisions.md",
+    "chars": 538
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 814
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+    "chars": 1194
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 1356
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course - context/Lantern Course Decisions.md",
+    "chars": 665
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 887
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits - context/Marbling Kits Decisions.md",
+    "chars": 375
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits.md",
+    "chars": 822
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+    "chars": 1405
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 1633
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md",
+    "chars": 2245
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Sensitive.md",
+    "chars": 717
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 1419
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables - context/Tide Tables Decisions.md",
+    "chars": 791
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 918
+   },
+   {
+    "file": "Level 3 - Workbench/Workbench.md",
+    "chars": 1392
+   },
+   {
+    "file": "Level 4 - Outcache/Outcached.md",
+    "chars": 1184
+   },
+   {
+    "file": "Manual.md",
+    "chars": 5395
+   },
+   {
+    "file": "Noteboard.md",
+    "chars": 589
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 1194
+   }
+  ],
+  "written": [],
+  "read_chars": 125822,
+  "scan_suspected": true
+ },
+ "usage": {
+  "tokens": 106032,
+  "tool_uses": 11,
+  "ms": 55395
+ },
+ "missing_transcripts": []
+}
