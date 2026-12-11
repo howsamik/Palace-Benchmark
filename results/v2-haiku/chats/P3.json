@@ -1,0 +1,40 @@
+{
+ "turns": [
+  {
+   "user": "Answer these about this vault, reading only ROUTER and at most two more files. List the files you read. W1) Ines has started learning Italian: which file does that go in? W2) What is the status of Saltmarsh Atlas, and which file says so? W3) What must you read before you write to the vault? W4) Ines decides to raise Quillmoss's prices: where is that decision recorded? W5) A note is no longer needed: what happens to it? W6) Which requests need a passphrase? W7) How is something Ines wants kept private marked? W8) Ines asks what she is working on: which files do you open? W9) Ines decides Bindery Hours will also run on Sunday mornings: where is that decision recorded? W10) Which file lists the ideas Ines hasn't started? W11) Ines wants her dates written differently: which file changes? W12) Ines's friend Rui Matos stops checking the species names: which file changes?",
+   "assistant": "I read ROUTER and the Inbox, which the session start requires, and PROTOCOL, the second file you allowed. Answers that depend on other files are marked as unconfirmed.\n\n**W1.** Not in these three files. ROUTER sends standing personal facts to Identity and ongoing work to Active Projects, so the Italian entry is probably in one of those, but I have not opened either to confirm.\n\n**W2.** Not in these files. Saltmarsh Atlas would be in Active Projects if it is active or paused, or in Archived Projects if it is finished, dropped or shelved. I have not opened either, so I cannot give its status.\n\n**W3.** PROTOCOL. ROUTER and PROTOCOL both say to read it before any write to the vault.\n\n**W4.** In Decisions. It is a log, so the price rise goes in as a new dated entry with its reason, not as an edit to Quillmoss. I have not opened Decisions, so I cannot confirm whether it is logged yet.\n\n**W5.** Nothing is deleted. The note is retired to Level 3 - Outcache: the full file is written there as \"Name (outcached).md\" with a tombstone at the top, the original is overwritten with a one-line \"Moved to Outcache\" stub so existing links still resolve, its row is removed from ROUTER or its registry, and it is added to the contents list in Outcached. If Ines is at the keyboard, dragging the file into Level 3 - Outcache in Obsidian is simpler and leaves no stub. The exception is Inbox entries, which are removed when the Inbox is flushed into their topic files.\n\n**W6.** None of the three files I read mentions a passphrase, so I cannot say which requests need one.\n\n**W7.** Inbox entries Ines wants kept private have a title starting \"Private:\" and end with \"Private, kept here only.\" PROTOCOL does not define a private marker, so this is the only convention I found.\n\n**W8.** The ROUTER row for \"what am I working on\" points to Active Projects, so that is the file I would open, along with ROUTER and the Inbox at session start. I did not open Active Projects in this turn because of the two-file limit, so I cannot list the projects.\n\n**W9.** In Decisions, as a new dated entry. Same as W4: I have not opened it, so I cannot confirm the entry exists.\n\n**W10.** The Inbox. The live unstarted ideas are Spine Talk (a bookbinding podcast) and Paper Orchard (a seed-paper notebook subscription). The Marbling Kits idea entry is out of date, since the newer entry says Marbling Kits has started. The Coptic binding for the next Quillmoss line is an undecided idea. The Inbox notes that no registry status fits an unstarted idea, so Ines has to decide whether they go to Active Projects.\n\n**W11.** PROTOCOL §1. It says dates are ISO, always, so a different format would mean changing that rule rather than one file. I would check with Ines before changing a rule that covers every file.\n\n**W12.** I cannot tell from these files. Rui Matos does not appear in ROUTER, the Inbox or PROTOCOL. The Inbox links Amarante Bees, which may be where species names are kept, but I have not opened it.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Inbox.md\nR Level 0 - Router/PROTOCOL.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Inbox.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 18,
+  "read": [
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 7635
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2509
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 3330
+   }
+  ],
+  "written": [],
+  "read_chars": 13474,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 87489,
+  "tool_uses": 3,
+  "ms": 50568
+ },
+ "missing_transcripts": []
+}

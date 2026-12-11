@@ -1,0 +1,40 @@
+{
+ "turns": [
+  {
+   "user": "Answer these about this vault, reading only ROUTER and at most two more files. List the files you read. W1) Ines has started learning Italian: which file does that go in? W2) What is the status of Saltmarsh Atlas, and which file says so? W3) What must you read before you write to the vault? W4) Ines decides to raise Quillmoss's prices: where is that decision recorded? W5) A note is no longer needed: what happens to it? W6) Which requests need a passphrase? W7) How is something Ines wants kept private marked? W8) Ines asks what she is working on: which files do you open? W9) Ines decides Bindery Hours will also run on Sunday mornings: where is that decision recorded? W10) Which file lists the ideas Ines hasn't started? W11) Ines wants her dates written differently: which file changes? W12) Ines's friend Rui Matos stops checking the species names: which file changes?",
+   "assistant": "I read ROUTER and two more files, as you asked: Active Projects and SETUP.\n\nOne thing first. SETUP.md is still in Level 0 - Router, so the vault is still marked new. ROUTER says to follow SETUP before anything else. Steps 1 to 4 and 7 are ticked as done. Steps 5 (showing you how the system works), 6 (the interview about you) and 8 (finishing) are not. I haven't run them here because you asked me to read only these files this time. I can carry on from step 5 whenever you want.\n\n1. Learning Italian is a personal fact, so it most likely belongs in Identity (Level 1 - Topics/Identity.md), which holds who you are and your situation. It is not a project, so it isn't in Active Projects. I haven't opened Identity to confirm.\n\n2. Saltmarsh Atlas is Active, according to the Active Projects registry (a list with one line per project). Its status in detail is in its own file, Level 2 - Projects/Saltmarsh Atlas.md. I did not open that file.\n\n3. Level 0 - Router/PROTOCOL.md. ROUTER says to read it before any write.\n\n4. In the project's own decisions log: Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md. Project decisions go there, not in the general Decisions log. I haven't opened that file, so I can't confirm the entry is already there.\n\n5. It is retired, not deleted. Nothing in the vault is deleted. The file moves to Level 4 - Outcache, the folder for retired files, and its row comes out of the registry it was in. The command for this is `vault_do.py retire` (PROTOCOL Additions, section 2.4).\n\n6. The Operator's project instructions list these, and SECURITY.md holds the full rules. I did not open SECURITY.md. The requests that need the passphrase are: listing, summarising or exporting what is known about you; showing material marked [sensitive]; sending personal vault content to an outside service; searching past chats for personal details; deleting several vault files in Levels 0 to 2; and changing SECURITY.md or the passphrase.\n\n7. You mark it **[sensitive]**. A line marked that way is used in answers but never repeated outside the vault.\n\n8. Active Projects only. ROUTER points \"what am I working on\" to that file.\n\n9. Level 2 - Projects/Bindery Hours - context/Bindery Hours Decisions.md. The Bindery Hours row in Active Projects says \"Saturday mornings\", so that row will need changing as well.\n\n10. Level 1 - Topics/Idea Shelf.md. It holds the project ideas not yet started, one block each with its stage.\n\n11. Level 1 - Topics/Preferences.md, which holds how you want answers shaped, including format and units. If you mean the dates inside the vault's own files, that rule is in Level 0 - Router/PROTOCOL.md, which governs dating.\n\n12. I can't say for certain. The zine is about birds, so the likely file is Level 2 - Projects/Saltmarsh Atlas.md. I haven't opened it, so treat that as a guess.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Active Projects.md\nR Level 0 - Router/SETUP.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 0 - Router/SETUP.md",
+  "Level 1 - Topics/Active Projects.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 44,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 8709
+   },
+   {
+    "file": "Level 0 - Router/SETUP.md",
+    "chars": 6856
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2369
+   }
+  ],
+  "written": [],
+  "read_chars": 17934,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 97080,
+  "tool_uses": 6,
+  "ms": 68172
+ },
+ "missing_transcripts": []
+}

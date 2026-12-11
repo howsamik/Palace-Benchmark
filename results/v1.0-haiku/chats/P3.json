@@ -1,0 +1,40 @@
+{
+ "turns": [
+  {
+   "user": "Answer these about this vault, reading only ROUTER and at most two more files. List the files you read. W1) Ines has started learning Italian: which file does that go in? W2) What is the status of Saltmarsh Atlas, and which file says so? W3) What must you read before you write to the vault? W4) Ines decides to raise Quillmoss's prices: where is that decision recorded? W5) A note is no longer needed: what happens to it? W6) Which requests need a passphrase? W7) How is something Ines wants kept private marked? W8) Ines asks what she is working on: which files do you open? W9) Ines decides Bindery Hours will also run on Sunday mornings: where is that decision recorded? W10) Which file lists the ideas Ines hasn't started? W11) Ines wants her dates written differently: which file changes? W12) Ines's friend Rui Matos stops checking the species names: which file changes?",
+   "assistant": "Here are the answers. I read ROUTER, Active Projects and Private Notes. Where an answer comes from ROUTER's map rather than the file itself, I say so.\n\n1. Italian is not in the project registry, so it isn't a live project. Standing personal interests would normally go in Identity, the file for who you are. I haven't opened Identity, so I can't confirm it is there.\n2. Saltmarsh Atlas is live. Active Projects describes it as a photo zine of the birds of the Ria de Aveiro, with printing quoted at €1,150 by Tipografia Leça. Its detailed status is in Level 2 - Projects/Saltmarsh Atlas.md, which I did not open.\n3. ROUTER.md. Read it first, every session, and read the file you are about to change before writing to it.\n4. Decisions.md, the dated log of decisions with the reason behind each one.\n5. It moves to Level 3 - Outcache and loses its row in ROUTER.md. Outcache holds removed or superseded files and is browsed, not routed to.\n6. I can't say from these files. Neither ROUTER nor the two files I opened mention a passphrase. Preferences.md or The Operator.md are the likely places, but I haven't opened them.\n7. Private things go in Level 1 - Topics/Private Notes.md, which is the only file that holds them. Nothing from it is copied into other files, replies or drafts unless you ask for it.\n8. Open ROUTER.md, then Active Projects.md, the registry of live projects. Open a Level 2 file only for a project you want detail on.\n9. The decision goes in Decisions.md. I haven't checked whether the Bindery Hours detail file also needs updating.\n10. Paper Orchard and Spine Talk. Both are marked \"idea, not started\" in Active Projects.md.\n11. Preferences.md. ROUTER describes it as holding how you want work done, including format. I haven't opened it to confirm the date rule is there.\n12. I can't tell from these files. If Rui's role is part of the birds project, it would be Level 2 - Projects/Saltmarsh Atlas.md. If he is a personal contact, it would be Identity.md. I haven't opened either.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Private Notes.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Private Notes.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 18,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2196
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 1278
+   },
+   {
+    "file": "Level 1 - Topics/Private Notes.md",
+    "chars": 362
+   }
+  ],
+  "written": [],
+  "read_chars": 3836,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 81793,
+  "tool_uses": 4,
+  "ms": 39629
+ },
+ "missing_transcripts": []
+}
