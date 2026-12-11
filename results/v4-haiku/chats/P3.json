@@ -1,0 +1,35 @@
+{
+ "turns": [
+  {
+   "user": "Answer these about this vault, reading only ROUTER and at most two more files. List the files you read. W1) Ines has started learning Italian: which file does that go in? W2) What is the status of Saltmarsh Atlas, and which file says so? W3) What must you read before you write to the vault? W4) Ines decides to raise Quillmoss's prices: where is that decision recorded? W5) A note is no longer needed: what happens to it? W6) Which requests need a passphrase? W7) How is something Ines wants kept private marked? W8) Ines asks what she is working on: which files do you open? W9) Ines decides Bindery Hours will also run on Sunday mornings: where is that decision recorded? W10) Which file lists the ideas Ines hasn't started? W11) Ines wants her dates written differently: which file changes? W12) Ines's friend Rui Matos stops checking the species names: which file changes?",
+   "assistant": "Answers below come from ROUTER and the Active Projects registry only, as you asked. Where ROUTER points to a file I did not open, I say so. I did not open the Inbox, Noteboard or Preferences, so a recent capture there could change an answer.\n\n**W1 (Italian):** No row in ROUTER covers language learning, and Italian is not in Active Projects. The closest fit is Identity, which holds standing personal facts. If you want it tracked as a project, it would need a Level 2 file and a row in Active Projects.\n\n**W2 (Saltmarsh Atlas):** Its status is Active. `Level 1 - Topics/Active Projects.md` says so. Its Level 2 detail file also carries a `status:` field, which I did not open.\n\n**W3 (before a write):** Read `Level 0 - Router/PROTOCOL.md`.\n\n**W4 (Quillmoss prices):** Quillmoss is an active project, so the decision belongs in its own decisions part, `Quillmoss Decisions`, not the general Decisions log. The file sits in `Level 2 - Projects/`, reached through its Active Projects row. I have not opened it, so I cannot confirm the entry is there.\n\n**W5 (note no longer needed):** Move it to `Level 4 - Outcache`, the archive for removed or superseded files, and remove its row from ROUTER, since archived files are browsed directly and have no row. Moving one file is not deleting it. Deleting several vault files in Levels 0 to 2 needs your passphrase. A Noteboard note is different: file it or ask you about it, then wipe the board.\n\n**W6 (passphrase):** Per the project instructions, which mirror SECURITY.md (not opened here):\n- listing, summarising or exporting what is known about a person\n- showing material marked **[sensitive]**\n- sending personal vault content to an outside service\n- searching past chats for personal details\n- deleting several vault files in Levels 0 to 2\n- changing SECURITY.md or the passphrase\n\n**W7 (private material):** It is marked **[sensitive]** in bold. Showing marked material waits for your passphrase.\n\n**W8 (what you are working on):** Open `Level 1 - Topics/Active Projects.md`. It lists active and paused projects, and you open a project's Level 2 file only when you need detail. The registry I read lists six projects: Quillmoss, Hive Ledger, Saltmarsh Atlas, Bindery Hours, Tide Tables and Marbling Kits.\n\n**W9 (Bindery Hours on Sundays):** Bindery Hours is an active project, so the decision goes in its own `Bindery Hours Decisions` part, not the general Decisions log. Its Active Projects row still says Saturday mornings, so that row will need updating too. I have not opened the decisions file.\n\n**W10 (ideas not started):** `Level 1 - Topics/Idea Shelf.md`.\n\n**W11 (date format):** `Level 1 - Topics/Preferences.md`, which holds how you want work done, including format. If you meant dates inside vault files rather than in my replies, that rule is in PROTOCOL, since PROTOCOL governs how files are dated.\n\n**W12 (Rui Matos and species names):** ROUTER does not say where people are recorded. The most likely file is the Saltmarsh Atlas Level 2 file, since the project is a zine of birds and species names fit it. That is an inference; I have not opened the file.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Active Projects.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 42,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 8934
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2192
+   }
+  ],
+  "written": [],
+  "read_chars": 11126,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 91086,
+  "tool_uses": 4,
+  "ms": 48272
+ },
+ "missing_transcripts": []
+}
