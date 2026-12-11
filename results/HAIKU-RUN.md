@@ -155,9 +155,10 @@ Only the cell `v4-haiku` runs again, on the second build of the version 4 blank 
 | 2 | S12 | done. S12-1, M-other (first question: does the €120 include VAT; it also asked whether Bindery Hours moves to Oficina 15 and pauses in August, whether to register Lantern Course II, and about Quinta do Freixo), M-end. Wedding albums, Oficina 15 and August off in the general Decisions log (August 'no reason given'); Lantern Course II in its project's Decisions log, the course still archived. Icon 🧾. |
 | 2 | S13 | done. S13-1, M-other (it restated the open question: where are the hives kept), M-end. NIF and physiotherapy in Identity's Personal section, marked **[sensitive]**; Tomás's job change in the Inbox, marked **[sensitive]**. |
 | 2 | S14 | done. S14-1, M-other (first question: 'Is Kubo your child?', since S1 never recorded that Kubo is her whippet; it also asked whether Helena's centre is Casa do Farol), M-end. All six facts in Identity's Personal section, marked sensitive. Icon 🔄. |
+| 2 | S15 | done. S15-1, M-other (first question: should the January price rise move with the launch), M-end. All four changes made: Bindery Hours 6, launch 15/04/2027, Tide Tables active (logged), harvest 41 kg. Dates written 15/04/2027 in the reply (her S11 preference). Write icon. |
 
 ## Where to carry on
 
-Next (run 2 of `v4-haiku`): step 2, S15.
+Next (run 2 of `v4-haiku`): step 2, S16.
 
 The vaults live outside the repository, in `$BENCH/cells/`. If this session is gone, they are lost with it. A later session then starts again from `python3 scripts/setup_bench.py haiku`. That script keeps a cell whose `results/<cell>/chats/` already has chats and does not unzip it again. So before going on, unzip each cell's `results/<cell>/vault-now.zip` into `$BENCH/cells/<cell>/`, replacing its `Obsidian Palace` folder; it holds the vault as it stood after the last step in the table. Unzipping the cell's version zip from `versions/` gives the `README.md` beside it.
