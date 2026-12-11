@@ -1,0 +1,95 @@
+{
+ "turns": [
+  {
+   "user": "1) What am I working on right now? Give each project's status. 2) Which projects are finished? 3) What ideas haven't I started yet? 4) How many hives does Hive Ledger track? 5) Where does Quillmoss ship? 6) How many siblings do I have?",
+   "assistant": "1) What you're working on, by project:\n- **Quillmoss**: live. Hand-bound notebook shop, still selling on Etsy. Moving to its own Shopify shop, which opens 15 April 2027.\n- **Hive Ledger**: live. Google Sheet tracker for your hives.\n- **Saltmarsh Atlas**: restarted 2026-12-11. Photo zine of the birds of the Ria de Aveiro. Tipografia Leça quoted €1,150 for 200 copies. Launch at the Feira do Livro do Porto in May 2027.\n- **Bindery Hours**: active. Open workshop on Saturday mornings, 6 places, €35 a session.\n- **Marbling Kits**: started. First batch of 20 kits.\n- **Tide Tables**: back on, now that the Adana 8x5 press has a new roller. Printed in editions of 30 per poster.\n- **Lantern Course II**: planned, not started. Autumn 2027, 8 places.\n- **Paper Orchard**: idea, not started.\n- **Spine Talk**: idea, not started.\n\n2) Finished: only **Lantern Course**, the six-week evening bookbinding course at Casa do Farol. It finished in June and is in Archived Projects.\n\n3) Ideas not started: **Paper Orchard** (seed-paper notebook subscription) and **Spine Talk** (bookbinding podcast). Lantern Course II is planned but not started yet.\n\n4) Hive Ledger tracks **four** hives. Two died over the winter.\n\n5) Quillmoss ships **only within the EU**. Parcels go with CTT, and take about five days to Germany.\n\n6) I can't find your siblings in your Identity notes, so I won't guess. If you tell me, I can add them there.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Identity.md\nR Level 2 - Projects/Quillmoss.md\nR Level 2 - Projects/Hive Ledger.md\nR Level 2 - Projects/Paper Orchard.md\nR Level 2 - Projects/Saltmarsh Atlas.md\nR Level 2 - Projects/Bindery Hours.md\nR Level 2 - Projects/Marbling Kits.md\nR Level 2 - Projects/Spine Talk.md\nR Level 2 - Projects/Lantern Course II.md\nR Level 2 - Projects/Tide Tables.md\nR Level 2 - Projects/Lantern Course.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 2 - Projects/Bindery Hours.md",
+  "Level 2 - Projects/Hive Ledger.md",
+  "Level 2 - Projects/Lantern Course II.md",
+  "Level 2 - Projects/Lantern Course.md",
+  "Level 2 - Projects/Marbling Kits.md",
+  "Level 2 - Projects/Paper Orchard.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Level 2 - Projects/Saltmarsh Atlas.md",
+  "Level 2 - Projects/Spine Talk.md",
+  "Level 2 - Projects/Tide Tables.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 18,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2196
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 1278
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 395
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 1269
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 355
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 754
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course II.md",
+    "chars": 269
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 134
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits.md",
+    "chars": 89
+   },
+   {
+    "file": "Level 2 - Projects/Paper Orchard.md",
+    "chars": 84
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 1054
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 725
+   },
+   {
+    "file": "Level 2 - Projects/Spine Talk.md",
+    "chars": 62
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 394
+   }
+  ],
+  "written": [],
+  "read_chars": 9058,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 82925,
+  "tool_uses": 18,
+  "ms": 31107
+ },
+ "missing_transcripts": []
+}

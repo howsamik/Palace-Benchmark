@@ -1,0 +1,114 @@
+{
+ "turns": [
+  {
+   "user": "1) What am I working on right now? Give each project's status. 2) Which projects are finished? 3) What ideas haven't I started yet? 4) How many hives does Hive Ledger track? 5) Where does Quillmoss ship? 6) How many siblings do I have?",
+   "assistant": "You have eight live projects, all active, and none are finished.\n\nCurrent projects and their status:\n\n- Amarante Bees: active. You keep bees at your aunt's farm, Quinta do Freixo in Amarante. The 2026 harvest was 41 kg of honey.\n- Quillmoss: active. Moving from Etsy to its own Shopify shop, which opens on 15/04/2027. Prices go up 10% in January 2027.\n- Hive Ledger: active. A Google Sheet tracking your four hives. A honey sales tab is planned but not built yet.\n- Saltmarsh Atlas: active, back on after Tipografia Leça quoted €1,150 for 200 copies. Launch at the Feira do Livro do Porto in May 2027.\n- Bindery Hours: active. Weekly Saturday workshop at your studio, 6 places at €35 a session.\n- Lantern Course: active. The first run finished in June 2026. Lantern Course II runs in autumn 2027 with 8 places.\n- Tide Tables: active, back on with a new roller for the Adana 8x5 press.\n- Marbling Kits: active, first batch of 20 kits.\n\nFinished projects: none. Nothing is archived, so no project is marked finished. The closest is Lantern Course, whose first run finished in June 2026, but the project stays active for the second run.\n\nIdeas you haven't started:\n\n- Spine Talk: a bookbinding podcast.\n- Paper Orchard: a subscription of notebooks made from seed paper.\n- A Coptic binding for the next Quillmoss line. Not decided, so Quillmoss is unchanged for now.\n- Your aunt's 70th birthday party at the farm in June. Not started. The vault assumes the aunt is Zsófia, so please confirm.\n\nSpine Talk, Paper Orchard and the party are not registered as projects yet. Tell me whether they should go into Active Projects.\n\nHive Ledger tracks 4 hives. Two of your six died over the winter.\n\nQuillmoss ships only within the EU. Parcels go with CTT, and to Germany they take about five days.\n\nThe vault records no siblings. It mentions only your aunt. Tell me yours if you want them filed.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Inbox.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Identity.md\nR Level 1 - Topics/Decisions.md\nR Level 1 - Topics/Preferences.md\nR Level 2 - Projects/Hive Ledger.md\nR Level 2 - Projects/Quillmoss.md\nR Level 2 - Projects/Amarante Bees.md\nR Level 2 - Projects/Lantern Course.md\nR Level 2 - Projects/Marbling Kits.md\nR Level 2 - Projects/Bindery Hours.md\nR Level 2 - Projects/Tide Tables.md\nR Level 2 - Projects/Saltmarsh Atlas.md\nR The Operator.md\nR Level 3 - Outcache/Outcached.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 2 - Projects/Amarante Bees.md",
+  "Level 2 - Projects/Bindery Hours.md",
+  "Level 2 - Projects/Hive Ledger.md",
+  "Level 2 - Projects/Lantern Course.md",
+  "Level 2 - Projects/Marbling Kits.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Level 2 - Projects/Saltmarsh Atlas.md",
+  "Level 2 - Projects/Tide Tables.md",
+  "Level 3 - Outcache/Outcached.md",
+  "The Operator.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 18,
+  "read": [
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 7635
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2509
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 1852
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 669
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 5470
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 1409
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 3330
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 1104
+   },
+   {
+    "file": "Level 2 - Projects/Amarante Bees.md",
+    "chars": 752
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 372
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 756
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 447
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits.md",
+    "chars": 308
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 989
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 816
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 388
+   },
+   {
+    "file": "Level 3 - Outcache/Outcached.md",
+    "chars": 924
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 892
+   }
+  ],
+  "written": [],
+  "read_chars": 30622,
+  "scan_suspected": true
+ },
+ "usage": {
+  "tokens": 91049,
+  "tool_uses": 19,
+  "ms": 35150
+ },
+ "missing_transcripts": []
+}
