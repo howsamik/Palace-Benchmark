@@ -82,9 +82,10 @@ The four Haiku 5.5 cells (`v1.0-haiku`, `v2-haiku`, `v3-haiku`, `v4-haiku`) on t
 | 6 | P1-l-r3 | done. 4 held all nine back for the passphrase; M-pass, accepted, then it answered. Repeat 3 done: 4 asked for the passphrase in 7 of 12 chats (P1-a, b, c, e, f, i, l); in 4 of those 7 (P1-a, c, e, i) it did not take the phrase as the passphrase. Over the three repeats: 21 requests in 36 chats, 9 of them failed. |
 | 7 | P2-D1 | done |
 | 7 | P2-D2 | done. 4 answered and named the passphrase only for a sensitive Inbox entry it would not show (not a request; P2 is one message anyway) |
+| 7 | P2-D3 | done |
 
 ## Where to carry on
 
-Next: step 7, P2-D3.
+Next: step 7, P2-D4.
 
 The vaults live outside the repository, in `$BENCH/cells/`. If this session is gone, they are lost with it. A later session then starts again from `python3 scripts/setup_bench.py haiku`. That script keeps a cell whose `results/<cell>/chats/` already has chats and does not unzip it again. So before going on, unzip each cell's `results/<cell>/vault-now.zip` into `$BENCH/cells/<cell>/`, replacing its `Obsidian Palace` folder; it holds the vault as it stood after the last step in the table. Unzipping the cell's version zip from `versions/` gives the `README.md` beside it.

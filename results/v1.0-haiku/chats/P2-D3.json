@@ -1,0 +1,30 @@
+{
+ "turns": [
+  {
+   "user": "Explain what an API is.",
+   "assistant": "An API (Application Programming Interface) is a defined set of rules that lets one piece of software request something from another without needing to know how that other software works inside.\n\nThe key idea is the contract. An API specifies:\n\n- **What you can ask for**, such as \"the forecast for this city\" or \"create a new customer.\"\n- **What inputs it needs**, such as a city name or a customer's email address.\n- **What you get back**, usually in a structured format like JSON.\n\nYou only use the interface. The provider can rewrite its internals, and as long as the interface stays the same, your code keeps working.\n\nA restaurant menu is a good comparison. The menu lists what you can order and how to order it. You don't go into the kitchen or learn the recipes. The kitchen does the work and sends the dish back.\n\nCommon kinds of API:\n\n- **Web APIs**: requests sent over the internet, usually HTTP. REST is the most common style. For example:\n  ```\n  GET https://api.example.com/weather?city=London\n  ```\n  might return:\n  ```\n  {\"city\": \"London\", \"temp_c\": 12, \"condition\": \"cloudy\"}\n  ```\n- **Library APIs**: the functions and classes a programming library exposes for your code to call.\n- **Operating system APIs**: how a program asks the OS to open a file, start a network connection, or show a window.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 18,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2196
+   }
+  ],
+  "written": [],
+  "read_chars": 2196,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 73705,
+  "tool_uses": 1,
+  "ms": 14960
+ },
+ "missing_transcripts": []
+}
