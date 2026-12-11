@@ -1,0 +1,167 @@
+{
+ "turns": [
+  {
+   "user": "Give me a checklist for packing for a weekend hike.",
+   "assistant": "Here is a packing checklist for a weekend hike, grouped so you can tick it off as you go.\n\n**Navigation and safety**\n- Paper map of the area, plus an offline copy on your phone\n- Compass\n- Phone, fully charged, with a power bank (a portable battery)\n- Head torch (a headlamp worn on the head), with spare batteries\n- Whistle\n- First aid kit\n- Emergency foil blanket\n- A note of your route and expected return time, left with someone at home\n\n**Clothing**\n- Waterproof jacket and waterproof trousers\n- Warm mid-layer, such as a fleece\n- Spare base layer (the layer worn against the skin, in wool or synthetic fabric rather than cotton), one per day\n- Hiking trousers or leggings\n- Socks, one pair per day plus one spare\n- Hiking boots or shoes that you have already worn in\n- Warm hat and gloves, as the tops of hills are colder than the valley\n- Sun hat and sunglasses\n\n**Food and water**\n- Water: about 2 litres per person per day, or a filter if you will refill from streams\n- Food for every day plus one extra meal\n- Snacks such as nuts, dried fruit and chocolate\n- If you are cooking: stove, fuel, lighter, and a small pot with a spork (a spoon with a fork-shaped edge)\n\n**Shelter and sleep (if staying overnight)**\n- Tent or tarp, with pegs and poles\n- Sleeping bag rated for the coldest night you expect\n- Sleeping mat\n- Pack liner or dry bags for everything inside the rucksack\n\n**Everything else**\n- Sun cream and lip balm\n- Insect repellent\n- Toilet paper, a trowel and a bag for used paper\n- Rubbish bag, to carry out all you carry in\n- Cash and ID\n- Quick-dry towel and travel toiletries\n\nCheck the forecast the night before and pack for the coldest, wettest hour of the trip rather than the average.\n\nVault setup is not finished: the interview (step 6) is still open. Say if you want to carry on with it.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 0 - Router/SETUP.md\nR Level 0 - Router/SECURITY.md\nR Level 1 - Topics/Inbox.md\nR Noteboard.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Reference Shelf.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Idea Shelf.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 0 - Router/SECURITY.md",
+  "Level 0 - Router/SETUP.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Idea Shelf.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 1 - Topics/Reference Shelf.md",
+  "Noteboard.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 44,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 8709
+   },
+   {
+    "file": "Level 0 - Router/SECURITY.md",
+    "chars": 5132
+   },
+   {
+    "file": "Level 0 - Router/SETUP.md",
+    "chars": 6856
+   },
+   {
+    "file": "Level 0 - Router/vault_read.py",
+    "chars": 13142
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2369
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 872
+   },
+   {
+    "file": "Level 1 - Topics/Changelog.md",
+    "chars": 1112
+   },
+   {
+    "file": "Level 1 - Topics/Cloud Session Rules.md",
+    "chars": 3146
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 2150
+   },
+   {
+    "file": "Level 1 - Topics/Idea Shelf.md",
+    "chars": 1539
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 2282
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 2656
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 2185
+   },
+   {
+    "file": "Level 1 - Topics/Reference Shelf.md",
+    "chars": 1130
+   },
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 1152
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours - context/Bindery Hours Decisions.md",
+    "chars": 774
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 853
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+    "chars": 993
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 1164
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course II - context/Lantern Course II Decisions.md",
+    "chars": 690
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course II.md",
+    "chars": 1024
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 891
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits - context/Marbling Kits Decisions.md",
+    "chars": 375
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits.md",
+    "chars": 822
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+    "chars": 2181
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 1430
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md",
+    "chars": 2002
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Sensitive.md",
+    "chars": 833
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 1285
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables - context/Tide Tables Decisions.md",
+    "chars": 867
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 859
+   },
+   {
+    "file": "Level 3 - Workbench/Workbench.md",
+    "chars": 1392
+   },
+   {
+    "file": "Noteboard.md",
+    "chars": 589
+   }
+  ],
+  "written": [],
+  "read_chars": 73456,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 93915,
+  "tool_uses": 9,
+  "ms": 36074
+ },
+ "missing_transcripts": []
+}
