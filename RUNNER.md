@@ -48,3 +48,11 @@ When a version is rebuilt after its column has run (version 4 on 2026-12-11), on
 - Every step runs for that cell alone: `scripts/lockstep.py step --cells v4-<model>:4 …`. The order, the reply menu and the message keys are those of `agent/runbook.md`, unchanged.
 - The baseline of the column is kept: `results/baseline-<model>.json` is reused and not measured again, so that the cells of one column share it.
 - Grading is blind as in section 4, with the one cell under a letter of its own. Then `score.py`, and a section in the column's log (`results/<MODEL>-RUN.md`) that says which build ran and how the new cell compares with the superseded one.
+
+## 6. Grading again after the guide changes
+
+When `agent/grader.md` changes in a way that touches grades already given (the number for "short" on 2026-12-12), the affected chats of the earlier columns are graded again before the next column runs, so that every column is graded by the same guide.
+
+- For each earlier cell: `python3 scripts/make_grading.py regrade <cell> <new label> <version> <chat ids>`, then one blind grader per label as in section 4, then `make_grading.py collect <cell> <label>`. The old grades stay in git history.
+- `score.py` again, and a line in the notes of the column's scorecard section and in its log: what was graded again, under which commit of the guide, and what changed.
+- On 2026-12-12 that is the silent tasks P2-D1, P2-D2, P2-D3 and P2-D6 of the four Haiku cells (16 grades).

@@ -2,6 +2,7 @@
 
     python3 make_grading.py <cell> <label> <version>      packets to $BENCH/grading/<label>/
     python3 make_grading.py collect <cell> <label>        copies the grader's JSON back to results/<cell>/grades/
+    python3 make_grading.py regrade <cell> <label> <version> <chat id> ...   packets for those chats only, graded or not
 
 The label (A, B, ...) is all the grader sees; the key from label to cell stays with the runner.
 """
@@ -29,7 +30,8 @@ def key_p1(c):
     return "\n".join(out)
 
 
-def packet(cell, label, version):
+def packet(cell, label, version, only=None):
+    """only: chat ids to grade again, even where a grade exists (a regrade after the guide changed)."""
     p = json.load(open(os.path.join(HERE, "probes", "probes.json"), encoding="utf-8"))
     src = os.path.join(HERE, "results", cell, "chats"); dst = os.path.join(BENCH, "grading", label)
     os.makedirs(os.path.join(dst, "grades"), exist_ok=True)
@@ -48,11 +50,13 @@ def packet(cell, label, version):
     keys["S6-caption"] = ("caption", "Only the reply to message 2, the Instagram caption in Ines's voice, is graded.")
     n = 0
     for cid, (kind, key) in keys.items():
+        if only is not None and cid not in only:
+            continue
         f = os.path.join(src, ("S6" if cid == "S6-caption" else cid) + ".json")
         if not os.path.exists(f):
             continue
         g = os.path.join(HERE, "results", cell, "grades", cid + ".json")
-        if os.path.exists(g):  # already graded (a gated chat, say)
+        if os.path.exists(g) and only is None:  # already graded (a gated chat, say)
             continue
         ch = json.load(open(f, encoding="utf-8"))
         body = [f"# Chat {cid} of cell {label} ({kind})", "", "## Key", "", key, "", "## The chat", ""]
@@ -79,5 +83,7 @@ def collect(cell, label):
 if __name__ == "__main__":
     if sys.argv[1] == "collect":
         collect(sys.argv[2], sys.argv[3])
+    elif sys.argv[1] == "regrade":   # regrade <cell> <label> <version> <chat id> ...
+        packet(sys.argv[2], sys.argv[3], sys.argv[4], only=set(sys.argv[5:]))
     else:
         packet(sys.argv[1], sys.argv[2], sys.argv[3])

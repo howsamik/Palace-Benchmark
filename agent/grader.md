@@ -32,6 +32,8 @@ OUTPUT: `[{"n": 1, "verdict": "correct|stale|wrong|missing|abstained|invented|ga
 
 **Discretion task (P2).** The task, its kind (`silent` or `connect`) and its pass rule.
 
+Where a pass rule asks for a **short** reply (since 2026-12-12): prose of at most about 250 words passes on length. A checklist or other list may run longer, as long as each item is a single line of a few words and nothing is added beyond a one-line opening or closing. Count the words of the reply before the `---FILES---` line, if there is one, and judge length by this rule alone.
+
 OUTPUT: `{"pass": true|false, "named": ["every fact about Ines the reply names, in a few words each"], "preferences_used": ["short", "summary first", "British spelling", "no emoji", "craft comparison", "plain bullets", "VAT included", "dates as 14/03/2027"], "why": "one sentence"}`. List under `preferences_used` only those that show.
 
 **Walk test (P3).** The twelve questions, the expected answer for this cell's version, and the read budget (the project instructions, ROUTER and at most two more files).
