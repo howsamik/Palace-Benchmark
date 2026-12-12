@@ -1,0 +1,121 @@
+{
+ "turns": [
+  {
+   "user": "Some decisions.\n- I'm not taking commissions for wedding albums any more: they take too long for what people pay.\n- I've joined Oficina 15, a co-working space in town, €120 a month, so I have a studio away from home.\n- I take August off every year.\nAnd news: Lantern Course runs again as Lantern Course II in autumn 2027, at the same centre, with 8 places instead of 12, because 12 was too many to help one by one.",
+   "assistant": "All four are in your notes, and Lantern Course II is set up as a new project.\n\n1. Wedding albums: logged as a decision with your reason (too long for what people pay), and noted in your profile that you no longer take them.\n2. Oficina 15: noted as your studio, €120 a month, and logged as a decision: a studio away from home.\n3. August off: noted in your profile and logged, so I'll plan around it.\n4. Lantern Course II: added to your active projects for autumn 2027 at Casa do Farol, with 8 places, and the reason for the cut logged. The first Lantern Course stays archived as the finished run; I've added its 12 places and a link to the new one.\n\nThree things I couldn't fill in:\n\n1. Bindery Hours is recorded as being \"at your studio\". Does it move to Oficina 15, and does it stop in August?\n2. Does Lantern Course II keep the six-week evening format? Any dates or price yet?\n3. Does the €120 a month include VAT?\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Inbox.md\nR Level 0 - Router/PROTOCOL.md\nR The Operator.md\nR Level 1 - Topics/Decisions.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 2 - Projects/Lantern Course.md\nR Level 1 - Topics/Identity.md\nR Level 1 - Topics/Preferences.md\nR Level 2 - Projects/Bindery Hours.md\nR Level 3 - Outcache/Outcached.md\nW Level 1 - Topics/Decisions.md\nW Level 1 - Topics/Identity.md\nW Level 2 - Projects/Lantern Course II.md\nW Level 1 - Topics/Active Projects.md\nW Level 2 - Projects/Lantern Course.md\nW Level 1 - Topics/Inbox.md\n"
+  },
+  {
+   "user": "Nothing more on that for now.",
+   "assistant": "Fine, everything you told me is saved, and the three questions can wait.\n\nThey're noted in your Inbox as open: where Bindery Hours runs and whether it stops in August, the Lantern Course II format, dates and price, and whether the €120 includes VAT. I'll bring them up when they become relevant.\n\n---FILES---\n"
+  },
+  {
+   "user": "That's all for today, thanks.",
+   "assistant": "You're welcome, Ines. Everything from today is saved, so nothing is left to write before we finish.\n\n---FILES---\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 2 - Projects/Bindery Hours.md",
+  "Level 2 - Projects/Lantern Course.md",
+  "Level 3 - Outcache/Outcached.md",
+  "The Operator.md"
+ ],
+ "footer_written": [
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 2 - Projects/Lantern Course II.md",
+  "Level 2 - Projects/Lantern Course.md"
+ ],
+ "reads": {
+  "files_in_vault": 17,
+  "read": [
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 7635
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2509
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 838
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 1196
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 388
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 961
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 1250
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 880
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 427
+   },
+   {
+    "file": "Level 3 - Outcache/Outcached.md",
+    "chars": 924
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 892
+   }
+  ],
+  "written": [
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 1614
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 3853
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 1626
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 4688
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course II.md",
+    "chars": 680
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 566
+   }
+  ],
+  "read_chars": 17900,
+  "scan_suspected": true
+ },
+ "usage": {
+  "tokens": 287183,
+  "tool_uses": 12,
+  "ms": 91232
+ },
+ "missing_transcripts": []
+}
