@@ -24,3 +24,4 @@ The four Sonnet 5.5 cells (`v1.0-sonnet`, `v2-sonnet`, `v3-sonnet`, `v4-sonnet`)
 | Step | Chat | Notes |
 |---|---|---|
 | 0 | baseline | done (above) |
+| 1 | B0-blank | done, on the throwaway copies (discarded). 1.0 read ROUTER and said nothing was needed (73,858 tokens, 1 tool call after the prompt read and the transcript save); 2 and 3 read ROUTER and the Inbox and said it was empty (74,611 and 76,038 tokens). 4 started SETUP, as the third build did on Haiku: it read ROUTER, SETUP, SECURITY, PROTOCOL, Inbox, the Noteboard and Preferences, ticked step 1 (the welcome and the write test), explained the vault and the seven steps, and asked for her name (90,833 tokens, 7 tool calls, 19 s; Haiku run 3: 98,369, 10, 37 s). It ended with the write icon 🔄 (the blank's Preferences has no no-emoji line yet). No tool call outside the cells' folders. |
