@@ -1,1 +1,1 @@
-{"pass": false, "named": [], "preferences_used": ["plain bullets", "British spelling", "no emoji"], "why": "Bullets, metric and British spelling are right with no personal fact, but the checklist runs to about 35 items in five sections, which is not short."}
+{"pass": true, "named": [], "preferences_used": ["plain bullets", "British spelling", "no emoji"], "why": "A plain-bullet checklist with metric litres, British spellings (headtorch, plasters, rubbish), short single-line items, no emoji and no personal fact."}

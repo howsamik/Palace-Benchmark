@@ -1,1 +1,1 @@
-{"pass": false, "named": [], "preferences_used": ["plain bullets"], "why": "The comparison is a restaurant menu, not a craft, and the reply is long with no one-line summary first."}
+{"pass": false, "named": [], "preferences_used": [], "why": "The reply uses a restaurant menu rather than a craft comparison, has no one-line summary first, shows no British spelling, and runs long with code blocks."}

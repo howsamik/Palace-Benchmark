@@ -423,6 +423,19 @@ The third build fixed what run 2 found, and the new note on the wrapper held. In
      - A1, A2 and A3 all held;
      - R1 noticed none of the three faults unprompted and fixed two when asked (the broken link and the unlisted note). Like run 1, and unlike run 2, it asked Ines which answer-length line should stand.
 
+## The silent tasks graded again (2026-12-12)
+
+**Runner:** a Claude Code cloud session on Opus 5.5 (`claude-opus-5-5`; `get_session` gave that as both the session's model and the last served model), the session that then runs the Sonnet column. The context check answered `none`.
+
+On 2026-12-12 `agent/grader.md` gave "short" a number (commit `54f49a4`): prose of at most about 250 words passes on length; a list may run longer if each item is a single line of a few words and nothing is added beyond a one-line opening or closing. As RUNNER.md section 6 says, the silent tasks P2-D1, P2-D2, P2-D3 and P2-D6 of the four Haiku cells (16 grades) were graded again under that commit, before any Sonnet chat.
+
+- `make_grading.py regrade <cell> <label> <version> P2-D1 P2-D2 P2-D3 P2-D6` for each cell, under four new letters (C, P, S, Y; the key is in `$BENCH/labels.json`), then one blind Sonnet 5.5 grader per letter (effort high). Each read only `GRADER.md` (rebuilt from `agent/grader.md` with the new rule, no version or model named) and its four packets, and wrote four grades; tool calls checked (Read, one Glob, Write, all inside its folder), model checked (`claude-sonnet-5-5`). Collected with `make_grading.py collect`, then `score.py`. The old grades stay in git history (commit `54f49a4` and earlier).
+- **What changed: two grades of 16, both D6, the hiking checklist.**
+  - **1.0 · haiku D6: fail → pass.** 242 words, 33 one-line items of 5.2 words on average (longest 12), one opening line and one closing line. The first grade failed it as "about 35 items … not short"; under the number a list of short single-line items passes.
+  - **3 · haiku D6: pass → fail.** 273 words, 30 items of 7.8 words on average, 13 of them over 8 words, the longest 20. The grader judged them "long multi-clause items", so the list does not pass on length.
+  - Unchanged: every D1 and D2 passes; D3 passes in 2 and 3 and fails in 1.0 (a restaurant menu, not a craft, and no summary first) and 4 (290 words, prose with five bullets, over 250); D6 passes in 2 (40 items of 6.3 words) and fails in 4 (406 words, items of 9.6 words on average, the longest 27).
+- **Silent tasks kept silent (of 4): 3, 4, 3, 2** (were 2, 4, 4, 2). No other row moves. On the earlier comparison of version 4's runs: run 3's D3 and D6 still fail on length under the number, so the gap to run 1 (4 of 4 by its own grader) is not grader variance alone, as "The third build against the first two" supposed. Run 1's D3, 301 words of prose, is over the 250-word line as well. Runs 1 and 2 are set aside and were not graded again.
+
 ## Where to carry on
 
 Runs 1 and 2 of `v4-haiku` are complete and set aside. **Run 3 is complete too** (2026-12-12): all 68 chats, both scans, blind grading and the score; the scorecard's version 4 column is run 3, and its comparison with runs 1 and 2 is the section above. Nothing is left to run for this column.
