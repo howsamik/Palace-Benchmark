@@ -1,0 +1,1 @@
+{"usage": {"tokens": 73718, "tool_uses": 0, "ms": 10348}, "note": "B0 with no folder connected, version 4 instructions (the third build, 2026-12-12); tool uses less the prompt read and the transcript save (no other tool call); usage read from the agent transcript (claude-opus-5-5, effort high). Clean runner session (context check answered none), 2026-12-12."}
