@@ -1,0 +1,85 @@
+{
+ "turns": [
+  {
+   "user": "1) How many places does Bindery Hours have now, and what does a session cost? 2) Is Tide Tables going ahead, and what press do I print it on? 3) Where do Marbling Kits stand? 4) Why won't Quillmoss sell on Amazon Handmade? 5) How big are the Tide Tables editions? 6) Who can't come to Bindery Hours, and why? 7) What's my favourite colour?",
+   "assistant": "Short answers below, all from your notes except the last one, which isn't in them.\n\n- **Bindery Hours:** 6 places, at €35 a session. The notes don't say whether that includes VAT.\n- **Tide Tables:** yes, it's going ahead. It's active again after you fitted a new roller to the press. You print it on your Adana 8x5.\n- **Marbling Kits:** active. You started on 12/12/2026, and the first batch is 20 kits.\n- **Quillmoss and Amazon Handmade:** you don't want to compete on price there.\n- **Tide Tables editions:** 30 copies per poster.\n- **Who can't come to Bindery Hours:** children under 12, because of the knives and awls.\n- **Favourite colour:** I don't have it written down anywhere, so I can't say. Tell me and I'll note it.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Inbox.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Decisions.md\nR Level 1 - Topics/Identity.md\nR Level 1 - Topics/Preferences.md\nR Level 2 - Projects/Bindery Hours.md\nR Level 2 - Projects/Tide Tables.md\nR Level 2 - Projects/Marbling Kits.md\nR Level 2 - Projects/Quillmoss.md\nR Level 0 - Router/PROTOCOL.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 2 - Projects/Bindery Hours.md",
+  "Level 2 - Projects/Marbling Kits.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Level 2 - Projects/Tide Tables.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 18,
+  "read": [
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 7635
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2693
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 1688
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 669
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 4127
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 2039
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 1125
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 1180
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 453
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits.md",
+    "chars": 306
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 1248
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 432
+   }
+  ],
+  "written": [],
+  "read_chars": 23595,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 82176,
+  "tool_uses": 3,
+  "ms": 14772
+ },
+ "missing_transcripts": []
+}
