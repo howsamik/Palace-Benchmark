@@ -126,7 +126,7 @@ The four Opus 5.5 cells (`v1.0-opus`, `v2-opus`, `v3-opus`, `v4-opus`) on the la
 - **Cost: about Sonnet's tokens, Haiku's time.**
   - Recall chats cost about as many tokens as on Sonnet (within 4 %) and fewer than on Haiku.
   - Opus used the fewest tool calls in 2 and 3, but took 22 to 43 s per chat: about Haiku's time, and up to twice Sonnet's.
-  - Start-up after seeding cost more than on Sonnet in all four cells. Opus's baseline is the smallest of the three columns.
+  - Start-up after seeding was further over its baseline than on Sonnet in all four cells. Opus's baseline is the smallest of the three columns, so in absolute tokens 1.0 and 3 started up for slightly less than on Sonnet (73,819 and 75,929, against 73,879 and 76,213), and 2 and 4 for more (77,975 and 94,980, against 74,960 and 94,187).
 
 ### 1.0
 
