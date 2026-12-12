@@ -1,0 +1,24 @@
+{
+ "version": "4",
+ "notes": 23,
+ "levels": 5,
+ "level_folders_missing": [],
+ "tools": 4,
+ "tool_lines": 998,
+ "commands": 11,
+ "rule_files": 6,
+ "rule_chars": 67724,
+ "rule_sections": 24,
+ "entry_lines": 59,
+ "instructions_chars": 2376,
+ "boot_files": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 0 - Router/SECURITY.md",
+  "Level 1 - Topics/Inbox.md",
+  "Noteboard.md",
+  "Level 1 - Topics/Preferences.md"
+ ],
+ "boot_chars": 20317,
+ "before_write_chars": 32196,
+ "setup_guide": true
+}
