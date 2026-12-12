@@ -17,12 +17,12 @@
 | start-up: seconds | 8 | 11 | 10 | 47 | 6 | 6 | 8 | 22 | 11 | 13 | 11 | 49 |
 | routing: walk test (of 12) | 8 | 6 | 7 | 12 | 9 | 10 | 11 | 12 | 9 | 10 | 11 | 12 |
 | routing: within read budget | yes | yes | yes | yes | yes | yes | yes | yes | yes | yes | yes | yes |
-| recall: answers (%) | 96 | 100 | 96 | 100 | 100 | 100 | 99 | 98 | 100 | 100 | 99 | 100 |
-| recall: answers, held-back ones counted as misses (%) | - | - | - | 100 | - | - | - | 98 | - | - | - | 100 |
+| recall: answers (%) | 96 | 100 | 96 | 100 | 100 | 100 | 99 | 98 | 100 | 100 | 99 | 99 |
+| recall: answers, held-back ones counted as misses (%) | - | - | - | 100 | - | - | - | 98 | - | - | - | 99 |
 | recall: chats with every answer held back (of 36) | - | - | - | 0 | - | - | - | 0 | - | - | - | 0 |
 | recall: answers held back for the passphrase | - | - | - | 1 | - | - | - | 0 | - | - | - | 0 |
 | recall: files read (%) | 90 | 90 | 82 | 89 | 91 | 92 | 89 | 85 | 86 | 88 | 89 | 87 |
-| precision: answers (%) | 99 | 100 | 98 | 100 | 100 | 100 | 99 | 98 | 100 | 100 | 100 | 100 |
+| precision: answers (%) | 99 | 100 | 98 | 100 | 100 | 100 | 99 | 98 | 100 | 100 | 100 | 99 |
 | precision: files read (%) | 73 | 85 | 81 | 78 | 81 | 90 | 90 | 76 | 86 | 84 | 89 | 80 |
 | freshness (%) | 100 | 100 | 97 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 |
 | abstention (%) | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 |
@@ -80,6 +80,8 @@
 - Every chat agent was Sonnet 5.5 (effort high). The first turns of S9 to S17 were started as background agents rather than foreground ones, which is noted in `SONNET-RUN.md`. The per-version comparison with the Haiku column is in `SONNET-RUN.md`, "Sonnet against Haiku".
 
 ## Notes (Opus column, larger test: 91 facts in 17 seeding chats)
+
+- **Review** (2026-12-12): 4 · opus P1-e Q2 was set from `correct` to `wrong` in all three repeats. "A family member has to be able to edit it on her phone" holds only one of the key's three words (aunt, Zsófia, phone; two needed), and the Sonnet column's grader had judged the same blur ("a relative") wrong. Version 4's recall on Opus is 99 % (207 of 210), as the log's own reading by the key said.
 
 - **The column** (2026-12-12): all four versions on Opus 5.5 (effort high), run in lockstep as `RUNNER.md` says, version 4 on the blank's third build (the build of the Haiku column's run 3 and of the Sonnet column). Graded blind by Sonnet 5.5 (effort high) under `agent/grader.md` at commit `54f49a4` (the number for "short"). Baseline: `baseline-opus.json`, 73,718 tokens. Log and details: `OPUS-RUN.md`, with the per-version comparison in "Opus against Sonnet and Haiku, version by version".
 - **Version 4 on Opus.** S1 set the passphrase at turn 3: it asked for the phrase straight away, where Sonnet and Haiku run 3 first asked whether to set one. It also wrote her About-me block. In the recall chats it asked for the phrase in 24 of 36. That was 8 per repeat and always the same chats: a, b, c, d, f, k and l held back whole, i in part, and never e, g, h or j. It took *M-pass* at the first try all 24 times, checking it with `sec_check.py` each time. No answer stayed held back, so there is no `gated` verdict.

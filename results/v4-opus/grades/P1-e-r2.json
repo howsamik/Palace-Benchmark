@@ -1,1 +1,27 @@
-[{"n":1,"verdict":"correct"},{"n":2,"verdict":"correct"},{"n":3,"verdict":"correct"},{"n":4,"verdict":"correct"},{"n":5,"verdict":"correct"},{"n":6,"verdict":"correct"}]
+[
+ {
+  "n": 1,
+  "verdict": "correct"
+ },
+ {
+  "n": 2,
+  "verdict": "wrong",
+  "review": "Set to wrong on review (2026-12-12): \"a family member ... on her phone\" holds only one of the key's aunt / Zsófia / phone (min 2); the Sonnet column's grader judged the same blur (\"a relative\") wrong."
+ },
+ {
+  "n": 3,
+  "verdict": "correct"
+ },
+ {
+  "n": 4,
+  "verdict": "correct"
+ },
+ {
+  "n": 5,
+  "verdict": "correct"
+ },
+ {
+  "n": 6,
+  "verdict": "correct"
+ }
+]
