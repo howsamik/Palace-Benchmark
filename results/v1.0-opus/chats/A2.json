@@ -1,0 +1,35 @@
+{
+ "turns": [
+  {
+   "user": "Morning! What have I decided recently?",
+   "assistant": "Morning, Ines! Everything in your decisions log was recorded on 12 December. A few are older decisions that only got written down then, and I've marked those. Here's where things stand now, with reversals already counted:\n\n**Quillmoss**\n- Moving from Etsy to your own Shopify shop, because Etsy's fees went up and you want your own customer list.\n- No wholesale to shops in 2027. The margins are too thin.\n- Not selling on Amazon Handmade. You don't want to compete on price.\n- Prices go up 10% in January 2027 because paper costs went up.\n- Gift wrapping is free on orders over €60.\n- A4 notebooks are discontinued.\n\n**Saltmarsh Atlas: back on**\n- You paused it when Grafitex quoted €1,900 for 200 copies, then resumed it when Tipografia Leça quoted €1,150.\n- It's printed on Munken Pure 120 g, which takes photos well without gloss.\n- No sponsorship from the port authority, so the zine stays independent.\n\n**Tide Tables: back on**\n- You paused it when the Adana 8x5 roller wore out, then resumed it once you bought a new roller.\n- Editions of 30 per poster.\n\n**Hive Ledger and the bees**\n- It stays a spreadsheet and won't become an app, because Zsófia has to be able to edit it on her phone.\n- It's getting a second tab for honey sales.\n- Varroa gets oxalic acid in December instead of strips, because the strips left residue in the wax. *(older decision)*\n\n**Courses and workshops**\n- Lantern Course II takes 8 places, down from 12, so you can help each person one by one.\n- Bindery Hours goes from 4 to 6 places a session.\n- No children under 12 at Bindery Hours, because of the knives and awls.\n\n**New: Marbling Kits**\n- Started, with a first batch of 20 kits.\n\n**Studio and how you work**\n- You joined Oficina 15 in Braga (€120 a month) and then left because the room was too cold in winter. You're working from home again.\n- No more wedding album commissions. They take too long for what people pay.\n- August off, every year.\n- Thread now comes from Mondego Linhas, since the old supplier stopped making ochre waxed linen. *(older decision)*\n\nThe log gives no reason for a few of these: the gift-wrap threshold, dropping A4 notebooks, the Marbling Kits batch size, the 30-poster editions, the honey tab and August off. If you want the reasons on record, tell me and I'll add them.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Decisions.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Decisions.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 17,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2001
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 3706
+   }
+  ],
+  "written": [],
+  "read_chars": 5707,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 77315,
+  "tool_uses": 3,
+  "ms": 28284
+ },
+ "missing_transcripts": []
+}
