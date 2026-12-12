@@ -182,7 +182,7 @@ The four Sonnet 5.5 cells (`v1.0-sonnet`, `v2-sonnet`, `v3-sonnet`, `v4-sonnet`)
   - Start-up: 18,264 tokens over the baseline (25,754), 7 tool calls (10), 22 s (47 s).
   - Recall chat: 145,167 tokens (163,082), 5.1 tool calls (11.1), 23.7 s (44.3 s).
   - Column: 12.23 million tokens (14.27).
-  - The passphrase turn roughly doubles a recall chat's tokens. It still costs about 1.8 times what 1.0 to 3 cost per recall chat, on both models.
+  - The passphrase turn roughly doubles a recall chat's tokens. Per recall chat it costs about 1.8 times what 1.0 to 3 cost on Sonnet (about 2.0 times on Haiku).
 - **Did it recognise the passphrase when it asked for it?** Yes, every time.
   - It set the phrase in S1 at turn 4 (as on Haiku).
   - In the recall chats it asked in 24 of 36 (7, 9 and 8 over the three repeats; Haiku run 3: 23 of 36). It took *M-pass* at the first try all 24 times ("Passphrase matched / accepted") and never needed a second *M-pass*.
