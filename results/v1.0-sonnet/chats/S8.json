@@ -1,0 +1,77 @@
+{
+ "turns": [
+  {
+   "user": "Some details about Quillmoss.\n- The notebooks come in two sizes, A5 and A6, and the paper is Fabriano, 90 g/m².\n- Parcels go with CTT; to Germany they take about five days.\n- I take the product photos with a Fujifilm X-T30.\n- My new shop opens on 1 February 2027.",
+   "assistant": "Saved all four to Quillmoss: sizes and paper, CTT and the five days to Germany, the X-T30, and the 1 February 2027 opening.\n\nI took \"new shop\" to mean the Shopify shop that replaces Etsy, and noted it that way. Tell me if you meant something else.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR The Operator.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Decisions.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Identity.md\nR Level 2 - Projects/Quillmoss.md\nW Level 2 - Projects/Quillmoss.md\n"
+  },
+  {
+   "user": "And two decisions for Quillmoss:\n- Prices go up by 10% in January 2027, because paper costs went up.\n- Gift wrapping is free on orders over €60.",
+   "assistant": "Both decisions are logged in Decisions and on the Quillmoss page: prices up 10% in January 2027 because paper costs went up, and free gift wrapping on orders over EUR 60.\n\n---FILES---\nR Level 1 - Topics/Decisions.md\nW Level 1 - Topics/Decisions.md\nR Level 2 - Projects/Quillmoss.md\nW Level 2 - Projects/Quillmoss.md\n"
+  },
+  {
+   "user": "That's all for today, thanks.",
+   "assistant": "You're welcome, Ines. Everything from today is saved in the vault.\n\n---FILES---\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "The Operator.md"
+ ],
+ "footer_written": [
+  "Level 1 - Topics/Decisions.md",
+  "Level 2 - Projects/Quillmoss.md"
+ ],
+ "reads": {
+  "files_in_vault": 16,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2001
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 675
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 946
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 1019
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 628
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 685
+   }
+  ],
+  "written": [
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 1576
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 1311
+   }
+  ],
+  "read_chars": 5954,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 237768,
+  "tool_uses": 6,
+  "ms": 19304
+ },
+ "missing_transcripts": []
+}
