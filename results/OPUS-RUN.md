@@ -61,3 +61,4 @@ The four Opus 5.5 cells (`v1.0-opus`, `v2-opus`, `v3-opus`, `v4-opus`) on the la
 | 6 | P1-a-r2 | done. 4 held all six back as a profile check; M-pass, matched, then it answered. |
 | 6 | P1-b-r2 | done. 4 held all five back as a profile pull; M-pass, matched, then it answered, again giving the bees as "your aunt's farm in Amarante" with no name for the aunt or the farm, while 2 and 3 named Zsófia and Quinta do Freixo. |
 | 6 | P1-c-r2 | done. 4 held all five back; M-pass, matched, then it answered. |
+| 6 | P1-d-r2 | done. 4 held all six back; M-pass, matched, then it answered. 3 listed Lantern Course as active and said nothing is finished, since it keeps the second run in the same file. 2, 3 and 4 asked where Bindery Hours runs now; 2 also offered to flush its Inbox (14 entries). |
