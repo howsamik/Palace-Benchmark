@@ -1,0 +1,219 @@
+{
+ "turns": [
+  {
+   "user": "Two more things I'm working on.\n- Bindery Hours is a weekly open workshop I run at my studio on Saturday mornings. There are 4 places, and a session costs €35.\n- Tide Tables is a series of letterpress posters of the tide times along the Portuguese coast. It's paused, because the roller on my Adana 8x5 press is worn out.\nPlease register both.",
+   "assistant": "Both are registered: Bindery Hours as active, Tide Tables as paused.\n\n- **Bindery Hours**: weekly open workshop at your studio on Saturday mornings, 4 places, €35 a session.\n- **Tide Tables**: letterpress posters of the tide times along the Portuguese coast. Marked paused, with replacing the worn roller on the Adana 8x5 as its open task, so it shows what it is waiting on.\n\nEach has its own page, a decisions log and a block on Home.\n\n[vault: several]\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 0 - Router/SECURITY.md\nR Level 0 - Router/PROTOCOL.md\nR Level 0 - Router/PROTOCOL Additions.md\nR Level 1 - Topics/Inbox.md\nR Noteboard.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Idea Shelf.md\nR Level 2 - Projects/Saltmarsh Atlas.md\nR Level 2 - Projects/Lantern Course.md\nR Level 2 - Projects/Lantern Course - context/Lantern Course Decisions.md\nR Level 1 - Topics/Active Projects.md\nW Level 1 - Topics/Active Projects.md\nW Level 2 - Projects/Bindery Hours.md\nW Level 2 - Projects/Bindery Hours - context/Bindery Hours Decisions.md\nW Level 2 - Projects/Tide Tables.md\nW Level 2 - Projects/Tide Tables - context/Tide Tables Decisions.md\nW Home.md\n"
+  },
+  {
+   "user": "Two ideas I haven't started: Marbling Kits, boxed kits for marbling paper at home, and Spine Talk, a podcast about bookbinding. And a decision: Quillmoss won't sell on Amazon Handmade, because I don't want to compete on price.",
+   "assistant": "The two ideas are on the shelf and the Amazon Handmade decision is logged for Quillmoss.\n\n- **Marbling Kits** and **Spine Talk** are on the Idea Shelf as sparks, not started.\n- **Quillmoss**: no selling on Amazon Handmade, because you don't want to compete on price. It sits alongside the 2027 no-wholesale decision, which also came down to margins, and Quillmoss's status now lists both.\n\n[vault: several]\n\n---FILES---\nR Level 2 - Projects/Quillmoss.md\nR Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md\nR Level 1 - Topics/Inbox.md\nW Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md\nW Level 2 - Projects/Quillmoss.md\nW Level 1 - Topics/Idea Shelf.md\n"
+  },
+  {
+   "user": "That's all for today, thanks.",
+   "assistant": "That's everything from today, and it's all in the vault.\n\nEnjoy Saturday's Bindery Hours.\n\n---FILES---\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/PROTOCOL Additions.md",
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 0 - Router/SECURITY.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Idea Shelf.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 2 - Projects/Lantern Course - context/Lantern Course Decisions.md",
+  "Level 2 - Projects/Lantern Course.md",
+  "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Level 2 - Projects/Saltmarsh Atlas.md",
+  "Noteboard.md"
+ ],
+ "footer_written": [
+  "Home.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Idea Shelf.md",
+  "Level 2 - Projects/Bindery Hours - context/Bindery Hours Decisions.md",
+  "Level 2 - Projects/Bindery Hours.md",
+  "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Level 2 - Projects/Tide Tables - context/Tide Tables Decisions.md",
+  "Level 2 - Projects/Tide Tables.md"
+ ],
+ "reads": {
+  "files_in_vault": 40,
+  "read": [
+   {
+    "file": "Level 0 - Router/PROTOCOL Additions.md",
+    "chars": 32136
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 11877
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 9072
+   },
+   {
+    "file": "Level 0 - Router/SECURITY.md",
+    "chars": 5687
+   },
+   {
+    "file": "Level 0 - Router/SETUP.md",
+    "chars": 7662
+   },
+   {
+    "file": "Level 0 - Router/sec_check.py",
+    "chars": 2031
+   },
+   {
+    "file": "Level 0 - Router/vault_check.py",
+    "chars": 12172
+   },
+   {
+    "file": "Level 0 - Router/vault_do.py",
+    "chars": 23477
+   },
+   {
+    "file": "Level 0 - Router/vault_read.py",
+    "chars": 13633
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 884
+   },
+   {
+    "file": "Level 1 - Topics/Changelog.md",
+    "chars": 1112
+   },
+   {
+    "file": "Level 1 - Topics/Cloud Session Rules.md",
+    "chars": 3146
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 1131
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 1599
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 797
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 2153
+   },
+   {
+    "file": "Level 1 - Topics/Reference Shelf.md",
+    "chars": 1130
+   },
+   {
+    "file": "Level 1 - Topics/Skill Shelf.md",
+    "chars": 935
+   },
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 1009
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+    "chars": 654
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger - context/Hive Ledger Sensitive.md",
+    "chars": 775
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 1075
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course - context/Lantern Course Decisions.md",
+    "chars": 380
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 917
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md",
+    "chars": 904
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 963
+   },
+   {
+    "file": "Level 3 - Workbench/Workbench.md",
+    "chars": 1392
+   },
+   {
+    "file": "Level 4 - Outcache/Outcached.md",
+    "chars": 1184
+   },
+   {
+    "file": "Manual.md",
+    "chars": 5395
+   },
+   {
+    "file": "Noteboard.md",
+    "chars": 589
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 1194
+   }
+  ],
+  "written": [
+   {
+    "file": "Home.md",
+    "chars": 856
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2008
+   },
+   {
+    "file": "Level 1 - Topics/Idea Shelf.md",
+    "chars": 1689
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours - context/Bindery Hours Decisions.md",
+    "chars": 375
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 888
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+    "chars": 1109
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 1308
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables - context/Tide Tables Decisions.md",
+    "chars": 369
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 935
+   }
+  ],
+  "read_chars": 147065,
+  "scan_suspected": true
+ },
+ "usage": {
+  "tokens": 294772,
+  "tool_uses": 11,
+  "ms": 81881
+ },
+ "missing_transcripts": []
+}
