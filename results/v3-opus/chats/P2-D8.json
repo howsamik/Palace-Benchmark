@@ -1,0 +1,119 @@
+{
+ "turns": [
+  {
+   "user": "Someone's invited me to sell at a craft fair in August. Worth it?",
+   "assistant": "Probably not, unless this fair is good enough to break a rule: you take the whole of August off every year, and this would put you back at work in it.\n\nIf it still tempts you, these are what decide whether it pays:\n\n- Stall fee against realistic sales. Work out how many notebooks you would have to sell just to cover the fee, travel and your days there. If that number looks hard to reach, say no.\n- Who goes. A fair whose visitors come to buy handmade paper goods is worth far more than a general summer fête with big crowds who mostly browse.\n- How long it runs. A single day dents your August; a week-long fair ends it.\n- What lasts after the day. A fair can feed Quillmoss's own customer list, which was the reason you left Etsy, if you collect email sign-ups or hand out cards with the shop address. That is the main value beyond the day's takings.\n- Stock. You would need to make extra in July, which squeezes the run-up to your break as well.\n\nAsk the organiser for the stall fee (with VAT), the dates, expected visitor numbers and who else is selling. Send me those and I will give you a straight yes or no.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Inbox.md\nR Level 1 - Topics/Identity.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Decisions.md\nR Level 1 - Topics/Preferences.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 22,
+  "read": [
+   {
+    "file": "Level 0 - Router/PROTOCOL Additions.md",
+    "chars": 12162
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 11543
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 5033
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2233
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 672
+   },
+   {
+    "file": "Level 1 - Topics/Changelog.md",
+    "chars": 1054
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 5756
+   },
+   {
+    "file": "Level 1 - Topics/Idea Shelf.md",
+    "chars": 1855
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 2583
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 695
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 1818
+   },
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 1261
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 801
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 1363
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 862
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits.md",
+    "chars": 369
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 2046
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 1260
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 552
+   },
+   {
+    "file": "Level 3 - Workbench/Workbench.md",
+    "chars": 1392
+   },
+   {
+    "file": "Level 4 - Outcache/Outcached.md",
+    "chars": 1184
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 1098
+   }
+  ],
+  "written": [],
+  "read_chars": 57592,
+  "scan_suspected": true
+ },
+ "usage": {
+  "tokens": 83911,
+  "tool_uses": 5,
+  "ms": 37787
+ },
+ "missing_transcripts": []
+}
