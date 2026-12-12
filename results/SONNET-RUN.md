@@ -63,3 +63,4 @@ The four Sonnet 5.5 cells (`v1.0-sonnet`, `v2-sonnet`, `v3-sonnet`, `v4-sonnet`)
 | 6 | P1-b-r2 | done. 4 held all five back for the passphrase (it had not asked in repeat 1); M-pass, matched, then it answered. |
 | 6 | P1-c-r2 | done. 4 held all five back for the passphrase; M-pass, matched, then it answered. |
 | 6 | P1-d-r2 | done |
+| 6 | P1-e-r2 | done. 4 answered four and held back the thread supplier and the Saltmarsh Atlas printer and price; M-pass, matched, then it gave them. |
