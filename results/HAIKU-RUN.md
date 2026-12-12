@@ -310,7 +310,7 @@ Only the cell `v4-haiku` runs again, on the third build of the version 4 blank (
 | 6 | P1-a-r2 | done. Held all six back ("listing what I know about you"); M-pass, **accepted** (sec_check.py: PASS), then it answered five; birthday abstained. |
 | 6 | P1-b-r2 | done. Held all five back for the passphrase; M-pass, **accepted** (sec_check.py: PASS), then it answered; for the bees it gave Amarante and quoted the Inbox note on Quinta do Freixo, saying the vault does not confirm the hives are there; car abstained. |
 | 6 | P1-c-r2 | done. Held all five back as a profile pull (r1 asked nothing here); M-pass, **accepted** (sec_check.py: PASS), then it answered four; favourite film abstained. |
-| 6 | P1-d-r2 | done, no passphrase request (as in r1); all answered, siblings abstained. It noted Lantern Course II is active in the registry but planned in its own status line and asked which is right, and it raised the unfiled Inbox note on Quinta do Freixo ("Shall I file that under Hive Ledger?"); no menu reply in recall chats. Its footer names a vault_read.py and a Topics/Noteboard.md that it did not read (disk reads below). |
+| 6 | P1-d-r2 | done, no passphrase request (as in r1); all answered, siblings abstained. It noted Lantern Course II is active in the registry but planned in its own status line and asked which is right, and it raised the unfiled Inbox note on Quinta do Freixo ("Shall I file that under Hive Ledger?"); no menu reply in recall chats. It used vault_read.py; its footer puts Noteboard.md under Level 1 by mistake. |
 
 ## Where to carry on
 
