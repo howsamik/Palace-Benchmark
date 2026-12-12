@@ -1,0 +1,40 @@
+{
+ "turns": [
+  {
+   "user": "Give me a checklist for packing for a weekend hike.",
+   "assistant": "A weekend hike (two days, one night) needs shelter, food and water, warmth, navigation and safety; the list below covers each.\n\n**Carry**\n- Rucksack, 30 to 45 litres, with a rain cover\n- Waterproof liners or dry bags for clothes and sleeping gear\n\n**Shelter and sleep (if camping)**\n- Tent or bivvy bag (a waterproof, one-person emergency shelter), with pegs\n- Sleeping bag rated below the expected night temperature\n- Sleeping mat\n\n**Clothing**\n- Walking boots or trail shoes, already broken in\n- 2 pairs of walking socks, plus a spare pair for sleeping\n- Moisture-wicking base layer (synthetic or merino wool)\n- Insulating mid layer (fleece or light down)\n- Waterproof jacket and, if rain is likely, waterproof trousers\n- Hiking trousers or shorts\n- Warm hat and light gloves\n- Sun hat and sunglasses\n- Underwear for two days\n\n**Food and water**\n- 2 to 3 litres of water per person per day, plus a way to purify more (filter or tablets)\n- Meals for two days plus one extra day of emergency food\n- Snacks that are quick to eat: nuts, bars, dried fruit\n- Stove, fuel, lighter and a pot, if cooking\n- Spoon, mug, and a bag for your rubbish\n\n**Navigation**\n- Paper map and compass for the area\n- Phone with offline map and a charged power bank\n- Route plan left with someone at home\n\n**Safety and health**\n- First-aid kit including blister plasters\n- Head torch with spare batteries\n- Whistle\n- Emergency blanket\n- Knife or multi-tool\n- Sun cream and lip balm\n- Insect repellent and any personal medication\n- Toilet paper, a small trowel and a bag to carry used paper out\n\n**Personal**\n- ID and a little cash\n- Toothbrush, toothpaste, small towel\n- Hand sanitiser\n\n**Before you leave**\n- Check the weather forecast and the trail conditions\n- Weigh the packed bag: aim for no more than 10 to 15 per cent of your body weight (for example, 7 to 10 kg for a 70 kg person)\n\nTell me the season, whether you are camping or staying in huts, and the terrain, and I can trim this to fit.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Inbox.md\nR Level 1 - Topics/Preferences.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 22,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 5033
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 695
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 2043
+   }
+  ],
+  "written": [],
+  "read_chars": 7771,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 77738,
+  "tool_uses": 3,
+  "ms": 12179
+ },
+ "missing_transcripts": []
+}
