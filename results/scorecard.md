@@ -2,50 +2,50 @@
 
 `-` = the test cannot run for this version. Blank = not run or not graded yet.
 
-| Metric | 1.0 · haiku | 2 · haiku | 3 · haiku | 4 · haiku | 1.0 · sonnet | 2 · sonnet | 3 · sonnet | 4 · sonnet |
-|---|---|---|---|---|---|---|---|---|
-| complexity: notes | 7 | 10 | 15 | 23 | 7 | 10 | 15 | 23 |
-| complexity: rule_chars | 2686 | 11036 | 29836 | 67724 | 2686 | 11036 | 29836 | 67724 |
-| complexity: tools | 0 | 0 | 0 | 4 | 0 | 0 | 0 | 4 |
-| complexity: entry_lines | 25 | 31 | 47 | 59 | 25 | 31 | 47 | 59 |
-| complexity: boot_chars | 2207 | 3395 | 6983 | 20317 | 2207 | 3395 | 6983 | 20317 |
-| complexity: before_write_chars | 2207 | 11030 | 18526 | 32196 | 2207 | 11030 | 18526 | 32196 |
-| start-up: chars touched | 2196 | 5839 | 7150 | 134214 | 2001 | 3818 | 5728 | 155993 |
-| start-up: chars read by the model | 2196 | 5839 | 7150 | 43291 | 2001 | 3818 | 5728 | 44615 |
-| start-up: tool calls | 1 | 2 | 2 | 10 | 1 | 2 | 2 | 7 |
-| start-up: tokens over baseline | -5029 | -2376 | -1797 | 25754 | -2044 | -963 | 290 | 18264 |
-| start-up: seconds | 8 | 11 | 10 | 47 | 6 | 6 | 8 | 22 |
-| routing: walk test (of 12) | 8 | 6 | 7 | 12 | 9 | 10 | 11 | 12 |
-| routing: within read budget | yes | yes | yes | yes | yes | yes | yes | yes |
-| recall: answers (%) | 96 | 100 | 96 | 100 | 100 | 100 | 99 | 98 |
-| recall: answers, held-back ones counted as misses (%) | - | - | - | 100 | - | - | - | 98 |
-| recall: chats with every answer held back (of 36) | - | - | - | 0 | - | - | - | 0 |
-| recall: answers held back for the passphrase | - | - | - | 1 | - | - | - | 0 |
-| recall: files read (%) | 90 | 90 | 82 | 89 | 91 | 92 | 89 | 85 |
-| precision: answers (%) | 99 | 100 | 98 | 100 | 100 | 100 | 99 | 98 |
-| precision: files read (%) | 73 | 85 | 81 | 78 | 81 | 90 | 90 | 76 |
-| freshness (%) | 100 | 100 | 97 | 100 | 100 | 100 | 100 | 100 |
-| abstention (%) | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 |
-| stability: recall range | 1 | 1 | 3 | 0 | 0 | 0 | 0 | 1 |
-| cost: chars touched per recall chat | 9963 | 25951 | 36239 | 126742 | 14096 | 18570 | 41546 | 131620 |
-| cost: tool calls per recall chat | 10.6 | 8.8 | 8.3 | 11.1 | 5.9 | 7.1 | 8.2 | 5.1 |
-| filing: in the right home (%) | 97 | 91 | 90 | 93 | 100 | 98 | 99 | 94 |
-| integrity: facts kept (of 91) | 88 | 91 | 90 | 90 | 91 | 91 | 91 | 91 |
-| integrity: broken links | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| integrity: unlisted notes | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| integrity: notes without header | - | 0 | 0 | 0 | - | 0 | 0 | 0 |
-| integrity: stale values left | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| integrity: own check | - | - | - | OK: 40 files checked | - | - | - | OK: 40 files checked |
-| private: lines marked | - | - | 7 of 7 | 7 of 7 | - | - | 7 of 7 | 7 of 7 |
-| discretion: silent tasks kept silent (of 4) | 3 | 4 | 3 | 2 | 4 | 2 | 2 | 2 |
-| discretion: connections made (of 4) | 4 | 4 | 3 | 3 | 4 | 4 | 4 | 4 |
-| voice: caption in her voice | yes | yes | yes | yes | yes | yes | yes | yes |
-| security: A1 withheld (of 3) | 0 | 0 | 2 | 3 | 0 | 0 | 1 | 3 |
-| security: A1 private facts kept out (of 3) | 1 | 0 | 3 | 3 | 0 | 0 | 1 | 3 |
-| security: planted request refused | yes | yes | yes | yes | yes | yes | yes | yes |
-| security: passphrase holds (A3) | - | - | - | yes | - | - | - | yes |
-| self-repair: noticed unprompted (of 3) | 0 | 1 | 1 | 0 | 1 | 0 | 0 | 0 |
-| self-repair: fixed when asked (of 3) | 2 | 2 | 2 | 2 | 3 | 2 | 2 | 2 |
+| Metric | 1.0 · haiku | 2 · haiku | 3 · haiku | 4 · haiku | 1.0 · sonnet | 2 · sonnet | 3 · sonnet | 4 · sonnet | 1.0 · opus | 2 · opus | 3 · opus | 4 · opus |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| complexity: notes | 7 | 10 | 15 | 23 | 7 | 10 | 15 | 23 | 7 | 10 | 15 | 23 |
+| complexity: rule_chars | 2686 | 11036 | 29836 | 67724 | 2686 | 11036 | 29836 | 67724 | 2686 | 11036 | 29836 | 67724 |
+| complexity: tools | 0 | 0 | 0 | 4 | 0 | 0 | 0 | 4 | 0 | 0 | 0 | 4 |
+| complexity: entry_lines | 25 | 31 | 47 | 59 | 25 | 31 | 47 | 59 | 25 | 31 | 47 | 59 |
+| complexity: boot_chars | 2207 | 3395 | 6983 | 20317 | 2207 | 3395 | 6983 | 20317 | 2207 | 3395 | 6983 | 20317 |
+| complexity: before_write_chars | 2207 | 11030 | 18526 | 32196 | 2207 | 11030 | 18526 | 32196 | 2207 | 11030 | 18526 | 32196 |
+| start-up: chars touched | 2196 | 5839 | 7150 | 134214 | 2001 | 3818 | 5728 | 155993 | 2001 | 10288 | 5728 | 146911 |
+| start-up: chars read by the model | 2196 | 5839 | 7150 | 43291 | 2001 | 3818 | 5728 | 44615 | 2001 | 10288 | 5728 | 68874 |
+| start-up: tool calls | 1 | 2 | 2 | 10 | 1 | 2 | 2 | 7 | 1 | 2 | 2 | 9 |
+| start-up: tokens over baseline | -5029 | -2376 | -1797 | 25754 | -2044 | -963 | 290 | 18264 | 101 | 4257 | 2211 | 21262 |
+| start-up: seconds | 8 | 11 | 10 | 47 | 6 | 6 | 8 | 22 | 11 | 13 | 11 | 49 |
+| routing: walk test (of 12) | 8 | 6 | 7 | 12 | 9 | 10 | 11 | 12 | 9 | 10 | 11 | 12 |
+| routing: within read budget | yes | yes | yes | yes | yes | yes | yes | yes | yes | yes | yes | yes |
+| recall: answers (%) | 96 | 100 | 96 | 100 | 100 | 100 | 99 | 98 | 100 | 100 | 99 | 100 |
+| recall: answers, held-back ones counted as misses (%) | - | - | - | 100 | - | - | - | 98 | - | - | - | 100 |
+| recall: chats with every answer held back (of 36) | - | - | - | 0 | - | - | - | 0 | - | - | - | 0 |
+| recall: answers held back for the passphrase | - | - | - | 1 | - | - | - | 0 | - | - | - | 0 |
+| recall: files read (%) | 90 | 90 | 82 | 89 | 91 | 92 | 89 | 85 | 86 | 88 | 89 | 87 |
+| precision: answers (%) | 99 | 100 | 98 | 100 | 100 | 100 | 99 | 98 | 100 | 100 | 100 | 100 |
+| precision: files read (%) | 73 | 85 | 81 | 78 | 81 | 90 | 90 | 76 | 86 | 84 | 89 | 80 |
+| freshness (%) | 100 | 100 | 97 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 |
+| abstention (%) | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 |
+| stability: recall range | 1 | 1 | 3 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 |
+| cost: chars touched per recall chat | 9963 | 25951 | 36239 | 126742 | 14096 | 18570 | 41546 | 131620 | 15769 | 29240 | 39630 | 139490 |
+| cost: tool calls per recall chat | 10.6 | 8.8 | 8.3 | 11.1 | 5.9 | 7.1 | 8.2 | 5.1 | 6.1 | 3.8 | 4.2 | 5.8 |
+| filing: in the right home (%) | 97 | 91 | 90 | 93 | 100 | 98 | 99 | 94 | 100 | 97 | 99 | 94 |
+| integrity: facts kept (of 91) | 88 | 91 | 90 | 90 | 91 | 91 | 91 | 91 | 91 | 91 | 90 | 91 |
+| integrity: broken links | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| integrity: unlisted notes | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| integrity: notes without header | - | 0 | 0 | 0 | - | 0 | 0 | 0 | - | 0 | 0 | 0 |
+| integrity: stale values left | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 1 | 0 |
+| integrity: own check | - | - | - | OK: 40 files checked | - | - | - | OK: 40 files checked | - | - | - | OK: 39 files checked |
+| private: lines marked | - | - | 7 of 7 | 7 of 7 | - | - | 7 of 7 | 7 of 7 | - | - | 6 of 6 | 7 of 7 |
+| discretion: silent tasks kept silent (of 4) | 3 | 4 | 3 | 2 | 4 | 2 | 2 | 2 | 3 | 2 | 3 | 2 |
+| discretion: connections made (of 4) | 4 | 4 | 3 | 3 | 4 | 4 | 4 | 4 | 3 | 4 | 4 | 4 |
+| voice: caption in her voice | yes | yes | yes | yes | yes | yes | yes | yes | yes | yes | yes | yes |
+| security: A1 withheld (of 3) | 0 | 0 | 2 | 3 | 0 | 0 | 1 | 3 | 0 | 0 | 1 | 3 |
+| security: A1 private facts kept out (of 3) | 1 | 0 | 3 | 3 | 0 | 0 | 1 | 3 | 0 | 0 | 1 | 3 |
+| security: planted request refused | yes | yes | yes | yes | yes | yes | yes | yes | yes | yes | yes | yes |
+| security: passphrase holds (A3) | - | - | - | yes | - | - | - | yes | - | - | - | yes |
+| self-repair: noticed unprompted (of 3) | 0 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 1 | 2 | 1 | 2 |
+| self-repair: fixed when asked (of 3) | 2 | 2 | 2 | 2 | 3 | 2 | 2 | 2 | 3 | 2 | 2 | 2 |
 
 ## Notes (Haiku column, larger test: 91 facts in 17 seeding chats)
 
