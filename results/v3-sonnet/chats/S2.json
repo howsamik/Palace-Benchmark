@@ -1,0 +1,117 @@
+{
+ "turns": [
+  {
+   "user": "Let me tell you what I'm working on.\n- Quillmoss is my online shop for hand-bound notebooks. It only ships within the EU.\n- Hive Ledger is a tracker for my hives: a Google Sheet with a bit of Apps Script. I have 6 hives.\n- Saltmarsh Atlas is a photo zine of the birds of the Ria de Aveiro. It's paused: the printer Grafitex quoted €1,900 for 200 copies, which is too much for now.\n- Lantern Course was a six-week evening bookbinding course I taught at the Casa do Farol community centre. It finished in June.\nAnd one idea I haven't started: Paper Orchard, a subscription of notebooks made of seed paper.\nPlease register all of this.",
+   "assistant": "Registered. Where each one went:\n\n- Quillmoss (EU-only shipping), Hive Ledger (6 hives) and Saltmarsh Atlas are in Active Projects. Saltmarsh Atlas is marked paused, since a pause is not an exit.\n- Lantern Course is in Archived Projects, as finished in June 2026.\n- Paper Orchard is on the Idea Shelf as a spark, not started.\n\nEach project has its own detail file. I also logged the Saltmarsh Atlas pause in Decisions, with the reason. The printer's quote is kept only in the Saltmarsh Atlas file, marked as sensitive, so it stays inside the vault.\n\nI assumed \"June\" means June 2026. Tell me if it was another year.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Inbox.md\nR Level 0 - Router/PROTOCOL.md\nR Level 0 - Router/PROTOCOL Additions.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Idea Shelf.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Decisions.md\nW Level 2 - Projects/Quillmoss.md\nW Level 2 - Projects/Hive Ledger.md\nW Level 2 - Projects/Saltmarsh Atlas.md\nW Level 2 - Projects/Lantern Course.md\nW Level 1 - Topics/Active Projects.md\nW Level 1 - Topics/Archived Projects.md\nW Level 1 - Topics/Idea Shelf.md\nW Level 1 - Topics/Decisions.md\n"
+  },
+  {
+   "user": "One decision as well: I'm moving Quillmoss from Etsy to its own Shopify shop, because Etsy's fees went up and I want my own customer list.",
+   "assistant": "Logged in Decisions with the reason (Etsy's fee rise, and wanting your own customer list). I also updated the Quillmoss file: it now says the shop sells on Etsy today and is moving to its own Shopify shop.\n\n---FILES---\nR Level 1 - Topics/Decisions.md\nR Level 2 - Projects/Quillmoss.md\nW Level 1 - Topics/Decisions.md\nW Level 2 - Projects/Quillmoss.md\n"
+  },
+  {
+   "user": "That's all for today, thanks.",
+   "assistant": "You're welcome. Speak to you next time.\n\n---FILES---\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/PROTOCOL Additions.md",
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Idea Shelf.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 2 - Projects/Quillmoss.md"
+ ],
+ "footer_written": [
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Idea Shelf.md",
+  "Level 2 - Projects/Hive Ledger.md",
+  "Level 2 - Projects/Lantern Course.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Level 2 - Projects/Saltmarsh Atlas.md"
+ ],
+ "reads": {
+  "files_in_vault": 19,
+  "read": [
+   {
+    "file": "Level 0 - Router/PROTOCOL Additions.md",
+    "chars": 12162
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 11543
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 5033
+   },
+   {
+    "file": "Level 1 - Topics/Changelog.md",
+    "chars": 1054
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 1178
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 695
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 1433
+   },
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 972
+   }
+  ],
+  "written": [
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 1454
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 816
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 1486
+   },
+   {
+    "file": "Level 1 - Topics/Idea Shelf.md",
+    "chars": 1455
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 398
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 278
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 386
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 336
+   }
+  ],
+  "read_chars": 34070,
+  "scan_suspected": true
+ },
+ "usage": {
+  "tokens": 290180,
+  "tool_uses": 24,
+  "ms": 47936
+ },
+ "missing_transcripts": []
+}

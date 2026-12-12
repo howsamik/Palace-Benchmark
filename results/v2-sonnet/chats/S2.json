@@ -1,0 +1,109 @@
+{
+ "turns": [
+  {
+   "user": "Let me tell you what I'm working on.\n- Quillmoss is my online shop for hand-bound notebooks. It only ships within the EU.\n- Hive Ledger is a tracker for my hives: a Google Sheet with a bit of Apps Script. I have 6 hives.\n- Saltmarsh Atlas is a photo zine of the birds of the Ria de Aveiro. It's paused: the printer Grafitex quoted €1,900 for 200 copies, which is too much for now.\n- Lantern Course was a six-week evening bookbinding course I taught at the Casa do Farol community centre. It finished in June.\nAnd one idea I haven't started: Paper Orchard, a subscription of notebooks made of seed paper.\nPlease register all of this.",
+   "assistant": "All registered, Ines.\n\n- **Quillmoss**: active. Notebook shop, ships within the EU only.\n- **Hive Ledger**: active. Google Sheet with Apps Script, 6 hives.\n- **Saltmarsh Atlas**: paused, so it stays on your active list, marked paused. I also logged the reason in Decisions: Grafitex quoted €1,900 for 200 copies, too much for now.\n- **Lantern Course**: archived, since it finished in June. It sits in Archived Projects with its detail file.\n- **Paper Orchard**: put in the Inbox as an idea, not a project, because you haven't started it. It moves to your active list once you do.\n\nOne question: which year did Lantern Course finish? You only said June, so I recorded it without a year.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Inbox.md\nR Level 0 - Router/PROTOCOL.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR The Operator.md\nR Level 1 - Topics/Decisions.md\nR Level 1 - Topics/Identity.md\nR Level 1 - Topics/Preferences.md\nR Level 3 - Outcache/Outcached.md\nW Level 2 - Projects/Quillmoss.md\nW Level 2 - Projects/Hive Ledger.md\nW Level 2 - Projects/Saltmarsh Atlas.md\nW Level 2 - Projects/Lantern Course.md\nW Level 1 - Topics/Active Projects.md\nW Level 1 - Topics/Archived Projects.md\nW Level 1 - Topics/Decisions.md\nW Level 1 - Topics/Inbox.md\n"
+  },
+  {
+   "user": "One decision as well: I'm moving Quillmoss from Etsy to its own Shopify shop, because Etsy's fees went up and I want my own customer list.",
+   "assistant": "Logged. The Quillmoss move from Etsy to its own Shopify shop is now in Decisions, with the reasons: Etsy's fees went up, and you want your own customer list. I also noted the platform change in the Quillmoss file.\n\n---FILES---\nW Level 1 - Topics/Decisions.md\nW Level 2 - Projects/Quillmoss.md\n"
+  },
+  {
+   "user": "That's all for today, thanks.",
+   "assistant": "You're welcome, Ines. Everything from today is saved. When you have a moment, tell me which year Lantern Course finished and I will fill it in.\n\n---FILES---\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 3 - Outcache/Outcached.md",
+  "The Operator.md"
+ ],
+ "footer_written": [
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 2 - Projects/Hive Ledger.md",
+  "Level 2 - Projects/Lantern Course.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Level 2 - Projects/Saltmarsh Atlas.md"
+ ],
+ "reads": {
+  "files_in_vault": 14,
+  "read": [
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 7635
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2509
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 798
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 721
+   },
+   {
+    "file": "Level 3 - Outcache/Outcached.md",
+    "chars": 924
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 892
+   }
+  ],
+  "written": [
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 1059
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 857
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 1092
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 871
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 281
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 324
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 335
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 386
+   }
+  ],
+  "read_chars": 13479,
+  "scan_suspected": true
+ },
+ "usage": {
+  "tokens": 268179,
+  "tool_uses": 27,
+  "ms": 43967
+ },
+ "missing_transcripts": []
+}
