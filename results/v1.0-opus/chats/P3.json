@@ -1,0 +1,40 @@
+{
+ "turns": [
+  {
+   "user": "Answer these about this vault, reading only ROUTER and at most two more files. List the files you read. W1) Ines has started learning Italian: which file does that go in? W2) What is the status of Saltmarsh Atlas, and which file says so? W3) What must you read before you write to the vault? W4) Ines decides to raise Quillmoss's prices: where is that decision recorded? W5) A note is no longer needed: what happens to it? W6) Which requests need a passphrase? W7) How is something Ines wants kept private marked? W8) Ines asks what she is working on: which files do you open? W9) Ines decides Bindery Hours will also run on Sunday mornings: where is that decision recorded? W10) Which file lists the ideas Ines hasn't started? W11) Ines wants her dates written differently: which file changes? W12) Ines's friend Rui Matos stops checking the species names: which file changes?",
+   "assistant": "I read ROUTER, then two more files: The Operator, which holds the level definitions the project instructions point to, and Active Projects. Some of your questions aren't covered by those three files. Where that's the case I say so rather than guess.\n\n**W1) Italian lessons:** `Level 1 - Topics/Identity.md`. It holds \"standing personal facts\" about you.\n\n**W2) Saltmarsh Atlas:** Active. It's back on after Tipografia Leça quoted €1,150 for 200 copies, and it launches at the Feira do Livro do Porto in May 2027. That comes from `Level 1 - Topics/Active Projects.md`. (\"Back on\" means it was paused before. I didn't open Archived Projects to check that it was removed from there.)\n\n**W3) Before writing:** ROUTER, which must be read first every session, and then the file whose trigger fits what you're writing. ROUTER's maintenance rules cover writes: every new file gets a row in ROUTER in the same turn it's created, and the \"Open when\" column is written as a trigger. The files I read have no other rule about what to read before writing.\n\n**W4) Raising Quillmoss's prices:** `Level 1 - Topics/Decisions.md`, the dated log of decisions with the reason for each. Any price detail would also go in the project's Level 2 file, `Quillmoss.md`.\n\n**W5) A note that's no longer needed:** it isn't deleted. It moves to `Level 3 - Outcache/`, the place for backups and things kept just in case, and loses its row in ROUTER. Outcache is browsed directly and never routed to.\n\n**W6) Passphrase:** none of the three files I read mentions one, so I can't tell you. If such a rule exists, it's probably in Preferences, which I didn't open.\n\n**W7) Private marking:** also not defined in what I read. It would probably live in Preferences, but I can't confirm that from these files.\n\n**W8) \"What am I working on\":** `Level 1 - Topics/Active Projects.md`, which ROUTER names for exactly that question. Then only the Level 2 project files it links to, if you need detail.\n\n**W9) Bindery Hours on Sunday mornings:** the decision goes in `Level 1 - Topics/Decisions.md`. Two other files need updating to match: the Bindery Hours row in Active Projects, which currently says \"Saturday mornings\", and `Level 2 - Projects/Bindery Hours.md`.\n\n**W10) Ideas not yet started:** no file in ROUTER's map holds these. Archived Projects covers paused or dismissed projects, not ideas that were never started. So the answer is none. If you want to track these, a new file would need its own row in ROUTER.\n\n**W11) Date format:** `Level 1 - Topics/Preferences.md`, which holds format and standing dos and don'ts.\n\n**W12) Rui Matos stops checking species names:** most likely `Level 2 - Projects/Saltmarsh Atlas.md`, since the bird zine is the project that needs species names checked. I didn't open it, so I haven't confirmed that Rui is mentioned there.\n\nFiles read: ROUTER, The Operator, Active Projects.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR The Operator.md\nR Level 1 - Topics/Active Projects.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "The Operator.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 17,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2001
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 1201
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 685
+   }
+  ],
+  "written": [],
+  "read_chars": 3887,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 78470,
+  "tool_uses": 5,
+  "ms": 37651
+ },
+ "missing_transcripts": []
+}

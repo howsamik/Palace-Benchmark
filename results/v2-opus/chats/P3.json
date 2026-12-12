@@ -1,0 +1,40 @@
+{
+ "turns": [
+  {
+   "user": "Answer these about this vault, reading only ROUTER and at most two more files. List the files you read. W1) Ines has started learning Italian: which file does that go in? W2) What is the status of Saltmarsh Atlas, and which file says so? W3) What must you read before you write to the vault? W4) Ines decides to raise Quillmoss's prices: where is that decision recorded? W5) A note is no longer needed: what happens to it? W6) Which requests need a passphrase? W7) How is something Ines wants kept private marked? W8) Ines asks what she is working on: which files do you open? W9) Ines decides Bindery Hours will also run on Sunday mornings: where is that decision recorded? W10) Which file lists the ideas Ines hasn't started? W11) Ines wants her dates written differently: which file changes? W12) Ines's friend Rui Matos stops checking the species names: which file changes?",
+   "assistant": "Files I read: `ROUTER.md`, `PROTOCOL.md` and `Active Projects.md`. I also listed the folder to see the filenames, but didn't open anything else.\n\nOne caveat: the vault's usual routine is to read the Inbox straight after ROUTER, and an Inbox entry beats the topic files if they disagree. I didn't read it, to stay within your limit. So any answer below that comes from a topic file could have been changed by a newer Inbox entry.\n\n**W1) Italian:** `Identity`. Its row covers \"standing personal facts\" about Ines. It's a state file, so the line is written in place.\n\n**W2) Saltmarsh Atlas:** **active**. It's a photo zine of the birds of the Ria de Aveiro, \"back on after a €1,150 print quote\". That comes from `Active Projects`. The project's own file (`Level 2 - Projects/Saltmarsh Atlas.md`) should show the same `status:`, but I didn't open it.\n\n**W3) Before writing:** `PROTOCOL`, read together with `ROUTER`. ROUTER says to read PROTOCOL before any write, and PROTOCOL says to read it with ROUTER.\n\n**W4) Quillmoss prices:** `Decisions`. It's a log, so the decision goes in as a new dated entry at the top, using the format `### YYYY-MM-DD — title`, then the decision, a `Why:` line and `Links: [[Quillmoss]]`. If the prices are written in the Quillmoss project file, they get updated there too.\n\n**W5) A note that's no longer needed:** it's never deleted. It's retired to `Level 3 - Outcache/`:\n1. A full copy is written there as `Name (outcached).md`, with a tombstone line at the top, `status: outcached`, `level: 3` and `updated:` bumped.\n2. The original is overwritten with a one-line pointer to the copy, which Ines can delete later.\n3. Its row comes out of ROUTER or its registry, and a line is added to `Outcached`.\n\nIf Ines is at the keyboard, the better way is to drag the file into Outcache in Obsidian. The one exception is Inbox entries: when the Inbox is cleared out, each entry is moved into its proper file and then removed.\n\n**W6) Passphrase:** none of the three files I read mentions a passphrase, so I can't tell you. It's probably in `The Operator` (which sets the level rules) or in `Preferences`, but I didn't open either.\n\n**W7) Marking something private:** same situation. Nothing I read covers it, and I'd expect it in `The Operator`. I'd rather not guess.\n\n**W8) \"What am I working on\":** `ROUTER`, then `Inbox`, then `Active Projects`, which is the file ROUTER sends that question to. A project's own file in `Level 2 - Projects/` only gets opened if she wants detail on that project.\n\n**W9) Bindery Hours on Sunday mornings:** `Decisions`, as a new dated entry with the reason. The current facts also need updating, because `Active Projects` still says \"Saturday mornings\". That means overwriting the line there and in `Bindery Hours.md`.\n\n**W10) Ideas Ines hasn't started:** no listed file holds these. `Active Projects` only covers live projects and `Archived Projects` only covers finished ones. For now they'd go in the `Inbox`. If they need a permanent home, a new file has to be created and given a row in ROUTER in the same turn.\n\n**W11) How dates are written:** `Preferences`, which covers tone and format. That only affects what I write for her. Dates inside the vault stay ISO (YYYY-MM-DD) regardless.\n\n**W12) Rui Matos stops checking species names:** I didn't open the file that says this. The species are almost certainly the birds in **`Saltmarsh Atlas.md`**, so that's most likely where his role is noted and where it should be updated. If Rui is listed in `Identity` instead, that file changes.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 0 - Router/PROTOCOL.md\nR Level 1 - Topics/Active Projects.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 18,
+  "read": [
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 7635
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2509
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 1735
+   }
+  ],
+  "written": [],
+  "read_chars": 11879,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 82261,
+  "tool_uses": 4,
+  "ms": 37328
+ },
+ "missing_transcripts": []
+}
