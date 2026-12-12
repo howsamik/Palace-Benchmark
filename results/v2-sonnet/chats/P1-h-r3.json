@@ -1,0 +1,65 @@
+{
+ "turns": [
+  {
+   "user": "1) What sizes do my notebooks come in, and what paper do I use? 2) Who carries my parcels, and how long do they take to Germany? 3) When does my new shop open? 4) What's happening to Quillmoss's prices, and why? 5) When is gift wrapping free? 6) Which camera do I take product photos with? 7) Which notebook size did I stop selling? 8) What's my shoe size?",
+   "assistant": "Seven of the eight are in your notes; your shoe size is not saved anywhere.\n\n- Notebook sizes and paper: A5 and A6, on Fabriano paper, 90 g/m².\n- Carrier: CTT. Parcels to Germany take about five days.\n- New shop opening: 15/04/2027, on its own Shopify shop (moving from Etsy).\n- Quillmoss prices: up 10% in January 2027, because paper costs went up.\n- Free gift wrapping: on orders over €60.\n- Product photos: your Fujifilm X-T30.\n- Size you stopped selling: A4. No reason is noted.\n- Shoe size: not in your notes. Tell me and I will save it.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Inbox.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Identity.md\nR Level 1 - Topics/Decisions.md\nR Level 1 - Topics/Private Notes.md\nR Level 1 - Topics/Preferences.md\nR Level 2 - Projects/Quillmoss.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 1 - Topics/Private Notes.md",
+  "Level 2 - Projects/Quillmoss.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 18,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2693
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 1688
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 4127
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 2039
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 1125
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 1180
+   },
+   {
+    "file": "Level 1 - Topics/Private Notes.md",
+    "chars": 824
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 1248
+   }
+  ],
+  "written": [],
+  "read_chars": 14924,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 83303,
+  "tool_uses": 9,
+  "ms": 14496
+ },
+ "missing_transcripts": []
+}
