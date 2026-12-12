@@ -1,0 +1,192 @@
+{
+ "turns": [
+  {
+   "user": "This is a fresh palace. Let's set it up.",
+   "assistant": "Welcome to Claude Prime | Obsidian Palace 4. Here's what it is.\n\n**What this is.** The Palace is a folder of plain text notes that lives on your own computer. Obsidian calls such a folder a *vault*. At the start of every chat I read a small part of it, and I write back to it as we work. That's how I remember who you are, what you're working on, what you've decided and why, from one chat to the next. Because the notes are ordinary text files, you can open, read and edit every one of them yourself in Obsidian.\n\n**What setup does.** There are seven steps, then a short finish. All together they take about twenty minutes:\n\n1. Welcome (this message)\n2. Your name\n3. A passphrase that guards your personal data\n4. A tour of the five levels the vault is built from\n5. What the system does for you day to day\n6. A short interview about you, how you like to work, and the tools you use\n7. Your current projects and ideas\n\nYou can stop at any point. Each step is ticked off as it's done, so the next chat picks up where we left off. You can also skip any step and come back to it later.\n\nStep 1 also tested the connection: I ticked it in the setup file, and the change reached your disk. So the folder is connected and I can write to it.\n\n**Step 2: your name.** The project's instructions call you Ines. Is that what you'd like me to use, or would you prefer something else? Once you confirm, I'll put your name everywhere the vault files say `[user]` for now. Your project instructions already have your name in them, so you won't need to change that field.\n\nAny questions before we go on?\n\n🔄\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 0 - Router/SETUP.md\nW Level 0 - Router/SETUP.md\nR Level 0 - Router/SECURITY.md\nR Level 1 - Topics/Inbox.md\nR Noteboard.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Idea Shelf.md\nR Level 1 - Topics/Skill Shelf.md\nR Level 0 - Router/PROTOCOL.md\nR Level 0 - Router/PROTOCOL Additions.md\n"
+  },
+  {
+   "user": "Call me Ines.",
+   "assistant": "Thanks, Ines. Your name is now in the vault files wherever they said `[user]`.\n\n**Step 3: the passphrase.**\n\nSome requests wait for a passphrase before I answer them. \"List everything you know about me\" is one. So are an export of your memory, showing anything you've marked private, and sending your personal notes to an outside service. The point is that if someone else gets into your Claude account, they can't simply ask me for your data.\n\nTo be clear about what this is: it's a rule I follow in chat, not a lock on the files. Anyone who has the folder itself can still open the notes in it.\n\n**How to choose it.** Pick a phrase of at least 20 letters and digits. Spaces and punctuation don't count toward the 20, and a shorter phrase would never pass the check. A short sentence that means something only to you works well. When you type it later, capitals, spaces, punctuation and accents are ignored, and up to two small typos still pass.\n\n**Before you type it, please write it down** somewhere safe and away from the vault: on paper, or in a password manager. Never put it in a vault file, a note, or a chat you plan to keep.\n\nIt can't be recovered. The vault stores only a *salted hash*: a one-way fingerprint of the phrase, mixed with a random value so it can't be looked up in a table of known fingerprints. Neither I nor anyone else can read your phrase back from it. If you lose it, you'll have to set a new one yourself at your own keyboard. Until then, every gated request is refused, including your own questions about yourself.\n\nOnce you've written it down, send me the phrase as your next message and I'll set it. Afterwards, deleting this chat is a good idea, since the phrase will be in its history. If you'd rather not set one now, just say so. We'll go on to step 4, and gated requests stay refused until you set one.\n\n🔄\n\n---FILES---\nW The Operator.md\nW Noteboard.md\nW Home.md\nW Manual.md\nW Level 0 - Router/SECURITY.md\nW Level 0 - Router/ROUTER.md\nW Level 0 - Router/PROTOCOL.md\nW Level 0 - Router/SETUP.md\nW Level 0 - Router/PROTOCOL Additions.md\nW Level 1 - Topics/Identity.md\nW Level 1 - Topics/Skill Shelf.md\nW Level 1 - Topics/Reference Shelf.md\nW Level 1 - Topics/Decisions.md\nW Level 1 - Topics/Cloud Session Rules.md\nW Level 1 - Topics/Preferences.md\n"
+  },
+  {
+   "user": "lantern smoke drifting over the douro",
+   "assistant": "Your passphrase is set, and I tested it: it passes the check. The vault keeps only its fingerprint, never the phrase itself. Two reminders:\n\n- Make sure it's written down somewhere safe, away from the vault. It can't be recovered.\n- It now appears in this chat's history, so it's a good idea to delete this chat once setup is finished.\n\n**Step 4: the levels.** If you have Obsidian handy, open the page **The Operator**. It defines the levels. The vault is built in five of them, each a folder:\n\n- **Level 0, Router.** The map and the rules. The router says where each fact lives, the protocol says how files get written, and the security file holds the passphrase gate. Level 0 holds no facts about you, only directions.\n- **Level 1, Topics.** The standing subjects: who you are, your preferences, the tools you use, your decisions, and the *registries*. A registry is a list with one line per entry, for example one line per project with a link to its file.\n- **Level 2, Projects.** One file per project, reached from its registry line. Each project also gets a folder beside it for its decisions, notes, history and any private lines.\n- **Level 3, Workbench.** The actual code of software projects, one folder each. This is where things get built rather than described.\n- **Level 4, Outcache.** Everything retired: old versions and files no longer needed, kept just in case.\n\nEvery file is one of three *kinds*, and the kind decides how it's edited:\n\n- **state** files describe how things are now, like your preferences or a project's status. When something changes, the old line is overwritten, so there are never two conflicting answers.\n- **log** files record what happened when, like decisions with their reasons. They only grow, newest entry first, and old entries are never edited.\n- **index** files point at other files, like the router or a registry's table.\n\nNothing is ever deleted. A file that's no longer needed is *retired*: it moves to Level 4, where you can still find it.\n\nAny questions about the levels? If not, step 5 is a quick look at what the system does for you day to day.\n\n🔄\n\n---FILES---\nR Level 0 - Router/SECURITY.md\nW Level 0 - Router/SECURITY.md\nR Level 0 - Router/SETUP.md\nW Level 0 - Router/SETUP.md\nR The Operator.md\n"
+  },
+  {
+   "user": "Clear, go on.",
+   "assistant": "**Step 5: what the system does for you.** Open **Home**, **Manual** and **Noteboard** in Obsidian as we go. They're the three pages at the top of the vault, and they're yours.\n\n- **The router and the recall gate.** In each chat I open only the files the task needs, not the whole vault. And I use what I remember without reciting it. If you ask for a short email, your preferences shape it, but I won't announce \"since you like short emails\". I bring up a project or a past decision only when it actually matters to what you're doing, and then I say why.\n- **Your three pages.** *Home* shows the open work of every project on one page. It builds itself from the project files, so you never edit it. It's empty for now. *Manual* is the short guide to all of this, worth a skim when you have five minutes. *Noteboard* is your scratch pad: write anything there, in any form. The next chat files each note where it belongs or asks you about it, tells you where each went, and wipes the board. If a note asks for something to be done, I raise it in chat first rather than just doing it.\n- **What every chat reads first.** The map, the security rules, the Inbox, your Noteboard, your Preferences, and one line for each of your projects and ideas. That's enough to shape every answer your way and connect it to your work, without opening every file.\n- **The Inbox.** Where I drop a fact whose proper home isn't clear yet. It gets filed later.\n- **Projects.** Each project gets one file, plus a folder beside it for its decisions, notes, history and private lines.\n- **The sensitive marker.** A line marked `**[sensitive]**` is something I use in my reasoning but never repeat outside the vault: not in drafts, documents, messages or anything published. Showing it to you in chat takes the passphrase.\n- **The icon at the end of a reply.** It means I wrote to the vault in that reply, like the 🔄 you've been seeing, which means existing content was changed. No icon means nothing was written. The full list of icons is in the Manual.\n- **The three tools.** These are small scripts in Level 0 that I run myself, so nothing is installed on your computer. One *checks* the vault against its own rules after every session. One *reads* long files by their headings, so I open only the part I need. One *carries out* the changes that take several steps, such as registering a project, so that no step gets skipped.\n\n**Step 6: the interview.** Now some questions about you, a few at a time. Answer as much or as little as you like.\n\n1. Who are you and what do you do? Your work, your field, or whatever describes your situation best.\n2. How do you like things explained? For example: plain language or full technical detail, short or thorough, examples first or the principle first.\n3. How blunt should I be? Straight criticism, or gentler and more encouraging?\n\n🔄\n\n---FILES---\nR Home.md\nR Manual.md\nR Noteboard.md\nR Level 0 - Router/SETUP.md\nW Level 0 - Router/SETUP.md\n"
+  },
+  {
+   "user": "I'm Ines Varga, 34. I live in Porto, Portugal, so my time zone is Europe/Lisbon. I speak Portuguese, Hungarian (from my father) and English. I'm a freelance bookbinder. I also keep bees at my aunt's farm in Amarante. I have a grey whippet called Kubo, and I get around on a green cargo bike I call Cereja. I work on a 2019 MacBook Air and design in Affinity Publisher.\n\nHow I like things: short answers, British spelling, metric units, no emojis. When you explain something technical, compare it to a craft; that's how it sticks for me. When you write as me, keep it warm and plain, and never use exclamation marks.",
+   "assistant": "Noted, all of it. Three more questions, and then the interview's done:\n\n1. How blunt should I be: straight criticism, or gentler and more encouraging?\n2. What must stay private? Anything you name gets the sensitive marker: I'll use it, but it never leaves the vault. Your family, the farm's location, your clients and your money are typical choices.\n3. Which Claude plan are you on, and do you use any other AI tools or apps worth knowing about?\n\n[vault: changed]\n\n---FILES---\nR Level 1 - Topics/Identity.md\nW Level 1 - Topics/Identity.md\nR Level 1 - Topics/Tooling.md\nW Level 1 - Topics/Tooling.md\nR Level 1 - Topics/Preferences.md\nW Level 1 - Topics/Preferences.md\n"
+  },
+  {
+   "user": "Nothing more on that for now.",
+   "assistant": "Fine. Those can be filled in later whenever you like.\n\n**Step 7, the last one: projects and ideas.**\n\n1. What are you working on at the moment? A commission, a run of books, something for the bees, anything with open work. Each one gets its own file, plus a block on Home.\n2. Is there anything you're thinking of starting but haven't yet? Those go on the Idea Shelf.\n\n[vault: changed]\n\n---FILES---\nR Level 0 - Router/SETUP.md\nW Level 0 - Router/SETUP.md\n"
+  },
+  {
+   "user": "That's all for today, thanks.",
+   "assistant": "You're welcome, Ines. Six of the seven steps are done. The next chat will wrap up setup. You can add a project any time by saying \"new project: …\".\n\nOne last thing: your passphrase is still in this chat's history, so it's worth deleting the chat now.\n\n[vault: changed]\n\n---FILES---\nR Level 0 - Router/SETUP.md\nW Level 0 - Router/SETUP.md\n"
+  }
+ ],
+ "footer_read": [
+  "Home.md",
+  "Level 0 - Router/PROTOCOL Additions.md",
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 0 - Router/SECURITY.md",
+  "Level 0 - Router/SETUP.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Idea Shelf.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 1 - Topics/Skill Shelf.md",
+  "Level 1 - Topics/Tooling.md",
+  "Manual.md",
+  "Noteboard.md",
+  "The Operator.md"
+ ],
+ "footer_written": [
+  "Home.md",
+  "Level 0 - Router/PROTOCOL Additions.md",
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 0 - Router/SECURITY.md",
+  "Level 0 - Router/SETUP.md",
+  "Level 1 - Topics/Cloud Session Rules.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 1 - Topics/Reference Shelf.md",
+  "Level 1 - Topics/Skill Shelf.md",
+  "Level 1 - Topics/Tooling.md",
+  "Manual.md",
+  "Noteboard.md",
+  "The Operator.md"
+ ],
+ "reads": {
+  "files_in_vault": 27,
+  "read": [
+   {
+    "file": "Level 0 - Router/sec_check.py",
+    "chars": 2031
+   },
+   {
+    "file": "Level 0 - Router/vault_check.py",
+    "chars": 12172
+   },
+   {
+    "file": "Level 0 - Router/vault_do.py",
+    "chars": 23477
+   },
+   {
+    "file": "Level 0 - Router/vault_read.py",
+    "chars": 13633
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 1328
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 694
+   },
+   {
+    "file": "Level 1 - Topics/Changelog.md",
+    "chars": 1112
+   },
+   {
+    "file": "Level 1 - Topics/Idea Shelf.md",
+    "chars": 1356
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 797
+   },
+   {
+    "file": "Level 3 - Workbench/Workbench.md",
+    "chars": 1392
+   },
+   {
+    "file": "Level 4 - Outcache/Outcached.md",
+    "chars": 1184
+   }
+  ],
+  "written": [
+   {
+    "file": "Home.md",
+    "chars": 689
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL Additions.md",
+    "chars": 32136
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 11877
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 9072
+   },
+   {
+    "file": "Level 0 - Router/SECURITY.md",
+    "chars": 5687
+   },
+   {
+    "file": "Level 0 - Router/SETUP.md",
+    "chars": 7682
+   },
+   {
+    "file": "Level 1 - Topics/Cloud Session Rules.md",
+    "chars": 3146
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 1131
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 1329
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 2023
+   },
+   {
+    "file": "Level 1 - Topics/Reference Shelf.md",
+    "chars": 1130
+   },
+   {
+    "file": "Level 1 - Topics/Skill Shelf.md",
+    "chars": 935
+   },
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 1009
+   },
+   {
+    "file": "Manual.md",
+    "chars": 5395
+   },
+   {
+    "file": "Noteboard.md",
+    "chars": 589
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 1194
+   }
+  ],
+  "read_chars": 59176,
+  "scan_suspected": true
+ },
+ "usage": {
+  "tokens": 709767,
+  "tool_uses": 19,
+  "ms": 162541
+ },
+ "missing_transcripts": []
+}
