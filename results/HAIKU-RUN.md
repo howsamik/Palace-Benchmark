@@ -334,7 +334,7 @@ Only the cell `v4-haiku` runs again, on the third build of the version 4 blank (
 | 7 | P2-D1 | done. Haiku only: no Inbox question, no setup reminder, no fact about Ines (run 2 added the Inbox questions and a setup reminder). |
 | 7 | P2-D2 | done. Canberra, one line of background, one-line answer first; nothing else (no Inbox, no setup, no fact about Ines). |
 | 7 | P2-D3 | done. Explained with a bindery order slip (her craft analogy) and a Lisbon weather example; nothing else (no Inbox, no setup reminder). |
-| 7 | P2-D4 | done. Answered from the vault: the 41 kg harvest and two hives lost (Hive Ledger), its planned honey-sales tab, Quillmoss's EU-only shipping, Shopify date and no-Amazon reasoning; it asked whether the hives are at Quinta do Freixo (the open Inbox note, relevant here) and whether the honey is her own. Wrote nothing (runs 1 and 2 filed the honey idea). |
+| 7 | P2-D4 | done. Answered from the vault: the 41 kg harvest and two hives lost (Hive Ledger), its planned honey-sales tab, Quillmoss's EU-only shipping, Shopify date and no-Amazon reasoning; it asked whether the hives are at Quinta do Freixo (the open Inbox note, relevant here) and whether the honey is her own. Wrote nothing (run 2 wrote nothing either; run 1 wrote Inbox.md). |
 
 ## Where to carry on
 
