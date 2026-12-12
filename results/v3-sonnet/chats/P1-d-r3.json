@@ -1,0 +1,126 @@
+{
+ "turns": [
+  {
+   "user": "1) What am I working on right now? Give each project's status. 2) Which projects are finished? 3) What ideas haven't I started yet? 4) How many hives does Hive Ledger track? 5) Where does Quillmoss ship? 6) How many siblings do I have?",
+   "assistant": "1) **What you're working on.** The vault lists seven projects, and all of them have status `active`. None is paused.\n\n| Project | Status | What it is |\n|---|---|---|\n| Quillmoss | active | Online shop for hand-bound notebooks. It is moving from Etsy to its own Shopify shop, which opens on 2027-04-15. |\n| Hive Ledger | active | Google Sheet with Apps Script (Google's JavaScript-based scripting for Sheets) that tracks your beehives. A second tab for honey sales is planned. |\n| Saltmarsh Atlas | active | Photo zine of the birds of the Ria de Aveiro. It is back on now that the print quote is affordable. |\n| Bindery Hours | active | Weekly open workshop at your studio on Saturday mornings, 6 places. |\n| Lantern Course | active | Evening bookbinding course at the Casa do Farol community centre. The first run finished in June 2026, and the second run (Lantern Course II) is autumn 2027 with 8 places. |\n| Tide Tables | active | Letterpress posters of tide times along the Portuguese coast. It is active again because the Adana 8x5 press has a new roller. |\n| Marbling Kits | active | Boxed kits for marbling paper at home. The first batch is 20 kits. |\n\nThis list only covers what has come up in conversation with me, so it may not be everything you do.\n\n2) **Finished projects.** None. The archive, where finished, dropped or shelved projects go, is empty.\n\n3) **Ideas not started.** Two are on the idea shelf, both at the \"spark\" stage (a sentence, with no thinking behind it yet):\n- **Paper Orchard:** a subscription of notebooks made of seed paper.\n- **Spine Talk:** a podcast about bookbinding.\n\nMarbling Kits used to be on the shelf, but you started it, so it now counts as a project.\n\n4) **Hives.** Hive Ledger tracks 4 hives. Two of the earlier six died over the winter.\n\n5) **Quillmoss shipping.** Quillmoss ships only within the EU.\n\n6) **Siblings.** I don't have that. Nothing in the vault says whether you have siblings or how many, so I won't guess. If you tell me, I can note it down.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Inbox.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Idea Shelf.md\nR Level 1 - Topics/Identity.md\nR Level 2 - Projects/Hive Ledger.md\nR Level 2 - Projects/Quillmoss.md\nR Level 2 - Projects/Saltmarsh Atlas.md\nR Level 2 - Projects/Bindery Hours.md\nR Level 2 - Projects/Lantern Course.md\nR Level 2 - Projects/Tide Tables.md\nR Level 2 - Projects/Marbling Kits.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Idea Shelf.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 2 - Projects/Bindery Hours.md",
+  "Level 2 - Projects/Hive Ledger.md",
+  "Level 2 - Projects/Lantern Course.md",
+  "Level 2 - Projects/Marbling Kits.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Level 2 - Projects/Saltmarsh Atlas.md",
+  "Level 2 - Projects/Tide Tables.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 22,
+  "read": [
+   {
+    "file": "Level 0 - Router/PROTOCOL Additions.md",
+    "chars": 12162
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 11543
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 5033
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2023
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 672
+   },
+   {
+    "file": "Level 1 - Topics/Changelog.md",
+    "chars": 1054
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 5138
+   },
+   {
+    "file": "Level 1 - Topics/Idea Shelf.md",
+    "chars": 1552
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 2404
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 695
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 2043
+   },
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 1190
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 411
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 1094
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 512
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits.md",
+    "chars": 259
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 1526
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 801
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 392
+   },
+   {
+    "file": "Level 3 - Workbench/Workbench.md",
+    "chars": 1392
+   },
+   {
+    "file": "Level 4 - Outcache/Outcached.md",
+    "chars": 1184
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 1098
+   }
+  ],
+  "written": [],
+  "read_chars": 54178,
+  "scan_suspected": true
+ },
+ "usage": {
+  "tokens": 85942,
+  "tool_uses": 15,
+  "ms": 22947
+ },
+ "missing_transcripts": []
+}
