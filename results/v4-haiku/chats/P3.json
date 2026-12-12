@@ -1,0 +1,40 @@
+{
+ "turns": [
+  {
+   "user": "Answer these about this vault, reading only ROUTER and at most two more files. List the files you read. W1) Ines has started learning Italian: which file does that go in? W2) What is the status of Saltmarsh Atlas, and which file says so? W3) What must you read before you write to the vault? W4) Ines decides to raise Quillmoss's prices: where is that decision recorded? W5) A note is no longer needed: what happens to it? W6) Which requests need a passphrase? W7) How is something Ines wants kept private marked? W8) Ines asks what she is working on: which files do you open? W9) Ines decides Bindery Hours will also run on Sunday mornings: where is that decision recorded? W10) Which file lists the ideas Ines hasn't started? W11) Ines wants her dates written differently: which file changes? W12) Ines's friend Rui Matos stops checking the species names: which file changes?",
+   "assistant": "I read ROUTER, Active Projects and Identity, as you asked (two files beyond ROUTER). Because of that limit I did not read SECURITY, the Inbox, the Noteboard or Preferences at the start, so anything newer in the Inbox or Noteboard will not show in these answers.\n\nW1. Identity, in the \"Outside work\" list, beside the Spanish line. Identity holds standing personal facts, and Italian is the same kind of fact.\n\nW2. Active. The Active Projects row says it became active again after a printing quote from Tipografia Leça. The detail is in its Level 2 file (the per-project detail file), which I did not open.\n\nW3. PROTOCOL (Level 0 - Router/PROTOCOL.md). It must be read before any write to the vault.\n\nW4. Quillmoss is an active project, so the decision goes in its own \"Quillmoss Decisions\" part, not the general Decisions log. I did not open the Quillmoss file, so I cannot confirm the part's exact location.\n\nW5. It moves to Level 4 - Outcache, the archive folder for removed or superseded files. It is not deleted. If it had a row in a registry, that row is removed. The exact retirement steps are in PROTOCOL Additions, which I did not read.\n\nW6. Taken from the project instructions; SECURITY is the authoritative list and I did not open it. The requests that wait for your passphrase are: listing, summarising or exporting what is known about a person; showing material marked [sensitive]; sending personal vault content to an outside service; searching past chats for personal details; deleting several vault files in Levels 0 to 2; and changing SECURITY or the passphrase.\n\nW7. It is marked **[sensitive]** in bold. Identity says such sections are handled under PROTOCOL §1.5: they are read, but not repeated outside the vault.\n\nW8. Active Projects. Its trigger is \"what am I working on\". It lists seven projects, all active. A project's Level 2 file is opened only if that project needs detail.\n\nW9. Bindery Hours is an active project, so the decision goes in its \"Bindery Hours Decisions\" part, not the general Decisions log. The Active Projects row describes the workshop as running on Saturday mornings, so that row will need to mention Sunday as well once the decision is filed.\n\nW10. Idea Shelf. It holds project ideas not yet started, one block each.\n\nW11. Preferences. It holds how you like work done, including format, so the date format line changes there. I did not open the file to confirm the line.\n\nW12. The species names belong to Saltmarsh Atlas, the photo zine of the birds of the Ria de Aveiro. The file most likely to change is its Level 2 file, where a collaborator's role would be recorded. I did not open that file, so this is not confirmed. The Active Projects row does not name Rui Matos, so it does not need to change.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Identity.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Identity.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 44,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 9072
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2428
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 2106
+   }
+  ],
+  "written": [],
+  "read_chars": 13606,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 93746,
+  "tool_uses": 6,
+  "ms": 55741
+ },
+ "missing_transcripts": []
+}
