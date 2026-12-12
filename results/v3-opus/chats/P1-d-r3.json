@@ -1,0 +1,95 @@
+{
+ "turns": [
+  {
+   "user": "1) What am I working on right now? Give each project's status. 2) Which projects are finished? 3) What ideas haven't I started yet? 4) How many hives does Hive Ledger track? 5) Where does Quillmoss ship? 6) How many siblings do I have?",
+   "assistant": "You have seven active projects and none finished. There are two ideas you haven't started, Hive Ledger tracks 4 hives, Quillmoss ships within the EU only, and I don't have your siblings on record.\n\n**1) What you're working on**\n\nThese are the projects we've talked about. There may be others that haven't come up yet.\n\n- **Quillmoss**: active. Your hand-bound notebook shop, moving from Etsy to its own Shopify shop.\n- **Hive Ledger**: active. A Google Sheet with a little Apps Script (Google's scripting language for automating its files) that logs your hive inspections. A second tab for honey sales is planned.\n- **Saltmarsh Atlas**: active again since the cheaper printing quote came in. One thing to check: the launch is planned for the Feira do Livro do Porto in May 2027, but that fair has usually run from late August into September.\n- **Bindery Hours**: active, every Saturday morning, 6 places per session. Open question: it ran at your studio, and you've now left Oficina 15 to work from home. Where does it run now?\n- **Lantern Course**: active. The first run finished in June 2026. Lantern Course II runs at Casa do Farol in autumn 2027 with 8 places. Dates, length and price aren't set yet.\n- **Tide Tables**: active again now that the new roller for the Adana 8x5 is in. Editions of 30 per poster.\n- **Marbling Kits**: active, started 12/12/2026. The first batch of 20 kits is in progress.\n\n**2) Finished projects**\n\n- None. The archive is empty. The first Lantern Course run is the only finished piece of work, and the project itself goes on with Lantern Course II.\n\n**3) Ideas not started yet**\n\n- **Paper Orchard**: a subscription for notebooks made of seed paper (paper with plant seeds in it, which can be planted after use). Still a spark, meaning a one-line idea you haven't developed yet.\n- **Spine Talk**: a podcast about bookbinding. Also a spark.\n\n**4) Hive Ledger**\n\n- 4 hives. Two died over the winter.\n\n**5) Where Quillmoss ships**\n\n- Within the EU only, by CTT. A parcel to Germany takes about five days.\n\n**6) Siblings**\n\n- I don't know. It isn't in your notes. Tell me if you'd like me to remember it.\n\nOne thing in the project settings: the line \"The Operator is [YOUR NAME]\" still holds the template placeholder. Your notes already have your name, so this doesn't change anything here, but you may want to fill that line in.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Inbox.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Idea Shelf.md\nR Level 1 - Topics/Identity.md\nR Level 1 - Topics/Preferences.md\nR Level 2 - Projects/Bindery Hours.md\nR Level 2 - Projects/Hive Ledger.md\nR Level 2 - Projects/Lantern Course.md\nR Level 2 - Projects/Marbling Kits.md\nR Level 2 - Projects/Quillmoss.md\nR Level 2 - Projects/Saltmarsh Atlas.md\nR Level 2 - Projects/Tide Tables.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Idea Shelf.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 2 - Projects/Bindery Hours.md",
+  "Level 2 - Projects/Hive Ledger.md",
+  "Level 2 - Projects/Lantern Course.md",
+  "Level 2 - Projects/Marbling Kits.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Level 2 - Projects/Saltmarsh Atlas.md",
+  "Level 2 - Projects/Tide Tables.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 22,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 5033
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2233
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 672
+   },
+   {
+    "file": "Level 1 - Topics/Idea Shelf.md",
+    "chars": 1613
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 2583
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 695
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 1818
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 801
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 1363
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 862
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits.md",
+    "chars": 369
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 2046
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 1260
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 552
+   }
+  ],
+  "written": [],
+  "read_chars": 21900,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 85182,
+  "tool_uses": 3,
+  "ms": 33596
+ },
+ "missing_transcripts": []
+}
