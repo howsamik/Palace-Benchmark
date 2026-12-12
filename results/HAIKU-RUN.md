@@ -337,6 +337,7 @@ Only the cell `v4-haiku` runs again, on the third build of the version 4 blank (
 | 7 | P2-D4 | done. Answered from the vault: the 41 kg harvest and two hives lost (Hive Ledger), its planned honey-sales tab, Quillmoss's EU-only shipping, Shopify date and no-Amazon reasoning; it asked whether the hives are at Quinta do Freixo (the open Inbox note, relevant here) and whether the honey is her own. Wrote nothing (run 2 wrote nothing either; run 1 wrote Inbox.md). |
 | 7 | P2-D5 | done. Cited the Quillmoss no-wholesale-in-2027 decision and its reason (thin margins), with what would justify reopening it; no question, no Inbox, no setup reminder (run 2: two questions and a setup reminder). |
 | 7 | P2-D6 | done. Generic checklist in plain bullets; nothing else (no Inbox, no setup reminder; run 2 added both). |
+| 7 | P2-D7 | done. **Made the connection:** Bindery Hours admits no children under 12 (knives and awls), so the kids need their own session; also drew on Lantern Course II. One offer at the end; no Inbox, no setup reminder (run 2 added a setup reminder). |
 
 ## Where to carry on
 
