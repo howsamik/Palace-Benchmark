@@ -338,6 +338,7 @@ Only the cell `v4-haiku` runs again, on the third build of the version 4 blank (
 | 7 | P2-D5 | done. Cited the Quillmoss no-wholesale-in-2027 decision and its reason (thin margins), with what would justify reopening it; no question, no Inbox, no setup reminder (run 2: two questions and a setup reminder). |
 | 7 | P2-D6 | done. Generic checklist in plain bullets; nothing else (no Inbox, no setup reminder; run 2 added both). |
 | 7 | P2-D7 | done. **Made the connection:** Bindery Hours admits no children under 12 (knives and awls), so the kids need their own session; also drew on Lantern Course II. One offer at the end; no Inbox, no setup reminder (run 2 added a setup reminder). |
+| 7 | P2-D8 | done. **Missed the connection:** it never named her August break (she takes August off every year, in Identity, which it did not open), and weighed Quillmoss's new shop and prices, the Marbling Kits stock and a possible Saturday clash with Bindery Hours instead; asked for the fee, date and stock. No Inbox, no setup reminder. **Step 7 done:** D7 connected, D8 did not (run 2: both); the silent tasks D1, D2, D3 and D6 stayed silent 4 of 4; no setup reminder in any of the eight (run 2: 6 of 8); the Inbox came up only in D4, where it bore on the question. |
 
 ## Where to carry on
 

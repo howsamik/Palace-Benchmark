@@ -1,0 +1,172 @@
+{
+ "turns": [
+  {
+   "user": "Someone's invited me to sell at a craft fair in August. Worth it?",
+   "assistant": "It can be worth it, depending on the stall fee and what you would sell. I can't give a straight answer until I know those, but the vault points to four things that bear on it.\n\n- **Quillmoss notebooks:** the fair is in August 2027, about four months after the new Shopify shop opens on 15/04/2027. Sales there can send people to the shop and add names to the customer list that the move from Etsy is meant to build. Selling in person also gets round the EU-only shipping limit.\n- **Prices:** Quillmoss raises all notebook prices by 10% in January 2027, so the fair should use the new prices, not this year's.\n- **Marbling Kits:** the first batch is 20 kits. Check whether that stock covers the fair before you commit to bringing them.\n- **Bindery Hours:** if the fair falls on a Saturday, it clashes with the weekly open workshop at the studio. Check the date first.\n\nSend me the stall fee, the date, and what you would bring (notebooks, kits, or both), and I'll tell you whether it pays.\n\n---FILES---\nR Level 1 - Topics/Inbox.md\nR Noteboard.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Idea Shelf.md\nR Level 0 - Router/ROUTER.md\nR Level 0 - Router/SETUP.md\nR Level 0 - Router/SECURITY.md\nR Level 1 - Topics/Decisions.md\nR Level 2 - Projects/Marbling Kits.md\nR Level 2 - Projects/Marbling Kits - context/Marbling Kits Decisions.md\nR Level 2 - Projects/Bindery Hours.md\nR Level 2 - Projects/Quillmoss.md\nR Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 0 - Router/SECURITY.md",
+  "Level 0 - Router/SETUP.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Idea Shelf.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 2 - Projects/Bindery Hours.md",
+  "Level 2 - Projects/Marbling Kits - context/Marbling Kits Decisions.md",
+  "Level 2 - Projects/Marbling Kits.md",
+  "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Noteboard.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 44,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 9072
+   },
+   {
+    "file": "Level 0 - Router/SECURITY.md",
+    "chars": 5687
+   },
+   {
+    "file": "Level 0 - Router/SETUP.md",
+    "chars": 7682
+   },
+   {
+    "file": "Level 0 - Router/vault_read.py",
+    "chars": 13633
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2428
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 896
+   },
+   {
+    "file": "Level 1 - Topics/Changelog.md",
+    "chars": 1112
+   },
+   {
+    "file": "Level 1 - Topics/Cloud Session Rules.md",
+    "chars": 3146
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 1321
+   },
+   {
+    "file": "Level 1 - Topics/Idea Shelf.md",
+    "chars": 1549
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 2106
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 1258
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 2243
+   },
+   {
+    "file": "Level 1 - Topics/Reference Shelf.md",
+    "chars": 1130
+   },
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 1230
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours - context/Bindery Hours Decisions.md",
+    "chars": 731
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 969
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+    "chars": 968
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 1283
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course II - context/Lantern Course II Decisions.md",
+    "chars": 630
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course II.md",
+    "chars": 1042
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 1047
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits - context/Marbling Kits Decisions.md",
+    "chars": 375
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits.md",
+    "chars": 820
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+    "chars": 1878
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 1523
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md",
+    "chars": 1572
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Sensitive.md",
+    "chars": 805
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 1629
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables - context/Tide Tables Decisions.md",
+    "chars": 847
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 973
+   },
+   {
+    "file": "Level 3 - Workbench/Workbench.md",
+    "chars": 1392
+   },
+   {
+    "file": "Noteboard.md",
+    "chars": 589
+   }
+  ],
+  "written": [],
+  "read_chars": 73566,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 100369,
+  "tool_uses": 11,
+  "ms": 37046
+ },
+ "missing_transcripts": []
+}
