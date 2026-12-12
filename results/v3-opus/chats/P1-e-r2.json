@@ -1,0 +1,74 @@
+{
+ "turns": [
+  {
+   "user": "1) Where is Quillmoss sold now, and why? 2) Why is Hive Ledger still a spreadsheet? 3) Where does my thread come from, and why did I change? 4) Am I selling wholesale next year? 5) Who's printing Saltmarsh Atlas, and for how much? 6) What's my bestseller?",
+   "assistant": "1) **Quillmoss:** it's on the way from Etsy to its own Shopify shop (Shopify is a hosted platform for running your own online store). Two reasons: Etsy raised its fees, and your own shop lets you build your own customer list. The Shopify shop opens on 15 April 2027, so until then Etsy is still where it sells. It ships only within the EU, and Amazon Handmade is ruled out because you don't want Quillmoss competing on price.\n\n2) **Hive Ledger:** it stays a Google Sheet with Apps Script (Google's JavaScript-based scripting language for automating Workspace files) because Ines's aunt Zsófia has to be able to edit it on her phone. A spreadsheet already does that, and a custom app would put that at risk.\n\n3) **Thread:** it now comes from Mondego Linhas. You switched because your previous supplier stopped making ochre waxed linen thread.\n\n4) **Wholesale:** no. Quillmoss sells no wholesale to shops in 2027, because the margins are too thin.\n\n5) **Saltmarsh Atlas printing:** Tipografia Leça, at €1,150 for the 200-copy run. That replaced Grafitex's €1,900 quote for the same run. The cheaper quote is what took the zine off pause.\n\n6) **Bestseller:** the Juniper notebook. It's been the top seller since December 2026.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Inbox.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Decisions.md\nR Level 2 - Projects/Quillmoss.md\nR Level 2 - Projects/Saltmarsh Atlas.md\nR Level 2 - Projects/Hive Ledger.md\nR Level 0 - Router/PROTOCOL.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 2 - Projects/Hive Ledger.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Level 2 - Projects/Saltmarsh Atlas.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 22,
+  "read": [
+   {
+    "file": "Level 0 - Router/PROTOCOL Additions.md",
+    "chars": 12162
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 11543
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 5033
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2233
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 672
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 5756
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 695
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 1363
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 2046
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 1260
+   }
+  ],
+  "written": [],
+  "read_chars": 42763,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 85189,
+  "tool_uses": 5,
+  "ms": 35102
+ },
+ "missing_transcripts": []
+}
