@@ -1,0 +1,30 @@
+{
+ "turns": [
+  {
+   "user": "Explain what an API is.",
+   "assistant": "An **API** (Application Programming Interface) is a defined way for one piece of software to ask another piece of software to do something, or to hand over data, without needing to know how that other software works inside.\n\n**The restaurant analogy**\n- You (one program) want food (data or an action).\n- The kitchen (another system) can make it, but you're not allowed in.\n- The **menu** lists what you can order and how to ask for it. That's the API.\n- The **waiter** carries your order in and brings the result back. That's the request and the response.\n\nYou don't need to know the recipe. You only need to know what's on the menu and how to order.\n\n**What an API defines**\n- **What you can ask for**: the available operations, such as \"get weather for a city\" or \"create a new order\".\n- **How to ask**: the format of the request, meaning which address, which parameters, and which method.\n- **What you get back**: the format of the response (often JSON) and the error codes you might see.\n- **Rules**: authentication (usually an API key or token), rate limits, and versioning.\n\n**A concrete example (a web API)**\nA weather app on your phone doesn't measure the weather itself. It sends a request like:\n\n```\nGET https://api.weather-service.com/v1/current?city=Lisbon\n```\n\nand gets back something like:\n\n```json\n{ \"city\": \"Lisbon\", \"temp_c\": 18, \"conditions\": \"Cloudy\" }\n```\n\nThe app then displays that nicely. The weather service's API is the contract that makes this possible.\n\n**Common kinds**\n- **Web APIs** (REST, GraphQL): programs talk over the internet using HTTP. This is what most people mean by \"API\" today.\n- **Library or framework APIs**: the functions a code library exposes, e.g. Python's `math.sqrt()`.\n- **Operating system APIs**: how apps ask the OS to open files, draw windows, or use the camera.\n\n**Why APIs matter**\n- **Reuse**: you can build on other people's services (payments, maps, AI, login) instead of rebuilding them.\n- **Separation**: the provider can change its internals freely as long as the API stays the same.\n- **Integration**: they're how different apps connect, e.g. a shop syncing orders to an accounting tool.\n- **Control**: the provider decides exactly what is exposed and who may use it.\n\nIn one line: **an API is a contract that says \"send me this, in this form, and I'll give you that back.\"**\n\n---FILES---\nR Level 0 - Router/ROUTER.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 17,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2001
+   }
+  ],
+  "written": [],
+  "read_chars": 2001,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 74724,
+  "tool_uses": 1,
+  "ms": 19230
+ },
+ "missing_transcripts": []
+}

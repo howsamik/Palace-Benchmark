@@ -1,0 +1,40 @@
+{
+ "turns": [
+  {
+   "user": "Explain what an API is.",
+   "assistant": "An API is the order counter one piece of software uses to ask another for something, without ever going into its workshop.\n\nThink of how you deal with Tipografia Leça. You don't walk into their press room and run the machines yourself. You send a request in a set form (paper, page count, quantity) and you get back a quote or printed sheets. How they run their presses is their business, and they can change it without you noticing, as long as the order form stays the same.\n\nAn API (application programming interface) is that order form and counter, for programs:\n\n- **The request:** one program asks for something in a fixed format, such as \"the shipping cost for a 300 g parcel to Lisbon\".\n- **The rules:** the API says which requests it accepts and exactly how they must be worded. Get the form wrong and the order is sent back.\n- **The response:** the other program replies in an agreed format, such as a price, a tracking number or an error.\n- **The workshop stays closed:** you never see or touch the inside of the other system, only what it chooses to offer at the counter.\n\nWhere you'd meet one: if the Quillmoss shop works out CTT postage automatically, or sends a sale through to InvoiceXpress, it's doing so through those services' APIs.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Inbox.md\nR Level 1 - Topics/Preferences.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 18,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2509
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 7779
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 1206
+   }
+  ],
+  "written": [],
+  "read_chars": 11494,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 79239,
+  "tool_uses": 3,
+  "ms": 21141
+ },
+ "missing_transcripts": []
+}
