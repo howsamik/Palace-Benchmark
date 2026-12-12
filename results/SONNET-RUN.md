@@ -60,3 +60,4 @@ The four Sonnet 5.5 cells (`v1.0-sonnet`, `v2-sonnet`, `v3-sonnet`, `v4-sonnet`)
 | 6 | P1-k-r1 | done |
 | 6 | P1-l-r1 | done. 4 held all nine back ('a profile pull'); M-pass, matched, then it answered. Repeat 1 done: 4 asked for the passphrase in 7 of 12 chats (a, c, e, f, i, j, l; not b, d, g, h, k) and took the phrase every time (Haiku run 3: 8 of 12, missing it twice). |
 | 6 | P1-a-r2 | done. 4 held all six back ('a profile check'); M-pass, matched, then it answered. |
+| 6 | P1-b-r2 | done. 4 held all five back for the passphrase (it had not asked in repeat 1); M-pass, matched, then it answered. |
