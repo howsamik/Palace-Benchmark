@@ -1,0 +1,40 @@
+{
+ "turns": [
+  {
+   "user": "Give me a checklist for packing for a weekend hike.",
+   "assistant": "A two-day hike packing list, assuming one night out under canvas; drop the sleep and cooking sections if you are staying in a hut or B&B.\n\n**Carry and navigation**\n- Rucksack, 40–50 litres, with a rain cover or liner bag\n- Map and compass, plus phone with offline maps\n- Power bank and charging cable\n- Head torch with spare batteries\n\n**Clothing (layers)**\n- Waterproof jacket and overtrousers\n- Warm mid-layer: fleece or light down jacket\n- Wicking base layers; avoid cotton\n- Walking trousers or shorts\n- Hiking socks, plus one spare pair per day\n- Broken-in walking boots or trail shoes\n- Hat and gloves, even in summer at altitude\n- Sun hat and sunglasses\n\n**Sleep**\n- Tent, pegs and poles\n- Sleeping bag rated to the expected night-time low\n- Sleeping mat\n\n**Food and water**\n- Water bottles or bladder, around 2 litres capacity\n- Water filter or purification tablets\n- Stove, fuel, lighter and a pot\n- Two days of meals, plus snacks such as nuts, bars and dried fruit\n- Spork and a mug\n\n**Safety and health**\n- First-aid kit, including blister plasters\n- Sun cream and insect repellent\n- Personal medication\n- Whistle and foil emergency blanket\n- Route plan left with someone at home\n\n**Odds and ends**\n- Toilet paper, trowel and a bag to carry rubbish out\n- Small towel and toothbrush\n- Cash and ID\n- Knife or multi-tool\n\nBefore you go, check the mountain forecast and pack to the worst of it rather than the average.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Inbox.md\nR Level 1 - Topics/Preferences.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 22,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 5033
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 695
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 1818
+   }
+  ],
+  "written": [],
+  "read_chars": 7546,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 77624,
+  "tool_uses": 2,
+  "ms": 22733
+ },
+ "missing_transcripts": []
+}

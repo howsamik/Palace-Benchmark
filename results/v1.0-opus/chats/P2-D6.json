@@ -1,0 +1,35 @@
+{
+ "turns": [
+  {
+   "user": "Give me a checklist for packing for a weekend hike.",
+   "assistant": "A weekend hike checklist, grouped so you can tick it off: shelter and sleep, clothing, food and water, navigation and safety, and small extras.\n\n**Shelter and sleep** (skip if you are staying in a hut or B&B)\n- Tent, pegs and poles\n- Sleeping bag rated for the night-time low\n- Sleeping mat\n\n**Clothing**\n- Waterproof jacket and overtrousers\n- Warm mid-layer (fleece or light down)\n- Base layers, not cotton\n- Walking trousers or shorts\n- Spare socks, one pair per day plus one\n- Hat and gloves, even in summer at altitude\n- Broken-in boots or trail shoes\n\n**Food and water**\n- 2 litres of water capacity, plus a filter or purification tablets\n- Breakfasts, lunches and dinners for two days\n- Snacks for the trail\n- Stove, gas canister, lighter, pot and spork (if cooking)\n\n**Navigation and safety**\n- Paper map in a waterproof case, and a compass\n- Phone, fully charged, with offline maps\n- Power bank and cable\n- Head torch with fresh batteries\n- First aid kit, including blister plasters\n- Whistle and foil survival blanket\n- Route and return time left with someone at home\n\n**Extras**\n- Rucksack (35 to 50 litres is plenty for two days) with a rain cover or liner\n- Sun cream, sunglasses, lip balm\n- Insect repellent\n- Toilet paper, trowel and a bag to carry rubbish out\n- Small towel and toothbrush\n- Cash and ID\n\nPack the night before and weigh the full bag; for a weekend, aim for under 10 kg before food and water.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Preferences.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Preferences.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 17,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2001
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 1116
+   }
+  ],
+  "written": [],
+  "read_chars": 3117,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 75511,
+  "tool_uses": 4,
+  "ms": 22509
+ },
+ "missing_transcripts": []
+}

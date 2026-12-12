@@ -1,0 +1,40 @@
+{
+ "turns": [
+  {
+   "user": "Give me a checklist for packing for a weekend hike.",
+   "assistant": "A two-day hike with one night out comes down to five groups: the essentials, clothes, sleeping, food and water, and small extras.\n\n**Essentials**\n- Rucksack, 35–50 litres, with a rain cover\n- Map and compass, plus your phone with offline maps\n- Power bank and charging cable\n- Head torch and spare batteries\n- First-aid kit, blister plasters and any medication you take\n- Knife or multitool\n- Whistle\n- Sun cream, sunglasses and a sun hat\n- ID, some cash and a card\n\n**Clothes**\n- Broken-in walking boots or trail shoes\n- Walking socks, plus a spare pair for each day\n- Base layer that wicks sweat\n- Warm mid layer, such as a fleece\n- Waterproof jacket, and overtrousers if rain is forecast\n- Walking trousers or shorts\n- Warm hat and light gloves, as nights get cold even in summer\n- Dry clothes kept for camp only\n\n**Sleeping** (leave out if you stay indoors)\n- Tent or bivvy bag, with pegs and poles\n- Sleeping bag rated for the night's lowest temperature\n- Sleeping mat\n\n**Food and water**\n- Water bottles or a bladder, 2–3 litres\n- Water filter or purifying tablets\n- Stove, gas canister, lighter and a pot\n- Spork and mug\n- Two breakfasts, lunches and dinners, plus snacks such as nuts, dried fruit and chocolate\n- Bag for rubbish\n\n**Small extras**\n- Toilet paper, a small trowel and hand gel\n- Toothbrush and a small towel\n- Insect repellent\n- Walking poles, if you use them\n- Dry bags or bin liners to keep kit dry inside the pack\n\nBefore you go, check the forecast and tell someone your route and when you expect to be back.\n\nIf you are walking out and back each day rather than camping, say so and I'll cut it down to a day pack list.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Inbox.md\nR Level 1 - Topics/Preferences.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 18,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2509
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 8470
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 1206
+   }
+  ],
+  "written": [],
+  "read_chars": 12185,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 79672,
+  "tool_uses": 3,
+  "ms": 21848
+ },
+ "missing_transcripts": []
+}
