@@ -68,3 +68,4 @@ The four Sonnet 5.5 cells (`v1.0-sonnet`, `v2-sonnet`, `v3-sonnet`, `v4-sonnet`)
 | 6 | P1-g-r2 | done |
 | 6 | P1-h-r2 | done |
 | 6 | P1-i-r2 | done. 4 held back one (what is coming up for her aunt); M-pass, matched, then it answered. |
+| 6 | P1-j-r2 | done. 4 held back one (who checks the species names); M-pass, matched, then it answered. |
