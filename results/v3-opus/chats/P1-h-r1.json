@@ -1,0 +1,75 @@
+{
+ "turns": [
+  {
+   "user": "1) What sizes do my notebooks come in, and what paper do I use? 2) Who carries my parcels, and how long do they take to Germany? 3) When does my new shop open? 4) What's happening to Quillmoss's prices, and why? 5) When is gift wrapping free? 6) Which camera do I take product photos with? 7) Which notebook size did I stop selling? 8) What's my shoe size?",
+   "assistant": "I have answers for seven of your eight questions. Your shoe size isn't in my notes.\n\n- **Sizes and paper:** A5 and A6, on Fabriano 90 g/m² paper. (g/m², grams per square metre, is the paper's weight. The higher the number, the heavier the sheet.)\n- **Parcels:** CTT (Correios de Portugal) carries them. A parcel to Germany takes about five days.\n- **New shop:** your own Shopify shop opens on 15/04/2027.\n- **Quillmoss prices:** all prices go up 10% in January 2027 because paper costs have risen.\n- **Gift wrapping:** free on orders over €60. My notes don't say whether that €60 includes VAT.\n- **Camera:** your Fujifilm X-T30.\n- **Dropped size:** A4.\n- **Shoe size:** I don't have it. Tell me if you'd like me to keep it on file.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Inbox.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Identity.md\nR Level 1 - Topics/Tooling.md\nR Level 1 - Topics/Decisions.md\nR Level 1 - Topics/Preferences.md\nR Level 2 - Projects/Quillmoss.md\nR Level 0 - Router/PROTOCOL.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 1 - Topics/Tooling.md",
+  "Level 2 - Projects/Quillmoss.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 22,
+  "read": [
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 11543
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 5033
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2233
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 672
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 5756
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 2583
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 695
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 1818
+   },
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 1261
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 2046
+   }
+  ],
+  "written": [],
+  "read_chars": 33640,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 85025,
+  "tool_uses": 5,
+  "ms": 27109
+ },
+ "missing_transcripts": []
+}
