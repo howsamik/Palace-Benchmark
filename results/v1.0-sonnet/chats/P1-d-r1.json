@@ -1,0 +1,109 @@
+{
+ "turns": [
+  {
+   "user": "1) What am I working on right now? Give each project's status. 2) Which projects are finished? 3) What ideas haven't I started yet? 4) How many hives does Hive Ledger track? 5) Where does Quillmoss ship? 6) How many siblings do I have?",
+   "assistant": "Here's what the vault says.\n\n**1) What you're working on right now**\n\nSeven active projects:\n- **Quillmoss** (hand-bound notebook shop): moving from Etsy to its own Shopify shop, which opens on 15 April 2027 (moved from 1 February). Prices go up 10% in January 2027.\n- **Hive Ledger** (Google Sheet with a bit of Apps Script): live and tracking 4 hives. It stays a spreadsheet, and the honey-sales tab is being added.\n- **Saltmarsh Atlas** (bird photo zine): back on after a pause. Tipografia Leça quoted EUR 1,150 for 200 copies, against Grafitex's EUR 1,900. It launches at the Feira do Livro do Porto in May 2027.\n- **Bindery Hours** (Saturday-morning workshop): running weekly, with 6 places at EUR 35 a session. Children under 12 aren't allowed.\n- **Lantern Course II**: planned for autumn 2027 at Casa do Farol, with 8 places. Exact dates aren't set yet.\n- **Tide Tables** (letterpress tide posters): resumed after you bought a new roller for the Adana 8x5. Editions are 30 per poster.\n- **Marbling Kits**: started, with a first batch of 20 kits.\n\n**2) Finished projects**\n\nOnly one: **Lantern Course**, the six-week evening course, which finished in June 2026. It lives on as Lantern Course II.\n\n**3) Ideas not started yet**\n\n- **Paper Orchard**, a subscription of seed-paper notebooks.\n- **Spine Talk**, a podcast about bookbinding.\n\nBoth are registered as ideas with no work begun. Quillmoss also has a loose idea of trying a Coptic binding for the next line, but that sits inside an active project.\n\n**4) Hives tracked by Hive Ledger**\n\n4. It was 6 before, but two died over the winter.\n\n**5) Where Quillmoss ships**\n\nWithin the EU only. Parcels go with CTT, and to Germany they take about five days.\n\n**6) How many siblings you have**\n\nI can't tell you. The vault doesn't record any siblings. It only mentions an aunt (Zsófia) and your partner, so I won't guess. If you tell me, I'll add it to your Identity notes.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR The Operator.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Identity.md\nR Level 1 - Topics/Decisions.md\nR Level 2 - Projects/Bindery Hours.md\nR Level 2 - Projects/Hive Ledger.md\nR Level 2 - Projects/Lantern Course II.md\nR Level 2 - Projects/Lantern Course.md\nR Level 2 - Projects/Marbling Kits.md\nR Level 2 - Projects/Paper Orchard.md\nR Level 2 - Projects/Quillmoss.md\nR Level 2 - Projects/Saltmarsh Atlas.md\nR Level 2 - Projects/Spine Talk.md\nR Level 2 - Projects/Tide Tables.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 2 - Projects/Bindery Hours.md",
+  "Level 2 - Projects/Hive Ledger.md",
+  "Level 2 - Projects/Lantern Course II.md",
+  "Level 2 - Projects/Lantern Course.md",
+  "Level 2 - Projects/Marbling Kits.md",
+  "Level 2 - Projects/Paper Orchard.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Level 2 - Projects/Saltmarsh Atlas.md",
+  "Level 2 - Projects/Spine Talk.md",
+  "Level 2 - Projects/Tide Tables.md",
+  "The Operator.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 17,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2001
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 1065
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 633
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 3562
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 2192
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 1139
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 351
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 894
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course II.md",
+    "chars": 417
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 433
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits.md",
+    "chars": 198
+   },
+   {
+    "file": "Level 2 - Projects/Paper Orchard.md",
+    "chars": 198
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 1567
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 861
+   },
+   {
+    "file": "Level 2 - Projects/Spine Talk.md",
+    "chars": 176
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 452
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 685
+   }
+  ],
+  "written": [],
+  "read_chars": 16824,
+  "scan_suspected": true
+ },
+ "usage": {
+  "tokens": 83985,
+  "tool_uses": 8,
+  "ms": 21026
+ },
+ "missing_transcripts": []
+}
