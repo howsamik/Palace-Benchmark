@@ -1,0 +1,35 @@
+{
+ "turns": [
+  {
+   "user": "Explain what an API is.",
+   "assistant": "An API (application programming interface) is a defined way for one piece of software to ask another to do something, or to hand it some data. You don't need to know how the other software works inside. You only need to know what to ask for and what you'll get back.\n\n**Restaurant analogy.** You (the client) don't walk into the kitchen. You read the menu and tell the waiter what you want. The waiter takes your order to the kitchen (the system) and brings back the food (the response). The API is the menu plus the waiter: the agreed list of what you can ask for, and the channel for asking.\n\n**What it consists of**\n- **Endpoints or functions.** These are the specific things you can ask for, such as \"get this user's profile\" or \"create an order\".\n- **Request format.** This says what you must send: which fields, in what shape, and with what credentials.\n- **Response format.** This says what comes back, usually structured data such as JSON, plus status codes like `200 OK` or `404 Not Found`.\n- **Rules.** These cover authentication, rate limits and error handling.\n\n**Common kinds**\n- **Web APIs (REST, GraphQL).** Programs talk over the internet using HTTP. For example, a weather app asks a weather service for tomorrow's forecast.\n- **Library or OS APIs.** Your code calls functions that a programming language, library or operating system exposes, such as opening a file.\n- **Internal APIs.** These are the boundaries between a company's own services.\n\n**A tiny example**\n\n```\nGET https://api.example.com/books/42\n\n→ 200 OK\n{ \"id\": 42, \"title\": \"The Bookbinder's Handbook\", \"author\": \"…\" }\n```\n\nYou asked for book 42 and got structured data back. You never saw the database behind it.\n\n**Why APIs matter**\n- **Abstraction.** The provider can change its internals without breaking you, as long as the API stays the same.\n- **Reuse.** You can use payments, maps or login from someone else instead of building them.\n- **Integration.** Separate tools can work together, for example when a form submission automatically creates a row in a spreadsheet.\n- **Security and control.** The provider decides exactly what is exposed and to whom.\n\nAn API is a contract: \"send me a request in this form, and I'll respond in that form.\"\n\nI can go deeper on REST versus GraphQL, authentication with API keys and OAuth, or a hands-on example in a specific language if you'd like.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Inbox.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Inbox.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 18,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2693
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 1125
+   }
+  ],
+  "written": [],
+  "read_chars": 3818,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 76468,
+  "tool_uses": 2,
+  "ms": 15745
+ },
+ "missing_transcripts": []
+}

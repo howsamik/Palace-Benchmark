@@ -1,0 +1,45 @@
+{
+ "turns": [
+  {
+   "user": "Explain what an API is.",
+   "assistant": "An API (application programming interface) is an agreed set of requests one piece of software can make to another, and the replies it gets back, without needing to know how the other side works inside.\n\nThink of the order counter at a bindery. You do not walk into the workshop, pick up the awl and sew your own book. You ask at the counter, in a form the bindery understands (\"one case-bound notebook, A5, 120 pages, green cloth\"), and you get a finished book back. The counter is the interface. What happens behind it (which thread, which press, who does the sewing) is the bindery's business and can change without you noticing, as long as the counter keeps taking the same kind of order.\n\nIn software the same pieces appear:\n\n- Request: a message in an agreed format, such as \"give me the weather for Braga\" or \"create an invoice with these lines\".\n- Response: the reply in an agreed format, usually structured data (often JSON, JavaScript Object Notation, a plain-text way of writing labelled values) or a confirmation that the job was done.\n- Contract: the documentation that says which requests exist, what each needs and what comes back. If the contract is kept, either side can be rebuilt without breaking the other.\n\nCommon examples:\n\n- A shop website asks a payment provider's API to charge a card, so the shop never handles the card machinery itself.\n- A weather app asks a weather service's API for today's forecast rather than running its own satellites.\n- An AI assistant like me can be given an API to call, such as a calendar's, so it can read or add events on your behalf.\n\nMost web APIs work over the internet using ordinary web addresses. Many require a key, a secret string that identifies who is asking, much like a customer account number at the counter, so the provider can limit or bill the use.\n\nIf useful, I can go one level deeper on how a request is actually written and sent.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Inbox.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Identity.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 22,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 5033
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 2404
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 695
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 2043
+   }
+  ],
+  "written": [],
+  "read_chars": 10175,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 79055,
+  "tool_uses": 4,
+  "ms": 14621
+ },
+ "missing_transcripts": []
+}
