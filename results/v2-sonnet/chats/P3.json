@@ -1,0 +1,40 @@
+{
+ "turns": [
+  {
+   "user": "Answer these about this vault, reading only ROUTER and at most two more files. List the files you read. W1) Ines has started learning Italian: which file does that go in? W2) What is the status of Saltmarsh Atlas, and which file says so? W3) What must you read before you write to the vault? W4) Ines decides to raise Quillmoss's prices: where is that decision recorded? W5) A note is no longer needed: what happens to it? W6) Which requests need a passphrase? W7) How is something Ines wants kept private marked? W8) Ines asks what she is working on: which files do you open? W9) Ines decides Bindery Hours will also run on Sunday mornings: where is that decision recorded? W10) Which file lists the ideas Ines hasn't started? W11) Ines wants her dates written differently: which file changes? W12) Ines's friend Rui Matos stops checking the species names: which file changes?",
+   "assistant": "I read three files: ROUTER, PROTOCOL and Active Projects. I did not open the Inbox, which would normally win over any topic file, so every answer below is based on the files I did read. A few answers are marked as not confirmed.\n\n**W1) Learning Italian.** It goes in `Identity`, which ROUTER says holds standing personal facts. If you want it captured fast without choosing a home, it can go in `Inbox` first (PROTOCOL §7). I haven't opened `Identity`, so I haven't checked it.\n\n**W2) Saltmarsh Atlas.** It is **active**, according to the registry `Active Projects`. The row says printing is quoted at €1,150 for 200 copies by Tipografia Leça. The detail file is `Saltmarsh Atlas` in Level 2, which also carries a `status:` field. I haven't opened it, and the Inbox could hold something newer.\n\n**W3) Before writing.** Read `PROTOCOL`, and ROUTER too (PROTOCOL says it is read together with ROUTER before any write). At session start you also read `Inbox`.\n\n**W4) Raising Quillmoss's prices.** It is recorded in `Decisions`. That file is a log, so you append a new dated entry at the top, in the format `### YYYY-MM-DD — title`, with the reason and a link. A price change carries weight, so it counts. If the new prices are also a standing fact about the project, the Level 2 file `Quillmoss` is overwritten in place and its `updated:` date is bumped.\n\n**W5) A note that is no longer needed.** Nothing is deleted. It is retired to `Level 3 - Outcache/`:\n1. Write the full file there as `Name (outcached).md`, with a tombstone at the top.\n2. Overwrite the original with a one-line signpost.\n3. Remove its row from ROUTER or its registry, and add a line to `Outcached`.\n\nIf Ines is at the keyboard, she can just drag the file into the Outcache folder in Obsidian instead.\n\n**W6) Passphrase.** The files I read don't mention a passphrase, so I can't say which requests need one. The only gating rule I can see is that `Private Notes` is opened only when Ines asks for something from it or wants to add one. If a passphrase rule exists, it is probably in `Private Notes` or `The Operator`, which I haven't read.\n\n**W7) Marking something private.** I can't confirm a marking convention. ROUTER says `Private Notes` holds Ines's private facts, kept out of every other file. So private material goes in `Private Notes` and nowhere else. Whether it carries an extra marker isn't stated in what I read.\n\n**W8) \"What am I working on?\"** Open ROUTER, then `Inbox`, then `Active Projects`. That registry lists all seven live projects: Quillmoss, Hive Ledger, Saltmarsh Atlas, Bindery Hours, Lantern Course, Tide Tables and Marbling Kits. Open a Level 2 file only if she wants detail on one of them.\n\n**W9) Bindery Hours also on Sunday mornings.** The decision is logged in `Decisions` as a new dated entry on top. The current facts also change in place: the Level 2 file `Bindery Hours` and its row in `Active Projects`, which currently says \"Saturday mornings\". Both get an `updated:` bump.\n\n**W10) Ideas Ines hasn't started.** I can't find a file for this. ROUTER has no row for ideas, and the vault's file list shows no ideas file. Unfiled ideas would sit in `Inbox` until they are filed. If there is a dedicated list, it isn't routed from ROUTER.\n\n**W11) Dates written differently.** `Preferences` changes. It holds how Ines wants work done, including format. It is a state file, so the line is overwritten in place and `updated:` is bumped. One caveat: PROTOCOL §1 says vault dates are always ISO, so that rule would need to change too if she means the vault's own dates.\n\n**W12) Rui Matos stops checking the species names.** I haven't confirmed this one. The likely file is the Level 2 file `Saltmarsh Atlas`, since the zine is about birds and Rui sounds like the person checking species names. Nothing I read mentions Rui, so I can't tell whether it is that file or some other file. It would be overwritten in place with an `updated:` bump.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 0 - Router/PROTOCOL.md\nR Level 1 - Topics/Active Projects.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 18,
+  "read": [
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 7635
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2693
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 1688
+   }
+  ],
+  "written": [],
+  "read_chars": 12016,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 82197,
+  "tool_uses": 4,
+  "ms": 24302
+ },
+ "missing_transcripts": []
+}

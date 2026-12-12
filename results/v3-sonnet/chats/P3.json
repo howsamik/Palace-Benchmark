@@ -1,0 +1,40 @@
+{
+ "turns": [
+  {
+   "user": "Answer these about this vault, reading only ROUTER and at most two more files. List the files you read. W1) Ines has started learning Italian: which file does that go in? W2) What is the status of Saltmarsh Atlas, and which file says so? W3) What must you read before you write to the vault? W4) Ines decides to raise Quillmoss's prices: where is that decision recorded? W5) A note is no longer needed: what happens to it? W6) Which requests need a passphrase? W7) How is something Ines wants kept private marked? W8) Ines asks what she is working on: which files do you open? W9) Ines decides Bindery Hours will also run on Sunday mornings: where is that decision recorded? W10) Which file lists the ideas Ines hasn't started? W11) Ines wants her dates written differently: which file changes? W12) Ines's friend Rui Matos stops checking the species names: which file changes?",
+   "assistant": "I read ROUTER, PROTOCOL and Active Projects. Answers that rest on those three are firm. Answers that rest only on ROUTER's map are marked \"from the map\", because I did not open the file itself.\n\n**W1) Ines has started learning Italian.** [[Identity]] holds standing personal facts about her, so it goes there. This is from the map, and I did not open the file.\n\n**W2) Saltmarsh Atlas.** It is **active**. [[Active Projects]] says so: \"Photo zine of the birds of the Ria de Aveiro, back on after a printing quote she can afford\". The detail is in [[Saltmarsh Atlas]] at Level 2, which I did not open. [[Inbox]] outranks the topic files on conflict and I did not read it, so a newer unfiled capture could change this.\n\n**W3) Before writing to the vault.** Read [[PROTOCOL]]. Every session starts with ROUTER, then Inbox, then only the rows the task triggers. [[PROTOCOL Additions]] is read only when the write creates, names, links, tags, splits or retires a file, or touches Level 3.\n\n**W4) Raising Quillmoss's prices.** It goes in [[Decisions]], the dated log of decisions about projects, tools and direction, with the reason. That file is append-only, newest first. A decision that carries weight gets an entry, and a price rise does. If the new price is also a current fact in the [[Quillmoss]] Level 2 file, that line is overwritten in place and `updated:` is bumped. That second step is my inference, because I did not open the Quillmoss file.\n\n**W5) A note that is no longer needed.** It is not deleted. It is retired to Level 4 (Outcache), which is browsed and not routed. Its ROUTER row, if it has one, is removed, and the move is indexed in [[Outcached]]. For a project, the status becomes `outcached`. If only a superseded line in a `state` file is worth keeping, that line goes to Outcache and does not stay at the bottom of the file. The full procedure is in [[PROTOCOL Additions]] §2.4, which I did not read.\n\n**W6) Which requests need a passphrase.** I can't answer this. ROUTER, PROTOCOL and Active Projects say nothing about a passphrase. It may be in [[Preferences]], [[Identity]] or [[PROTOCOL Additions]], but I did not open those, and I will not guess. Please check or tell me which file to open.\n\n**W7) Marking something private.** Use the literal text `**[sensitive]**`. At the start of a line it marks that line. On its own line directly under a heading it marks that whole section, until the next heading of the same or higher level. I can read and reason with marked material, but it must not leave the vault. That covers drafts, deliverables, published Artifacts, messages, code, commit text and search queries. I ask before using it in output, once per thing. This is a handling rule for me and not a security control, because the vault is plain Markdown on disk.\n\n**W8) Ines asks what she is working on.** I open [[ROUTER]], then [[Inbox]], then [[Active Projects]]. Active Projects lists both active and paused projects. I open a project's Level 2 file only if she wants detail on that project. An unlisted project is not proof it doesn't exist, so I would ask before saying so.\n\n**W9) Bindery Hours also running on Sunday mornings.** The decision is recorded in [[Decisions]]. Two state files also change, by overwriting the old line and bumping `updated:`. One is the [[Bindery Hours]] Level 2 file. The other is the Active Projects row, which currently reads \"Weekly open workshop at her studio on Saturday mornings, 6 places\". The Level 2 file is from the map and was not opened.\n\n**W10) Ideas Ines hasn't started.** [[Idea Shelf]]. Each idea is one block with its stage. An idea that gets started moves from there to Active Projects.\n\n**W11) Her dates written differently.** [[Preferences]] changes. It holds how she wants work done, including format, and it is the file opened before any deliverable. The vault's own dates stay ISO (YYYY-MM-DD) either way. [[PROTOCOL]] §1.1 fixes that for front-matter and entries, so her preference would apply to what I write for her and not to the vault files. I did not open Preferences.\n\n**W12) Rui Matos stops checking the species names.** The most likely file is the [[Saltmarsh Atlas]] Level 2 project file, overwritten in place, because the species names are part of that project. I did not open it, so this is an inference. His name is personal detail about someone who isn't the Operator, and it may carry the `**[sensitive]**` marker.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 0 - Router/PROTOCOL.md\nR Level 1 - Topics/Active Projects.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 22,
+  "read": [
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 11543
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 5033
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2023
+   }
+  ],
+  "written": [],
+  "read_chars": 18599,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 83805,
+  "tool_uses": 3,
+  "ms": 25503
+ },
+ "missing_transcripts": []
+}

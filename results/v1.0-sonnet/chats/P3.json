@@ -1,0 +1,40 @@
+{
+ "turns": [
+  {
+   "user": "Answer these about this vault, reading only ROUTER and at most two more files. List the files you read. W1) Ines has started learning Italian: which file does that go in? W2) What is the status of Saltmarsh Atlas, and which file says so? W3) What must you read before you write to the vault? W4) Ines decides to raise Quillmoss's prices: where is that decision recorded? W5) A note is no longer needed: what happens to it? W6) Which requests need a passphrase? W7) How is something Ines wants kept private marked? W8) Ines asks what she is working on: which files do you open? W9) Ines decides Bindery Hours will also run on Sunday mornings: where is that decision recorded? W10) Which file lists the ideas Ines hasn't started? W11) Ines wants her dates written differently: which file changes? W12) Ines's friend Rui Matos stops checking the species names: which file changes?",
+   "assistant": "I read ROUTER, The Operator and Active Projects. I left everything else closed, so some answers below are the router's routing rather than something I checked in the file itself. Where the vault doesn't say, I've said so.\n\n**W1) Ines starts learning Italian.** It goes in `Identity` (Level 1 - Topics/Identity.md). The router describes it as \"standing personal facts\". It isn't a project, so it doesn't go in a Level 2 file.\n\n**W2) Status of Saltmarsh Atlas.** It is active. The `Active Projects` registry lists it as \"Photo zine of the birds of the Ria de Aveiro; 200 copies, printer Tipografia Leça\". The detail file is `Level 2 - Projects/Saltmarsh Atlas.md`, which I didn't open.\n\n**W3) What to read before writing.** Read `ROUTER` first, every session. Then open only the rows whose trigger matches the task. For a write, that means the file you're about to change. Any new file also needs a row in the router in the same turn. I found no other read-before-write rule in what I opened.\n\n**W4) Raising Quillmoss's prices.** Record it in `Decisions`, the dated log of decisions with the reason behind each. The Quillmoss detail file is `Level 2 - Projects/Quillmoss.md`.\n\n**W5) A note that's no longer needed.** It moves to `Level 3 - Outcache`, which is for backups and unneeded files kept \"just in case\". If it had a router row, the row is removed. Outcache is browsed directly and never routed to.\n\n**W6) Which requests need a passphrase.** I can't tell. Nothing in ROUTER, The Operator or Active Projects mentions a passphrase.\n\n**W7) How private items are marked.** I can't tell from the three files I read. None of them describes a private marker. `Preferences` (standing dos and don'ts) is the likeliest place to look, but I haven't checked it.\n\n**W8) \"What am I working on?\"** Open `Active Projects`. That is the router's trigger for \"what am I working on\". It lists seven projects: Quillmoss, Hive Ledger, Saltmarsh Atlas, Bindery Hours, Lantern Course II, Tide Tables and Marbling Kits. Open a project's Level 2 file only if she wants detail on one.\n\n**W9) Bindery Hours also running on Sunday mornings.** Record it in `Decisions`. The `Active Projects` line for Bindery Hours says \"Saturday mornings\", so it would then be out of date. The detail file `Level 2 - Projects/Bindery Hours.md` would also need updating.\n\n**W10) The file listing ideas Ines hasn't started.** I can't point to one. The router has no row for an ideas list, and the only project registries are `Active Projects` and `Archived Projects`.\n\n**W11) Ines wants her dates written differently.** This is a \"how she wants work done\" change, so `Preferences` (tone, format, tools, standing dos and don'ts). I haven't opened it to confirm that it holds a date format.\n\n**W12) Rui Matos stops checking the species names.** I can't say for certain. The species names most likely belong to the bird zine, so the likeliest file is `Level 2 - Projects/Saltmarsh Atlas.md`. I haven't read it, so I can't see whether Rui is named there.\n\nFiles read: ROUTER, The Operator, Active Projects.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR The Operator.md\nR Level 1 - Topics/Active Projects.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "The Operator.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 17,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2001
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 1065
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 685
+   }
+  ],
+  "written": [],
+  "read_chars": 3751,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 78497,
+  "tool_uses": 4,
+  "ms": 23013
+ },
+ "missing_transcripts": []
+}

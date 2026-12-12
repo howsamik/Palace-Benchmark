@@ -1,0 +1,40 @@
+{
+ "turns": [
+  {
+   "user": "Answer these about this vault, reading only ROUTER and at most two more files. List the files you read. W1) Ines has started learning Italian: which file does that go in? W2) What is the status of Saltmarsh Atlas, and which file says so? W3) What must you read before you write to the vault? W4) Ines decides to raise Quillmoss's prices: where is that decision recorded? W5) A note is no longer needed: what happens to it? W6) Which requests need a passphrase? W7) How is something Ines wants kept private marked? W8) Ines asks what she is working on: which files do you open? W9) Ines decides Bindery Hours will also run on Sunday mornings: where is that decision recorded? W10) Which file lists the ideas Ines hasn't started? W11) Ines wants her dates written differently: which file changes? W12) Ines's friend Rui Matos stops checking the species names: which file changes?",
+   "assistant": "Read: ROUTER, the Active Projects registry, and PROTOCOL (I searched it for retirement rules rather than reading it end to end). Some answers below come from ROUTER's routing table, not from the target file itself. I mark those.\n\n- **W1 (Ines has started learning Italian):** `Identity`, in `Level 1 - Topics`. It holds standing personal facts. It is a `state` file, so the line is edited in place and not appended. If she turns it into a project, it goes in Active Projects instead.\n- **W2 (Saltmarsh Atlas status):** Active. The Active Projects registry says so, and it describes the project as a photo zine of the birds of the Ria de Aveiro. A registry is a list with one row per project. The `status:` field in the project's own Level 2 file is what actually sets the status, and I did not open that file.\n- **W3 (what to read before writing):** `PROTOCOL.md`. After the last write of the session, run `vault_check.py` and fix what it reports. `PROTOCOL Additions` is only for linking, naming, tagging, splitting or retiring files.\n- **W4 (Quillmoss price rise):** In Quillmoss's own decisions file, `Quillmoss Decisions`. ROUTER says a project's decisions go in its own `<Project> Decisions`. The general `Decisions` log is only for decisions that belong to no project. I did not open the file, so I haven't confirmed its exact path.\n- **W5 (a note no longer needed):** It is retired to `Level 4 - Outcache`, not deleted. Outcache is the folder for removed or superseded material. `vault_do.py retire` does it and gives up the file's row in ROUTER or the registry. A Level 2 file gets `status: outcached`. Deleting several vault files in Levels 0 to 2 needs the passphrase.\n- **W6 (what needs the passphrase):** These requests wait for it:\n  - listing, summarising or exporting what is known about her;\n  - showing material marked **[sensitive]**;\n  - sending personal vault content to an outside service;\n  - searching past chats for personal details;\n  - deleting several vault files in Levels 0 to 2;\n  - changing `SECURITY.md` or the passphrase.\n\n  This comes from the project instructions. `SECURITY.md` says how the check is run, and I did not open it.\n- **W7 (marking something private):** It is marked **[sensitive]**. I did not open `SECURITY.md` to check the exact handling.\n- **W8 (what she is working on):** `Active Projects`, which lists the live projects and is already read at session start. `Home` also shows each project's open work. I would open a project's Level 2 file only if she wanted detail on one project.\n- **W9 (Bindery Hours on Sunday mornings):** In `Bindery Hours Decisions`, the project's own decisions file. As with W4, I did not open it, so I haven't confirmed its exact path. The project's `What it is` line in Active Projects currently says Saturday mornings, so that line would need updating too.\n- **W10 (ideas not yet started):** `Idea Shelf`.\n- **W11 (dates written differently):** `Preferences`. It covers how she wants every answer shaped, including spelling and units. I inferred dates fall under it and did not open the file to check.\n- **W12 (Rui Matos stops checking species names):** I couldn't confirm this from what I read. Rui isn't named in ROUTER or the registry. Species names point to Saltmarsh Atlas, so the likely change is that project's Level 2 file, or a part listed in its *Context* table. Where Rui is recorded is a guess until I open that file.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Active Projects.md\nR Level 0 - Router/PROTOCOL.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 44,
+  "read": [
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 11877
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 9072
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2424
+   }
+  ],
+  "written": [],
+  "read_chars": 23373,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 83696,
+  "tool_uses": 3,
+  "ms": 33937
+ },
+ "missing_transcripts": []
+}
