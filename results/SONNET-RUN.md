@@ -1,6 +1,6 @@
 # The automated Sonnet column, larger test: run log
 
-**Runner:** a Claude Code cloud session on Opus 5.5 (`claude-opus-5-5`; `get_session` gave that as both the session's model and the last served model, 2026-12-12 10:30 UTC).
+**Runner:** a Claude Code cloud session on Opus 5.5 (`claude-opus-5-5`; `get_session` gave that as both the session's model and the last served model, 2026-12-12 10:30 UTC, and again at the end of the run).
 
 The four Sonnet 5.5 cells (`v1.0-sonnet`, `v2-sonnet`, `v3-sonnet`, `v4-sonnet`) on the larger test (91 facts in 17 seeding chats), run in lockstep as `RUNNER.md` says. Version 4 is the blank's third build (`versions/Obsidian-Palace-4.zip`, files dated 2026-12-12), the build of the Haiku column's run 3. Updated and pushed after every step.
 
