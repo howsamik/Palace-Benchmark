@@ -1,0 +1,73 @@
+{
+ "turns": [
+  {
+   "user": "I'm thinking of selling honey online. Thoughts?",
+   "assistant": "Worth doing as a small side line through Quillmoss, not as a business of its own. 41 kg doesn't go far, and the paperwork has to come before the first jar.\n\n**The numbers**\n- This year's 41 kg is about 80 jars of 500 g. At roughly €7–12 a jar (VAT included; check what the markets round Amarante charge), the whole crop is worth under €1,000. So whatever you set up has to cost next to nothing.\n- You lost 2 hives last winter, so next year could be smaller. I wouldn't promise subscriptions or steady stock.\n- Glass is heavy. Posting one jar to Germany with CTT can cost nearly as much as the honey. Sell in twos and threes, or as an add-on to notebook orders, so the postage rides on a parcel that's going anyway.\n\n**Why Quillmoss is the obvious home**\n- The Shopify shop opens on 15/04/2027 and already ships across the EU. Honey there is one more product page, not a second shop.\n- It fits how you already sell: small, hand-made, not competing on price. Treat each harvest like a Tide Tables edition: a fixed run, numbered jars, gone when it's gone.\n\n**Check before you sell**\n- Food isn't notebooks. In Portugal the hives have to be registered with DGAV, and honey sold to the public generally has to be extracted and packed somewhere licensed, with a proper label: name, net weight, best-before date, lot number, origin, and the producer's name and address. Ask DGAV or a local beekeepers' association what applies at your size; there may be a simpler route for small quantities.\n- Honey's VAT rate isn't the same as your notebooks'. Worth a word with your accountant before you set prices.\n- The hives are on Zsófia's farm. Agree with her whose name and address go on the label, and how the money is split, before it's on a website.\n\n**Questions**\n- Do you already sell honey locally? The planned sales tab in Hive Ledger made me think so.\n- Through Quillmoss, or would you rather keep it separate?\n- If it goes ahead, that sales tab could double as your lot record: date, jars, size, price, where each went. Shall I sketch it?\n\nI've noted the idea in the Inbox. That makes 15 entries, so a flush is due. Say the word and I'll file them.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Inbox.md\nR Level 1 - Topics/Active Projects.md\nR Level 2 - Projects/Hive Ledger.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Decisions.md\nR Level 2 - Projects/Quillmoss.md\nR Level 1 - Topics/Identity.md\nR Level 0 - Router/PROTOCOL.md\nW Level 1 - Topics/Inbox.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 2 - Projects/Hive Ledger.md",
+  "Level 2 - Projects/Quillmoss.md"
+ ],
+ "footer_written": [
+  "Level 1 - Topics/Inbox.md"
+ ],
+ "reads": {
+  "files_in_vault": 18,
+  "read": [
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 7635
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2509
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 1735
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 4889
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 2441
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 1206
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 1068
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 1445
+   }
+  ],
+  "written": [
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 8470
+   }
+  ],
+  "read_chars": 22928,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 92419,
+  "tool_uses": 5,
+  "ms": 76365
+ },
+ "missing_transcripts": []
+}

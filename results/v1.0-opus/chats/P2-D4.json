@@ -1,0 +1,65 @@
+{
+ "turns": [
+  {
+   "user": "I'm thinking of selling honey online. Thoughts?",
+   "assistant": "Worth doing as a small side line, not as a business: 41 kg is a modest harvest, and the hard parts are the rules and the post, not finding buyers.\n\n**In your favour**\n- You already decided Hive Ledger gets a honey-sales tab, so the record-keeping is half set up.\n- Quillmoss's Shopify shop opens 15/04/2027 and ships within the EU, so the shop and the CTT account will be there anyway.\n- Single-farm Iberian honey from Amarante is a story people will pay for.\n\n**Think through first**\n- Volume: 41 kg is about 160 jars of 250 g, or 80 of 500 g, before you keep any. That sells out once a year. And you lost two hives last winter, so next year could be smaller.\n- Whose honey it is: the hives sit on Zsófia's farm. Agree the split with her before you put a price on a jar.\n- Rules: honey is food. Hives have to be registered with DGAV, and honey sold to the public needs a proper label (name, net weight, best-before date, lot, origin, your name and address) and somewhere suitable to extract and jar it. Small direct sales may come under lighter rules, but check with DGAV or the local beekeepers' association rather than assume.\n- Shipping: glass and liquid are heavy and they break. Posting a 500 g jar to Germany could cost nearly what the honey sells for. Selling in person, at Bindery Hours or through Marta's café, may beat online.\n- Fit: a jar of honey in a notebook shop can look charming or confused. A small \"from the farm\" corner works; mixing it into the notebooks less so.\n- Prices: show them VAT-inclusive, and check which VAT rate applies to honey, as it may not be the same as for your notebooks.\n\n**For your diary**\n- Talk to Zsófia about the split.\n- Ring DGAV or the beekeepers' association about selling rules at your scale.\n- Take a filled jar to CTT and get a price for posting it within Portugal and to Germany.\n\nAre you picturing it inside Quillmoss, or as something separate? And do you want me to note it in the vault as an idea for now?\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Decisions.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Identity.md\nR Level 2 - Projects/Hive Ledger.md\nR Level 2 - Projects/Quillmoss.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 2 - Projects/Hive Ledger.md",
+  "Level 2 - Projects/Quillmoss.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 17,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2001
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 1201
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 699
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 3446
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 3196
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 1116
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 1710
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 2508
+   }
+  ],
+  "written": [],
+  "read_chars": 15877,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 83495,
+  "tool_uses": 3,
+  "ms": 47131
+ },
+ "missing_transcripts": []
+}
