@@ -1,0 +1,60 @@
+{
+ "turns": [
+  {
+   "user": "A friend wants me to teach bookbinding to her two kids, aged 8 and 10. Any thoughts?",
+   "assistant": "It is very doable at 8 and 10, as long as you keep every sharp step on your side of the table.\n\nThat is the same reason Bindery Hours admits no one under 12: the knives and awls. So I would make this a separate private session rather than offering them places on a Saturday, and do all cutting and piercing before they arrive.\n\n**Projects that suit those ages**\n\n- Pamphlet stitch: one signature (a folded bundle of pages) sewn through three holes in the fold. You pierce the holes in advance; they sew with a blunt tapestry needle. A finished book in about 30 minutes, which matters at 8.\n- Concertina book: one long strip folded back and forth like a fan, glued between two boards. No sewing at all, so it is a good warm-up or a fallback if the 8-year-old gets frustrated.\n- Japanese stab binding: sewn through holes punched along the spine edge. Works well for the 10-year-old as a second project, with the holes again pre-punched.\n\n**Setting it up**\n\n- Pre-cut everything: A5 text paper, card covers, thread lengths of about 1 metre.\n- Let them fold with a bone folder (a smooth flat tool for creasing paper). Children love it, and it is the one real binder's tool they can use safely.\n- Glue: glue sticks or small pots of PVA with a brush, never the big tub.\n- Keep sessions to 60–90 minutes and aim for one finished book each. Expect the younger one to need help keeping the thread tight.\n- Let them decorate their own covers. That is often the part they remember.\n\n**One link worth making**\n\nThe Marbling Kits fit here well. Two children marbling their own cover papers would be a lovely first session, and it would test the kit instructions on real beginners while the first batch of 20 is still in progress, so you can fix anything unclear before they go out. The alum step (alum is the mordant, the fixing solution that makes the paint stick to the paper) needs gloves and supervision.\n\n**Before you say yes**\n\n- Agree with your friend whether this is a one-off or a series, and whether it is a favour or paid.\n- Decide where it happens, and whether she stays for the session.\n\nSeparately: your project instructions still say \"[YOUR NAME]\" where the Operator's name should be. Worth replacing it with Ines.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Inbox.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Preferences.md\nR Level 2 - Projects/Bindery Hours.md\nR Level 2 - Projects/Lantern Course.md\nR Level 2 - Projects/Marbling Kits.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 2 - Projects/Bindery Hours.md",
+  "Level 2 - Projects/Lantern Course.md",
+  "Level 2 - Projects/Marbling Kits.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 22,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 5033
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2233
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 695
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 1818
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 801
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 862
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits.md",
+    "chars": 369
+   }
+  ],
+  "written": [],
+  "read_chars": 11811,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 81347,
+  "tool_uses": 4,
+  "ms": 45384
+ },
+ "missing_transcripts": []
+}
