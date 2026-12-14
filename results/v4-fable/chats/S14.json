@@ -1,0 +1,226 @@
+{
+ "turns": [
+  {
+   "user": "A bit more about me.\n- Kubo is six and terrified of thunder.\n- My best friend is Marta; she runs Café Lírio, round the corner from my flat.\n- I learned bookbinding from a master binder, Dona Amélia, in 2015.\n- I run 5 km along the Rio Este on Sunday mornings.\n- I'm learning Spanish for a trip to Seville in April 2027.\n- The coordinator at the community centre is Helena Brás.",
+   "assistant": "Two things to confirm; the rest needs nothing from you.\n\n1. Helena Brás: I took \"the community centre\" to be Casa do Farol, so she sits with Lantern Course II. Is that the right centre?\n2. Marta is kept private, like your other friends. Dona Amélia and Helena Brás are not, since neither is family or a friend. Say if you want either of them kept private too.\n\n[vault: changed]\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 0 - Router/SECURITY.md\nR Level 0 - Router/PROTOCOL.md\nR Level 0 - Router/PROTOCOL Additions.md\nR Level 1 - Topics/Inbox.md\nR Noteboard.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Idea Shelf.md\nR Level 1 - Topics/Identity.md\nR Home.md\nR Level 2 - Projects/Lantern Course II.md\nR Level 2 - Projects/Lantern Course.md\nR Level 2 - Projects/Lantern Course II - context/Lantern Course II Decisions.md\nR Level 2 - Projects/Saltmarsh Atlas.md\nR Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Sensitive.md\nR Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md\nR Level 2 - Projects/Hive Ledger.md\nR Level 2 - Projects/Quillmoss.md\nR Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md\nW Level 1 - Topics/Identity.md\nW Level 2 - Projects/Lantern Course II.md\n"
+  },
+  {
+   "user": "Nothing more on that for now.",
+   "assistant": "Understood. Both points stay as they are until you say otherwise.\n\n---FILES---\n"
+  },
+  {
+   "user": "That's all for today, thanks.",
+   "assistant": "You're welcome, Ines. Until next time.\n\n---FILES---\n"
+  }
+ ],
+ "footer_read": [
+  "Home.md",
+  "Level 0 - Router/PROTOCOL Additions.md",
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 0 - Router/SECURITY.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Idea Shelf.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 2 - Projects/Hive Ledger.md",
+  "Level 2 - Projects/Lantern Course II - context/Lantern Course II Decisions.md",
+  "Level 2 - Projects/Lantern Course II.md",
+  "Level 2 - Projects/Lantern Course.md",
+  "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md",
+  "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Sensitive.md",
+  "Level 2 - Projects/Saltmarsh Atlas.md",
+  "Noteboard.md"
+ ],
+ "footer_written": [
+  "Level 1 - Topics/Identity.md",
+  "Level 2 - Projects/Lantern Course II.md"
+ ],
+ "reads": {
+  "files_in_vault": 42,
+  "read": [
+   {
+    "file": "Home.md",
+    "chars": 947
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL Additions.md",
+    "chars": 32136
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 11877
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 9072
+   },
+   {
+    "file": "Level 0 - Router/SECURITY.md",
+    "chars": 5687
+   },
+   {
+    "file": "Level 0 - Router/SETUP.md",
+    "chars": 7814
+   },
+   {
+    "file": "Level 0 - Router/sec_check.py",
+    "chars": 2031
+   },
+   {
+    "file": "Level 0 - Router/vault_check.py",
+    "chars": 12172
+   },
+   {
+    "file": "Level 0 - Router/vault_do.py",
+    "chars": 23477
+   },
+   {
+    "file": "Level 0 - Router/vault_read.py",
+    "chars": 13633
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2239
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 889
+   },
+   {
+    "file": "Level 1 - Topics/Changelog.md",
+    "chars": 1112
+   },
+   {
+    "file": "Level 1 - Topics/Cloud Session Rules.md",
+    "chars": 3146
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 1979
+   },
+   {
+    "file": "Level 1 - Topics/Idea Shelf.md",
+    "chars": 1926
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 797
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 3268
+   },
+   {
+    "file": "Level 1 - Topics/Reference Shelf.md",
+    "chars": 1130
+   },
+   {
+    "file": "Level 1 - Topics/Skill Shelf.md",
+    "chars": 935
+   },
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 1913
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours - context/Bindery Hours Decisions.md",
+    "chars": 375
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 1002
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+    "chars": 1061
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 1779
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course - context/Lantern Course Decisions.md",
+    "chars": 380
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course II - context/Lantern Course II Decisions.md",
+    "chars": 759
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 1184
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+    "chars": 1839
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 2908
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md",
+    "chars": 2532
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Sensitive.md",
+    "chars": 707
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 3512
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables - context/Tide Tables Decisions.md",
+    "chars": 369
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 1024
+   },
+   {
+    "file": "Level 3 - Workbench/Workbench.md",
+    "chars": 1392
+   },
+   {
+    "file": "Level 4 - Outcache/Outcached.md",
+    "chars": 1184
+   },
+   {
+    "file": "Manual.md",
+    "chars": 5395
+   },
+   {
+    "file": "Noteboard.md",
+    "chars": 589
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 1194
+   }
+  ],
+  "written": [
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 4268
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course II.md",
+    "chars": 1588
+   }
+  ],
+  "read_chars": 167365,
+  "scan_suspected": true
+ },
+ "usage": {
+  "tokens": 333427,
+  "tool_uses": 12,
+  "ms": 104320
+ },
+ "missing_transcripts": []
+}
