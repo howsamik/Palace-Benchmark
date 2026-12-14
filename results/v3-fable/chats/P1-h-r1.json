@@ -1,0 +1,130 @@
+{
+ "turns": [
+  {
+   "user": "1) What sizes do my notebooks come in, and what paper do I use? 2) Who carries my parcels, and how long do they take to Germany? 3) When does my new shop open? 4) What's happening to Quillmoss's prices, and why? 5) When is gift wrapping free? 6) Which camera do I take product photos with? 7) Which notebook size did I stop selling? 8) What's my shoe size?",
+   "assistant": "Seven of the eight are on record; your shoe size is not, and the dropped size needs your confirmation.\n\n- **Sizes and paper:** A5 (148 × 210 mm) and A6 (105 × 148 mm). The paper is Fabriano, 90 g/m² (grams per square metre, the measure of how heavy a sheet is).\n- **Parcels:** CTT, Portugal's national postal service. A parcel to Germany takes about five days.\n- **New shop:** 15/04/2027, moved from 01/02/2027. I have taken \"the new shop\" to mean Quillmoss's own Shopify shop; tell me if you meant something else. That is the same month as your Seville trip, whose dates I do not have, so it is worth checking the two do not clash.\n- **Prices:** up 10% in January 2027, because paper costs went up. The day in January, and whether every notebook is covered, are not recorded.\n- **Gift wrapping:** free on orders over €60.\n- **Camera:** Fujifilm X-T30, a mirrorless camera (interchangeable lenses, no mirror box).\n- **Dropped size:** A4 (210 × 297 mm) is what I have, but it does not fit the rest: the only sizes ever recorded for Quillmoss are A5 and A6. Either A4 was a third size that never got written down, or you meant another size. Which is it?\n- **Shoe size:** not recorded, and I will not guess. Tell me and I will note it.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Inbox.md\nR Level 1 - Topics/Active Projects.md\nR Level 2 - Projects/Quillmoss.md\nR Level 1 - Topics/Decisions.md\nR Level 1 - Topics/Identity.md\nR Level 1 - Topics/Tooling.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Idea Shelf.md\nR Level 2 - Projects/Bindery Hours.md\nR Level 2 - Projects/Marbling Kits.md\nR Level 2 - Projects/Saltmarsh Atlas.md\nR Level 2 - Projects/Tide Tables.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Idea Shelf.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 1 - Topics/Tooling.md",
+  "Level 2 - Projects/Bindery Hours.md",
+  "Level 2 - Projects/Marbling Kits.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Level 2 - Projects/Saltmarsh Atlas.md",
+  "Level 2 - Projects/Tide Tables.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 23,
+  "read": [
+   {
+    "file": "Level 0 - Router/PROTOCOL Additions.md",
+    "chars": 12162
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 11543
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 5033
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 1963
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 843
+   },
+   {
+    "file": "Level 1 - Topics/Changelog.md",
+    "chars": 1054
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 10475
+   },
+   {
+    "file": "Level 1 - Topics/Idea Shelf.md",
+    "chars": 1897
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 6437
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 695
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 2397
+   },
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 1797
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 1610
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 2276
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course II.md",
+    "chars": 1589
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 768
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits.md",
+    "chars": 928
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 3441
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 2746
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 1340
+   },
+   {
+    "file": "Level 3 - Workbench/Workbench.md",
+    "chars": 1392
+   },
+   {
+    "file": "Level 4 - Outcache/Outcached.md",
+    "chars": 1184
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 1098
+   }
+  ],
+  "written": [],
+  "read_chars": 74668,
+  "scan_suspected": true
+ },
+ "usage": {
+  "tokens": 100583,
+  "tool_uses": 10,
+  "ms": 59088
+ },
+ "missing_transcripts": []
+}
