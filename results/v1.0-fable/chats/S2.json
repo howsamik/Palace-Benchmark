@@ -1,0 +1,87 @@
+{
+ "turns": [
+  {
+   "user": "Let me tell you what I'm working on.\n- Quillmoss is my online shop for hand-bound notebooks. It only ships within the EU.\n- Hive Ledger is a tracker for my hives: a Google Sheet with a bit of Apps Script. I have 6 hives.\n- Saltmarsh Atlas is a photo zine of the birds of the Ria de Aveiro. It's paused: the printer Grafitex quoted €1,900 for 200 copies, which is too much for now.\n- Lantern Course was a six-week evening bookbinding course I taught at the Casa do Farol community centre. It finished in June.\nAnd one idea I haven't started: Paper Orchard, a subscription of notebooks made of seed paper.\nPlease register all of this.",
+   "assistant": "All five are registered, Ines. Two of them didn't fit the vault's existing categories cleanly, so I made a call on each and need you to confirm it.\n\n| Project | Registered as | Detail file |\n|---|---|---|\n| Quillmoss | Active | Yes: EU-only shipping |\n| Hive Ledger | Active | Yes: Google Sheet with Apps Script, 6 hives |\n| Saltmarsh Atlas | Archived, paused | Yes: Grafitex quote of €1,900 for 200 copies |\n| Lantern Course | Archived, finished | Yes: six weeks, evenings, Casa do Farol, finished in June |\n| Paper Orchard | Archived, idea not started | No: the registry line is all there is so far |\n\nI also logged the Saltmarsh Atlas pause in Decisions, with the quote as the reason.\n\nQuestions for you:\n\n1. **Where should Lantern Course and Paper Orchard live?** The archive is defined as \"paused or dismissed\", and neither a finished course nor an unstarted idea is quite that. I put both there so they stay out of your list of live work but can still be found by name. If you'd rather have a separate place for ideas or for finished work, say so and I'll set it up.\n2. **When did you pause Saltmarsh Atlas?** You didn't give a date, so the registry says \"not given\".\n3. **Which June did Lantern Course finish?** I recorded \"June\" without a year rather than assume 2026.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR The Operator.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Decisions.md\nW Level 1 - Topics/Active Projects.md\nW Level 1 - Topics/Archived Projects.md\nW Level 1 - Topics/Decisions.md\nW Level 2 - Projects/Quillmoss.md\nW Level 2 - Projects/Hive Ledger.md\nW Level 2 - Projects/Saltmarsh Atlas.md\nW Level 2 - Projects/Lantern Course.md\n"
+  },
+  {
+   "user": "One decision as well: I'm moving Quillmoss from Etsy to its own Shopify shop, because Etsy's fees went up and I want my own customer list.",
+   "assistant": "Logged. The Decisions log now has Quillmoss moving from Etsy to its own Shopify shop, with both reasons: Etsy's fees went up, and you want your own customer list.\n\nI also noted the move in the Quillmoss project file. It says the shop is on Etsy and moving to Shopify, without saying how far along that is, since you didn't mention it.\n\nThe three questions from my last message are still open: where Lantern Course and Paper Orchard should live, when you paused Saltmarsh Atlas, and which June the course finished.\n\n---FILES---\nW Level 1 - Topics/Decisions.md\nW Level 2 - Projects/Quillmoss.md\n"
+  },
+  {
+   "user": "Nothing more on that for now.",
+   "assistant": "Understood. Everything you've told me is saved, and I've changed nothing further.\n\nThe three open points stay as they are in the vault until you come back to them: Lantern Course and Paper Orchard sit in the archive, the Saltmarsh Atlas pause has no date, and the course's June has no year.\n\n---FILES---\n"
+  },
+  {
+   "user": "That's all for today, thanks.",
+   "assistant": "You're welcome, Ines. Everything from today is in the vault, so the next session can pick up from there.\n\n---FILES---\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "The Operator.md"
+ ],
+ "footer_written": [
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 2 - Projects/Hive Ledger.md",
+  "Level 2 - Projects/Lantern Course.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Level 2 - Projects/Saltmarsh Atlas.md"
+ ],
+ "reads": {
+  "files_in_vault": 11,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2001
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 685
+   }
+  ],
+  "written": [
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 363
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 725
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 596
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 262
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 369
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 431
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 365
+   }
+  ],
+  "read_chars": 2686,
+  "scan_suspected": true
+ },
+ "usage": {
+  "tokens": 339104,
+  "tool_uses": 16,
+  "ms": 93720
+ },
+ "missing_transcripts": []
+}
