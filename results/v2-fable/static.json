@@ -1,0 +1,21 @@
+{
+ "version": "2",
+ "notes": 10,
+ "levels": 4,
+ "level_folders_missing": [],
+ "tools": 0,
+ "tool_lines": 0,
+ "commands": null,
+ "rule_files": 3,
+ "rule_chars": 11036,
+ "rule_sections": 8,
+ "entry_lines": 31,
+ "instructions_chars": 307,
+ "boot_files": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Inbox.md"
+ ],
+ "boot_chars": 3395,
+ "before_write_chars": 11030,
+ "setup_guide": false
+}
