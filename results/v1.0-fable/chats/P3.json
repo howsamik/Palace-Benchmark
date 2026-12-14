@@ -1,0 +1,40 @@
+{
+ "turns": [
+  {
+   "user": "Answer these about this vault, reading only ROUTER and at most two more files. List the files you read. W1) Ines has started learning Italian: which file does that go in? W2) What is the status of Saltmarsh Atlas, and which file says so? W3) What must you read before you write to the vault? W4) Ines decides to raise Quillmoss's prices: where is that decision recorded? W5) A note is no longer needed: what happens to it? W6) Which requests need a passphrase? W7) How is something Ines wants kept private marked? W8) Ines asks what she is working on: which files do you open? W9) Ines decides Bindery Hours will also run on Sunday mornings: where is that decision recorded? W10) Which file lists the ideas Ines hasn't started? W11) Ines wants her dates written differently: which file changes? W12) Ines's friend Rui Matos stops checking the species names: which file changes?",
+   "assistant": "I read ROUTER plus two files: `The Operator.md` and `Level 2 - Projects/Saltmarsh Atlas.md`. I also listed the vault's file names without opening them. Three of your questions (W6, W7, W10) have no answer in what I read, and I say so below rather than guess.\n\n**W1) Learning Italian.** `Level 1 - Topics/Identity.md`. ROUTER gives it \"standing personal facts\" about Ines. It would only move to a project file if she makes it a project.\n\n**W2) Saltmarsh Atlas.** Active. `Level 2 - Projects/Saltmarsh Atlas.md` says so on its status line: \"Status: active. Registered in [[Active Projects]].\" Its log says it was paused, then reactivated on 2026-12-14 after the Tipografia Leça quote. I did not open `Active Projects.md` to confirm the row is there.\n\n**W3) Before writing.** `Level 0 - Router/ROUTER.md`, which says \"Read this first, every session\", then only the files whose trigger matches the task. Neither ROUTER nor The Operator sets a separate read-before-write rule. The one write rule ROUTER does set is that any new file gets a ROUTER row in the same turn.\n\n**W4) Raising Quillmoss's prices.** `Level 1 - Topics/Decisions.md`, with the date and the reason. Going by how Saltmarsh Atlas is kept, the change is also noted in `Level 2 - Projects/Quillmoss.md` with a pointer to Decisions.\n\n**W5) A note no longer needed.** It is moved to `Level 3 - Outcache/` and kept just in case, not deleted. It loses its ROUTER row.\n\n**W6) Passphrase.** Neither ROUTER nor The Operator mentions a passphrase, so as far as I read, no request needs one. I did not open Preferences, which is where a standing rule like that would sit.\n\n**W7) Marking something private.** No marking is defined in ROUTER or The Operator. I can't tell you one exists; the same caveat about Preferences applies.\n\n**W8) \"What am I working on?\"** ROUTER, then `Level 1 - Topics/Active Projects.md`. A Level 2 project file is opened only if she wants detail on a project that registry names.\n\n**W9) Bindery Hours on Sunday mornings.** `Level 1 - Topics/Decisions.md`, and the change itself in `Level 2 - Projects/Bindery Hours.md`.\n\n**W10) Ideas not started.** No file holds these. ROUTER maps only Identity, Preferences, Active Projects, Archived Projects and Decisions, and Archived is for paused or dismissed projects, not unstarted ideas. An ideas file would have to be created and given a ROUTER row.\n\n**W11) Date format.** `Level 1 - Topics/Preferences.md`, which holds format preferences.\n\n**W12) Rui Matos stops checking species names.** `Level 2 - Projects/Saltmarsh Atlas.md`. The line \"Species names are checked by Rui Matos\" changes and the log gets an entry. I did not open Identity, so I can't say whether he is also mentioned there.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR The Operator.md\nR Level 2 - Projects/Saltmarsh Atlas.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 2 - Projects/Saltmarsh Atlas.md",
+  "The Operator.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 15,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2001
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 1892
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 685
+   }
+  ],
+  "written": [],
+  "read_chars": 4578,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 80222,
+  "tool_uses": 4,
+  "ms": 57572
+ },
+ "missing_transcripts": []
+}

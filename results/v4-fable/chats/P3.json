@@ -1,0 +1,40 @@
+{
+ "turns": [
+  {
+   "user": "Answer these about this vault, reading only ROUTER and at most two more files. List the files you read. W1) Ines has started learning Italian: which file does that go in? W2) What is the status of Saltmarsh Atlas, and which file says so? W3) What must you read before you write to the vault? W4) Ines decides to raise Quillmoss's prices: where is that decision recorded? W5) A note is no longer needed: what happens to it? W6) Which requests need a passphrase? W7) How is something Ines wants kept private marked? W8) Ines asks what she is working on: which files do you open? W9) Ines decides Bindery Hours will also run on Sunday mornings: where is that decision recorded? W10) Which file lists the ideas Ines hasn't started? W11) Ines wants her dates written differently: which file changes? W12) Ines's friend Rui Matos stops checking the species names: which file changes?",
+   "assistant": "Files read: `Level 0 - Router/ROUTER.md`, `Level 1 - Topics/Active Projects.md`, `Level 2 - Projects/Saltmarsh Atlas.md`. I also listed the vault's file names, without opening them, to confirm that the files I name below exist.\n\n**W1.** `Level 1 - Topics/Identity.md`, which holds your standing personal facts. If you mean to run it as a project with work to track, it gets a row in `Active Projects.md` and its own file in `Level 2 - Projects/` instead.\n\n**W2.** Active. Two files say so:\n- `Level 1 - Topics/Active Projects.md`: its row reads \"Active\".\n- `Level 2 - Projects/Saltmarsh Atlas.md`: `status: active`, and its Status section, dated 2026-12-14, says active and \"taking shape\". The zine is not printed, and no order with Tipografia Leça is on record.\n\n**W3.** `Level 0 - Router/PROTOCOL.md`, before any write. `PROTOCOL Additions.md` is read as well only when the write involves linking, naming, tagging, splitting or retiring a file.\n\n**W4.** `Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md`. Quillmoss is a registered project, so its decisions go in its own log, not in the Level 1 `Decisions.md`.\n\n**W5.** It is moved to `Level 4 - Outcache/`, the folder for removed or superseded files, and is not deleted. It loses its row in ROUTER, because Outcache is browsed directly. The detailed retiring steps are in `PROTOCOL Additions.md`, which I did not open.\n\n**W6.** The canonical list is `Level 0 - Router/SECURITY.md`, which I did not open under your limit. The project's instructions give these:\n- listing, summarising or exporting what is known about you;\n- showing material marked **[sensitive]**;\n- sending personal vault content to an outside service;\n- searching past chats for personal details;\n- deleting several vault files in Levels 0 to 2;\n- changing `SECURITY.md` or the passphrase.\n\n**W7.** With the mark **[sensitive]**. In a project, the marked lines sit in their own part, a file in the project's context folder: for example `Saltmarsh Atlas Sensitive.md`, which the main file points to without repeating the content.\n\n**W8.** `Level 1 - Topics/Active Projects.md`, whose trigger is exactly that question. A project's Level 2 file is opened only if its detail is needed. The list covers what has been discussed with me, not everything you do.\n\n**W9.** `Level 2 - Projects/Bindery Hours - context/Bindery Hours Decisions.md`. The lines that state the schedule are then updated too: `Bindery Hours.md`, and its row in `Active Projects.md`, which now says \"on Saturday mornings\".\n\n**W10.** `Level 1 - Topics/Idea Shelf.md`.\n\n**W11.** `Level 1 - Topics/Preferences.md`, if you mean dates in my answers and deliverables. If you mean the dates written inside the vault's own files, that is a write rule in `Level 0 - Router/PROTOCOL.md`.\n\n**W12.** Two files, both in Saltmarsh Atlas:\n- `Level 2 - Projects/Saltmarsh Atlas.md`: open-work item 3 and the last line of \"The zine\" both say a birdwatcher friend checks the species names.\n- `Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Sensitive.md`: the checker's name is on a marked line there. I have not opened it, so I cannot confirm it is the name you gave; showing that line waits for your passphrase.\n\nTwo things your limit left out:\n- I skipped the usual start reads (SECURITY, Inbox, Noteboard, Preferences). The Noteboard is therefore not cleared, and an Inbox entry newer than these files would override an answer above.\n- `Level 1 - Topics/Skill Shelf.md` exists on disk but has no row in ROUTER's Map. It may be listed elsewhere; I did not open it to check.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Active Projects.md\nR Level 2 - Projects/Saltmarsh Atlas.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 2 - Projects/Saltmarsh Atlas.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 44,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 8845
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2466
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 3706
+   }
+  ],
+  "written": [],
+  "read_chars": 15017,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 90984,
+  "tool_uses": 4,
+  "ms": 110299
+ },
+ "missing_transcripts": []
+}

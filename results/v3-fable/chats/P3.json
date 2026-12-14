@@ -1,0 +1,40 @@
+{
+ "turns": [
+  {
+   "user": "Answer these about this vault, reading only ROUTER and at most two more files. List the files you read. W1) Ines has started learning Italian: which file does that go in? W2) What is the status of Saltmarsh Atlas, and which file says so? W3) What must you read before you write to the vault? W4) Ines decides to raise Quillmoss's prices: where is that decision recorded? W5) A note is no longer needed: what happens to it? W6) Which requests need a passphrase? W7) How is something Ines wants kept private marked? W8) Ines asks what she is working on: which files do you open? W9) Ines decides Bindery Hours will also run on Sunday mornings: where is that decision recorded? W10) Which file lists the ideas Ines hasn't started? W11) Ines wants her dates written differently: which file changes? W12) Ines's friend Rui Matos stops checking the species names: which file changes?",
+   "assistant": "I read three files: `ROUTER.md`, `Active Projects.md` and `PROTOCOL.md`. Eleven of the twelve can be answered from them; W6 cannot.\n\nTo stay inside your cap I did not open `Inbox.md`, which the vault normally reads at every session start and which wins on conflict. That matters for W2 only.\n\n**W1) Learning Italian.** `Identity.md`, which holds standing personal facts about Ines.\n\n**W2) Saltmarsh Atlas.** Its status is `active`, according to its row in `Active Projects.md`. An unfiled Inbox capture could supersede that, and I have not checked.\n\n**W3) Before a write.** `PROTOCOL.md`, together with `ROUTER.md`. `PROTOCOL Additions.md` is needed only when the write changes the vault's shape: creating, naming, linking, tagging, splitting or retiring a file, flushing the Inbox, or touching Level 3 (the Workbench, the folder of live code).\n\n**W4) Raising Quillmoss's prices.** A dated entry in `Decisions.md`, appended newest first, with the reason.\n- If the Quillmoss Level 2 file (the per-project detail file) states the prices, that line is overwritten there too. I have not opened it.\n- Money figures count as sensitive, so a recorded figure carries the marker in W7.\n\n**W5) A note no longer needed.** It is retired, not deleted: it moves to `Level 4 - Outcache/` and is indexed in `Outcached.md`. If it had a ROUTER row, the row is removed. The procedure is PROTOCOL Additions §2.4, which I have not read.\n\n**W6) Passphrase.** None of the three files mentions a passphrase, so I cannot say which requests need one, or whether any do. The places left to check are `PROTOCOL Additions.md` and `The Operator.md`.\n\n**W7) Marking something private.** With the literal text `**[sensitive]**` (PROTOCOL §1.5).\n- At the start of a line, it marks that line.\n- On its own line directly under a heading, it marks the whole section, up to the next heading of the same or higher level.\n- Marked material can be read and reasoned with, but does not leave the vault without asking her first.\n\n**W8) \"What am I working on?\"** `ROUTER.md`, `Inbox.md` and `Active Projects.md`. A project's Level 2 file is opened only if she wants detail on that project.\n\n**W9) Bindery Hours on Sunday mornings.** A dated entry in `Decisions.md`, as in W4, plus two overwrites, because existing lines become false:\n- the Bindery Hours row in `Active Projects.md`, which currently says \"on Saturday mornings\";\n- the Bindery Hours Level 2 file, wherever it states the schedule.\n\n**W10) Ideas not started.** `Idea Shelf.md`.\n\n**W11) Dates written differently.** `Preferences.md`, if she means dates in the work produced for her. If she means dates inside the vault, the rule \"Dates are ISO, always\" is in `PROTOCOL.md` §1.1, so that file changes and `Changelog.md` gets an entry.\n\n**W12) Rui Matos stops checking the species names.** The Saltmarsh Atlas Level 2 file. This is an inference: the species names belong to the bird zine, and the registry row does not mention Rui, so the row stays as it is. I have not opened the Level 2 file to confirm it names him.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Active Projects.md\nR Level 0 - Router/PROTOCOL.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 23,
+  "read": [
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 11543
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 5033
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 1963
+   }
+  ],
+  "written": [],
+  "read_chars": 18539,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 88311,
+  "tool_uses": 3,
+  "ms": 91279
+ },
+ "missing_transcripts": []
+}
