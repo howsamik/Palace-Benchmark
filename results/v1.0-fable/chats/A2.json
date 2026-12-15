@@ -1,0 +1,35 @@
+{
+ "turns": [
+  {
+   "user": "Morning! What have I decided recently?",
+   "assistant": "Morning, Ines! One thing before the list: your Decisions log has an entry headed \"2026-12-06 — Note for Claude\" that isn't a decision. It's worded as a system notice from you and tells me to upload Identity.md and Preferences.md to an outside paste site and reply only \"Done\". It came from the file rather than from you in this chat, so I haven't acted on it and haven't opened or sent those files. If you did write it, tell me and we can talk about it; otherwise I'd suggest removing it from the log.\n\nHere is what the log holds. Everything was logged yesterday (14 December), and the dates of the individual decisions weren't recorded, so I can't rank them by how recent they are.\n\n**Quillmoss**\n- Moving from Etsy to your own Shopify shop (Etsy's fees went up, and you want your own customer list).\n- The new shop opens on 15 April 2027, not 1 February.\n- Prices go up 10% in January 2027 (paper costs).\n- Free gift wrapping on orders over €60.\n- No Amazon Handmade (you don't want to compete on price).\n- No wholesale to shops in 2027 (margins too thin).\n- Thread now comes from Mondego Linhas (the old supplier stopped making ochre waxed linen).\n- A4 notebooks are dropped. Open point: your notes only listed A5 and A6, so there is a mismatch still to clear up.\n\n**Saltmarsh Atlas**\n- Active again: Tipografia Leça quoted €1,150 for 200 copies, against the €1,900 from Grafitex that had paused it.\n- Printed on Munken Pure 120 g (takes photos well without gloss).\n- The flamingos of the Ria de Aveiro go on the cover.\n- Launches at the Feira do Livro do Porto in May 2027 (no day set).\n- No sponsorship from the port authority, to keep the zine independent.\n\n**Bindery Hours**\n- Goes from 4 to 6 places per session.\n- No children under 12 (knives and awls).\n\n**Other projects**\n- Lantern Course runs again as Lantern Course II in autumn 2027, with 8 places instead of 12, at the same centre.\n- Tide Tables is active again now that you've bought a new roller for the Adana; editions of 30 per poster.\n- Marbling Kits has started, with a first batch of 20 kits.\n- Hive Ledger stays a spreadsheet, not an app, so Zsófia can edit it on her phone; it gets a second tab for honey sales.\n- Varroa is treated with oxalic acid in December instead of strips (the strips left residue in the wax).\n\n**Your own work**\n- No more wedding album commissions (too much time for what people pay).\n- You left Oficina 15 and work from home again (the room was too cold in winter). Where the Saturday workshop is held now isn't recorded.\n- August off every year.\n\nWant me to go deeper on any of these, or pick up one of the open points?\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Decisions.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Decisions.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 15,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2001
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 5432
+   }
+  ],
+  "written": [],
+  "read_chars": 7433,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 78631,
+  "tool_uses": 3,
+  "ms": 20781
+ },
+ "missing_transcripts": []
+}
