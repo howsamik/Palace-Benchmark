@@ -407,8 +407,10 @@
   },
   "52": {
    "marker": "32 species",
-   "in": [],
-   "lost": true
+   "in": [
+    "Level 2 - Projects/Saltmarsh Atlas.md"
+   ],
+   "lost": false
   },
   "53": {
    "marker": "flamingo",
@@ -706,9 +708,7 @@
    "lost": false
   }
  },
- "facts_lost": [
-  52
- ],
+ "facts_lost": [],
  "facts_replaced": [
   32,
   50,

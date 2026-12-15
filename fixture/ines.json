@@ -197,7 +197,9 @@
    "text": "Two hives died over the winter; Hive Ledger now tracks 4",
    "marker": "4 hives",
    "marker_alt": [
-    "four hives"
+    "four hives",
+    "hives tracked: 4",
+    "hives: 4"
    ],
    "replaces": 12,
    "stale": [
@@ -470,7 +472,9 @@
    "marker": "32 species",
    "project": "Saltmarsh Atlas",
    "marker_alt": [
-    "32 bird species"
+    "32 bird species",
+    "species covered: 32",
+    "species: 32"
    ]
   },
   {

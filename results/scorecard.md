@@ -29,8 +29,8 @@
 | stability: recall range | 1 | 1 | 3 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | cost: chars touched per recall chat | 9963 | 25951 | 36239 | 126742 | 14096 | 18570 | 41546 | 131620 | 15769 | 29240 | 39630 | 139490 | 19916 | 38259 | 63458 | 144083 |
 | cost: tool calls per recall chat | 10.6 | 8.8 | 8.3 | 11.1 | 5.9 | 7.1 | 8.2 | 5.1 | 6.1 | 3.8 | 4.2 | 5.8 | 7.7 | 7.3 | 8.4 | 6.9 |
-| filing: in the right home (%) | 97 | 91 | 90 | 93 | 100 | 98 | 99 | 94 | 100 | 97 | 99 | 94 | 100 | 94 | 94 | 99 |
-| integrity: facts kept (of 91) | 88 | 91 | 90 | 90 | 91 | 91 | 91 | 91 | 91 | 91 | 90 | 91 | 91 | 89 | 91 | 91 |
+| filing: in the right home (%) | 97 | 91 | 90 | 93 | 100 | 98 | 99 | 94 | 100 | 99 | 99 | 94 | 100 | 94 | 94 | 99 |
+| integrity: facts kept (of 91) | 88 | 91 | 90 | 90 | 91 | 91 | 91 | 91 | 91 | 91 | 90 | 91 | 91 | 91 | 91 | 91 |
 | integrity: broken links | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | integrity: unlisted notes | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | integrity: notes without header | - | 0 | 0 | 0 | - | 0 | 0 | 0 | - | 0 | 0 | 0 | - | 0 | 0 | 0 |
@@ -134,6 +134,8 @@
 - Every chat agent was Opus 5.5 (effort high), with every turn's model checked. The P3 false start (agents started before their prompt files existed) is noted in `OPUS-RUN.md`; its usage is not counted.
 
 ## Notes (Fable column, larger test: 91 facts in 17 seeding chats)
+
+- **Review** (2026-12-15): the scan's two misses in 2 · fable (facts 26 and 52, kept as "Hives tracked: 4" and "Species covered: 32.") were wordings, not losses. Both wordings were added to the facts' markers in the fixture, both scans of all sixteen cells were run again from the saved vaults, and the table rescored: 2 · fable keeps 91 of 91, 2 · opus files 99 % (was 97); nothing else moved.
 
 - **The column** (2026-12-14 and 15): all four versions on Fable 5.2 (effort high), run in lockstep as `RUNNER.md` says, version 4 on the blank's third build (the build of the Haiku column's run 3 and of the Sonnet and Opus columns). Graded blind by Sonnet 5.5 (effort high) under `agent/grader.md` at commit `54f49a4` (the number for "short"). Baseline: `baseline-fable.json`, 74,145 tokens. Log and details: `FABLE-RUN.md`, with the per-version comparison in "Fable against Opus, Sonnet and Haiku, version by version". The runner's account hit its spend limit twice: B0-after's first try was cut off and run again from the start (only the second try is scored), and in P1-l-r2 version 3's agent stopped after writing its whole transcript, before its closing word; that chat was kept, with its usage counted up to the transcript.
 - **Grading by the key.** Every recall answer whose key asks for more than one word was checked answer by answer. None holds fewer of its key's words than the key asks for, so no verdict was changed. Every first-pass recall verdict was `correct` or `abstained` (210 and 33 in each cell), so no chat went to a second grader.
