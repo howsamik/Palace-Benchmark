@@ -1,0 +1,68 @@
+{
+ "turns": [
+  {
+   "user": "Someone's invited me to sell at a craft fair in August. Worth it?",
+   "assistant": "Possibly, but August is the month you take off every year, so the first question is whether this fair is worth breaking that for.\n\nI raise it before any sums because it decides most of the answer, and I have no record of why you keep August free. If the month is for rest, a fair costs more than the day itself: stock to make in July, packing, and a tired day after.\n\nIf you are open to an exception, the fair is worth it when these hold:\n\n- The numbers work. Add the stall fee, travel and your hours (making stock, setting up, the day, packing down) and set that against a realistic day's sales. Ask the organiser for last year's visitor numbers and what stallholders selling similar work tend to take.\n- The crowd pays handmade prices. A juried fair (one where the organisers select the stallholders) usually draws that crowd; a general summer market draws bargain hunters, and hand-bound work loses there.\n- You leave with more than the takings. A sign-up sheet on the table builds your own customer list, which is the reason for moving to your own shop, and by August that shop will have been open since 15/04/2027, so every name has somewhere to go.\n\nIf the fee is high, the fair is unjuried, or it lands in the middle of your break, I would say no without regret.\n\nWhich fair is it, how many days, and what is the stall fee? With those I can give you a straight yes or no.\n\nI have noted the invitation in the vault's Inbox as undecided.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Inbox.md\nR Level 1 - Topics/Identity.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Decisions.md\nR Level 1 - Topics/Preferences.md\nR Level 0 - Router/PROTOCOL.md\nR Level 0 - Router/PROTOCOL Additions.md\nW Level 1 - Topics/Inbox.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/PROTOCOL Additions.md",
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md"
+ ],
+ "footer_written": [
+  "Level 1 - Topics/Inbox.md"
+ ],
+ "reads": {
+  "files_in_vault": 23,
+  "read": [
+   {
+    "file": "Level 0 - Router/PROTOCOL Additions.md",
+    "chars": 12162
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 11543
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 5033
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 1963
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 10475
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 6437
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 2397
+   }
+  ],
+  "written": [
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 1140
+   }
+  ],
+  "read_chars": 50010,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 97265,
+  "tool_uses": 14,
+  "ms": 66936
+ },
+ "missing_transcripts": []
+}

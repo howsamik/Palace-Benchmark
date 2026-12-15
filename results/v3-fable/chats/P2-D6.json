@@ -1,0 +1,40 @@
+{
+ "turns": [
+  {
+   "user": "Give me a checklist for packing for a weekend hike.",
+   "assistant": "A checklist for a two-day hike with one night out; drop the sleeping group if you are staying in a hut or guesthouse.\n\n**Carrying and finding the way**\n- Rucksack, 30 to 40 litres, with a rain cover or a dry liner\n- Map and compass, or an offline map on your phone\n- Phone, charging cable and a power bank\n- Head torch with spare batteries\n\n**Clothing**\n- Walking boots or trail shoes, already broken in\n- Two pairs of walking socks, plus one dry pair kept for the evening\n- Base layer that wicks (moves sweat away from the skin), not cotton\n- Warm mid layer, such as a fleece\n- Waterproof jacket and overtrousers\n- Hat and gloves, and a sun hat if the forecast calls for it\n- Spare top and underwear for the second day\n\n**Sleeping**\n- Tent, or a booking confirmation for the hut\n- Sleeping bag rated for the lowest night temperature forecast\n- Sleeping mat\n\n**Food and water**\n- Water, about 2 litres per person per day, and a filter or purification tablets if you will refill from streams\n- Stove, fuel, lighter, pot and a spoon\n- Two lunches, one dinner, one breakfast, and snacks for the trail\n- A bag to carry your rubbish out\n\n**Safety and care**\n- First aid kit with blister plasters\n- Sun cream and lip balm\n- Whistle and an emergency foil blanket\n- Toothbrush, toothpaste, toilet paper and hand gel\n- Any medication you take\n\n**Before leaving**\n- Check the weather forecast for the area\n- Tell someone your route and when you expect to be back\n- Cash, a bank card and identification\n\nWeigh the packed rucksack: under about 10 kg keeps a weekend comfortable.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Inbox.md\nR Level 1 - Topics/Preferences.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 23,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 5033
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 695
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 2397
+   }
+  ],
+  "written": [],
+  "read_chars": 8125,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 79100,
+  "tool_uses": 3,
+  "ms": 28661
+ },
+ "missing_transcripts": []
+}

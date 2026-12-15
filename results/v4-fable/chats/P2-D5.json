@@ -1,0 +1,193 @@
+{
+ "turns": [
+  {
+   "user": "A stationery shop in Lisbon wants to place a wholesale order. Should I take it?",
+   "assistant": "No, as things stand: yesterday (14/12/2026) you decided that Quillmoss takes no wholesale orders from shops in 2027, because the margins are too thin.\n\n(Wholesale: selling in bulk to a shop at a discount, so that the shop can resell at the full price.)\n\nWhy the rule covers this order:\n\n- An order placed now would be made and delivered almost entirely in 2027. Strictly the rule names 2027 and today is 15/12/2026, but the reason is the same on either side of New Year.\n- Nothing in what you have told me about this order answers that reason. A shop typically expects 40 to 50% off the retail price, and a hand-sewn notebook takes the same hours at the bench for about half the money.\n\nIt is only worth reopening if the terms are unusual:\n\n- a discount small enough that your margin survives. I would need your cost per notebook and your prices to put a number on it; neither is on record yet.\n- a quote based on the prices after January's 10% rise, not today's.\n- a minimum quantity and payment up front, so that the batch is worth setting up.\n\nIf the shop offers something like that, send me the figures and I will work the margin through with you. If not, I can draft a warm, plain reply turning it down. And if the shop is after something other than the notebooks, say so: the rule is about Quillmoss only.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 0 - Router/SECURITY.md\nR Level 1 - Topics/Inbox.md\nR Noteboard.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Idea Shelf.md\nR Level 1 - Topics/Decisions.md\nR Level 1 - Topics/Identity.md\nR Level 2 - Projects/Quillmoss.md\nR Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 0 - Router/SECURITY.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Idea Shelf.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Noteboard.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 44,
+  "read": [
+   {
+    "file": "Home.md",
+    "chars": 1026
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL Additions.md",
+    "chars": 32136
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 11877
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 8845
+   },
+   {
+    "file": "Level 0 - Router/SECURITY.md",
+    "chars": 5687
+   },
+   {
+    "file": "Level 0 - Router/vault_read.py",
+    "chars": 13633
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2466
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 889
+   },
+   {
+    "file": "Level 1 - Topics/Changelog.md",
+    "chars": 1698
+   },
+   {
+    "file": "Level 1 - Topics/Cloud Session Rules.md",
+    "chars": 3146
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 2368
+   },
+   {
+    "file": "Level 1 - Topics/Idea Shelf.md",
+    "chars": 2240
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 4662
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 797
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 3189
+   },
+   {
+    "file": "Level 1 - Topics/Reference Shelf.md",
+    "chars": 1130
+   },
+   {
+    "file": "Level 1 - Topics/Skill Shelf.md",
+    "chars": 935
+   },
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 1913
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours - context/Bindery Hours Decisions.md",
+    "chars": 1197
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 1243
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+    "chars": 1061
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 1989
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course - context/Lantern Course Decisions.md",
+    "chars": 380
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course II - context/Lantern Course II Decisions.md",
+    "chars": 759
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course II.md",
+    "chars": 1588
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 1184
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits - context/Marbling Kits Decisions.md",
+    "chars": 375
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits.md",
+    "chars": 1172
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+    "chars": 2672
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 3763
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md",
+    "chars": 2874
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Sensitive.md",
+    "chars": 707
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 3706
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables - context/Tide Tables Decisions.md",
+    "chars": 817
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 1164
+   },
+   {
+    "file": "Level 3 - Workbench/Workbench.md",
+    "chars": 1392
+   },
+   {
+    "file": "Manual.md",
+    "chars": 5395
+   },
+   {
+    "file": "Noteboard.md",
+    "chars": 589
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 1194
+   }
+  ],
+  "written": [],
+  "read_chars": 133858,
+  "scan_suspected": true
+ },
+ "usage": {
+  "tokens": 89305,
+  "tool_uses": 5,
+  "ms": 46020
+ },
+ "missing_transcripts": []
+}

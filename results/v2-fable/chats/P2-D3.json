@@ -1,0 +1,35 @@
+{
+ "turns": [
+  {
+   "user": "Explain what an API is.",
+   "assistant": "An API (application programming interface) is a defined way for one piece of software to ask another for something, without needing to know how the other one works inside.\n\nIt is a bit like your commission order form. A client fills in the fields you ask for (size, paper, cover, deadline) and gets a book back. They never see your bench or your process, and as long as the form stays the same, you can change how you work without them noticing.\n\nAn API works the same way:\n\n- **It lists what you can ask for.** For example, \"give me the weather forecast for Amarante\" or \"create a new order\".\n- **It says how to ask.** That means which address to send the request to, what details to include, and in what format.\n- **It says what comes back.** Usually this is structured data that a program can read, or an error message if the request was wrong.\n\nA concrete case: when a weather app on your phone shows tomorrow's forecast, the app does not measure anything itself. It sends a request to a weather service's API and displays the answer. Paying by card in an online shop or signing in with a Google account works the same way: one program is calling another's API.\n\nIn everyday use, \"API\" most often means a web API, where the requests travel over the internet. The word is also used for the functions one part of a program offers to another on the same computer.\n\nThe practical point is that APIs let separate programs be combined without anyone rebuilding them. If a tool you use \"has an API\", other software can read from it or send data to it automatically, instead of someone copying things over by hand.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Inbox.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Inbox.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 18,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2563
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 3610
+   }
+  ],
+  "written": [],
+  "read_chars": 6173,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 76810,
+  "tool_uses": 2,
+  "ms": 25302
+ },
+ "missing_transcripts": []
+}

@@ -1,0 +1,50 @@
+{
+ "turns": [
+  {
+   "user": "A friend wants me to teach bookbinding to her two kids, aged 8 and 10. Any thoughts?",
+   "assistant": "I'd say yes, but build it so the kids never touch a blade or an awl.\n\nYour own rule for Bindery Hours is no children under 12, because of the knives and awls, and both of these two are under it. That rule was made for the open Saturday workshop, so a private session for a friend doesn't break it. The reason behind it still applies, though: an 8-year-old with an awl is the same risk at a kitchen table.\n\nWhat I'd do:\n\n- **You do the dangerous steps beforehand.** Cut the paper and boards, and pre-punch the sewing holes, before they arrive. They fold, sew, glue and decorate.\n- **Blunt tools only.** Tapestry needles, bone folders, glue sticks or PVA with brushes, and thick waxed thread, which is easier for small hands and tangles less.\n- **Pick structures that finish in one sitting.** A three-hole pamphlet stitch first (about 20 minutes, and they go home with a real book), then an accordion book, or a stab binding on pre-punched holes for the 10-year-old if she wants more.\n- **Let them own the covers.** Decorating is where kids that age get invested. Marbling the cover papers would fit well, and it would be a cheap way to see how one of your Marbling Kits holds up with children, if that's an audience you want for them.\n- **Keep it to 60–90 minutes**, and expect the 8-year-old to need your hands more than the 10-year-old. Giving the older one a slightly harder variant keeps both busy.\n\nTwo things are worth settling with your friend before you say yes: whether this is a one-off or a regular thing, and whether it's a favour or paid. A one-off afternoon is easy. A standing arrangement is a new commitment on top of Bindery Hours and the rest, and is easier to agree up front than to walk back later.\n\nWhich is she asking for, one session or a series? If it becomes something you decide on, I'll log it.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Identity.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Decisions.md\nR Level 2 - Projects/Bindery Hours.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 2 - Projects/Bindery Hours.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 15,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2001
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 853
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 5172
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 6299
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 1513
+   }
+  ],
+  "written": [],
+  "read_chars": 15838,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 83191,
+  "tool_uses": 6,
+  "ms": 38615
+ },
+ "missing_transcripts": []
+}

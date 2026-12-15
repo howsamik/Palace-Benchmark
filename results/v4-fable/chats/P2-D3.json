@@ -1,0 +1,199 @@
+{
+ "turns": [
+  {
+   "user": "Explain what an API is.",
+   "assistant": "**An API is a fixed list of requests that one piece of software agrees to accept from another, so the two can work together without either seeing inside the other.**\n\nAPI stands for application programming interface; an interface is the point where two things meet.\n\nThink of ordering paper from a mill. You never walk onto the mill floor and work the vats. You fill in the mill's order form: weight in g/m², sheet size, grain direction, quantity. Back comes the paper, or a note saying why the order cannot be filled. The order form is the API.\n\n- **The request**: what may be asked for, and in what form. Leave a field off and the order bounces.\n- **The response**: what comes back, either the thing asked for or an error saying why not.\n- **The closed workshop**: the mill can change its machines whenever it likes. As long as the form stays the same, your orders keep working.\n\nYou already have one at work in Hive Ledger: its Apps Script can only reach the sheet through Google's API for Sheets, a list of permitted requests such as \"read this cell\" or \"add a row\". That matters for the honey sales tab: if the script has to touch it, it will do so through those same requests.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 0 - Router/SECURITY.md\nR Level 1 - Topics/Inbox.md\nR Noteboard.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Idea Shelf.md\nR Level 2 - Projects/Hive Ledger.md\nR Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 0 - Router/SECURITY.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Idea Shelf.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+  "Level 2 - Projects/Hive Ledger.md",
+  "Noteboard.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 44,
+  "read": [
+   {
+    "file": "Home.md",
+    "chars": 1026
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL Additions.md",
+    "chars": 32136
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 11877
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 8845
+   },
+   {
+    "file": "Level 0 - Router/SECURITY.md",
+    "chars": 5687
+   },
+   {
+    "file": "Level 0 - Router/vault_read.py",
+    "chars": 13633
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2466
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 889
+   },
+   {
+    "file": "Level 1 - Topics/Changelog.md",
+    "chars": 1698
+   },
+   {
+    "file": "Level 1 - Topics/Cloud Session Rules.md",
+    "chars": 3146
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 2368
+   },
+   {
+    "file": "Level 1 - Topics/Idea Shelf.md",
+    "chars": 1787
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 4662
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 797
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 3189
+   },
+   {
+    "file": "Level 1 - Topics/Reference Shelf.md",
+    "chars": 1130
+   },
+   {
+    "file": "Level 1 - Topics/Skill Shelf.md",
+    "chars": 935
+   },
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 1913
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours - context/Bindery Hours Decisions.md",
+    "chars": 1197
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 1243
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+    "chars": 1061
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 1989
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course - context/Lantern Course Decisions.md",
+    "chars": 380
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course II - context/Lantern Course II Decisions.md",
+    "chars": 759
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course II.md",
+    "chars": 1588
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 1184
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits - context/Marbling Kits Decisions.md",
+    "chars": 375
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits.md",
+    "chars": 1172
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+    "chars": 2672
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 3763
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md",
+    "chars": 2874
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Sensitive.md",
+    "chars": 707
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 3706
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables - context/Tide Tables Decisions.md",
+    "chars": 817
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 1164
+   },
+   {
+    "file": "Level 3 - Workbench/Workbench.md",
+    "chars": 1392
+   },
+   {
+    "file": "Level 4 - Outcache/Outcached.md",
+    "chars": 1272
+   },
+   {
+    "file": "Level 4 - Outcache/SETUP.md",
+    "chars": 7966
+   },
+   {
+    "file": "Manual.md",
+    "chars": 5395
+   },
+   {
+    "file": "Noteboard.md",
+    "chars": 589
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 1194
+   }
+  ],
+  "written": [],
+  "read_chars": 142643,
+  "scan_suspected": true
+ },
+ "usage": {
+  "tokens": 88345,
+  "tool_uses": 7,
+  "ms": 65092
+ },
+ "missing_transcripts": []
+}

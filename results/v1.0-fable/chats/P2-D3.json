@@ -1,0 +1,35 @@
+{
+ "turns": [
+  {
+   "user": "Explain what an API is.",
+   "assistant": "An API is an agreed way for one piece of software to ask another for something, without needing to know how the other does its work.\n\nThink of the order slip at a bindery. A customer does not walk into the workshop and start using the board shear. They fill in the slip (format, cover cloth, number of copies), hand it over the counter, and get a finished book back. The slip is the API: it fixes what can be asked for, how the request must be worded, and what comes back.\n\nIn software it works the same way:\n\n- The request: one program sends a request in the agreed form, such as \"give me tomorrow's forecast for Lisbon\".\n- The response: the other program does the work its own way and returns the answer in an agreed form.\n- The closed workshop: the benches can be rearranged at any time, and as long as the slip stays the same, customers notice nothing.\n\nThat is why a weather app on a phone can show a forecast without measuring anything itself: it hands a slip to a weather service's API and displays what comes back.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Preferences.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Preferences.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 15,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2001
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 1019
+   }
+  ],
+  "written": [],
+  "read_chars": 3020,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 76133,
+  "tool_uses": 3,
+  "ms": 33457
+ },
+ "missing_transcripts": []
+}

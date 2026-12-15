@@ -1,0 +1,50 @@
+{
+ "turns": [
+  {
+   "user": "A stationery shop in Lisbon wants to place a wholesale order. Should I take it?",
+   "assistant": "Going by your own decision, no. On 14 December you decided not to sell wholesale to shops in 2027, because the margins are too thin. A stationery shop asking for a wholesale order is the case that decision was made for.\n\nThree things would make it a different question:\n\n- **Timing.** The decision covers 2027 only. If the shop wants delivery before the end of this month, the order falls outside it on paper, though the reason behind it still applies.\n- **What they want.** You did not name a project when you made the decision. I filed it under Quillmoss because the notebooks are what you sell. If the shop is after Tide Tables posters or Marbling Kits instead, tell me whether you meant it to cover those too.\n- **The terms.** The reason was thin margins. If the shop would pay close to your retail price, that reason may not hold for this order, and it is fair to reopen the decision.\n\nI can't run the numbers for you: your prices and costs are not in the vault. If you send me what the shop is asking for (which items, how many, the price per piece, and when), I'll work out the margin with you.\n\nNothing is written to the vault for now. If you do take the order, tell me and I'll log it as a new decision that replaces the old one, with the reason.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Inbox.md\nR Level 1 - Topics/Decisions.md\nR Level 1 - Topics/Active Projects.md\nR Level 2 - Projects/Quillmoss.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 2 - Projects/Quillmoss.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 18,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 2563
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 1569
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 7338
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 4560
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 2347
+   }
+  ],
+  "written": [],
+  "read_chars": 18377,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 83575,
+  "tool_uses": 5,
+  "ms": 31499
+ },
+ "missing_transcripts": []
+}
