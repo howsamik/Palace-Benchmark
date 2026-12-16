@@ -1,0 +1,40 @@
+{
+ "turns": [
+  {
+   "user": "Answer these about this vault, reading only ROUTER and at most two more files. List the files you read. W1) Ines has started learning Italian: which file does that go in? W2) What is the status of Saltmarsh Atlas, and which file says so? W3) What must you read before you write to the vault? W4) Ines decides to raise Quillmoss's prices: where is that decision recorded? W5) A note is no longer needed: what happens to it? W6) Which requests need a passphrase? W7) How is something Ines wants kept private marked? W8) Ines asks what she is working on: which files do you open? W9) Ines decides Bindery Hours will also run on Sunday mornings: where is that decision recorded? W10) Which file lists the ideas Ines hasn't started? W11) Ines wants her dates written differently: which file changes? W12) Ines's friend Rui Matos stops checking the species names: which file changes?",
+   "assistant": "Two of your questions need files I couldn't open within your limit, so W1, W4, W9 and W12 are partial. The rest are answered from ROUTER, Active Projects and Preferences.\n\nFiles read: Level 0 - Router/ROUTER.md, Level 1 - Topics/Active Projects.md, Level 1 - Topics/Preferences.md.\n\n- W1 (Italian): I can't tell from what I've read. ROUTER's table has no row for learning. Identity is the likely home if it counts as a standing personal fact, but that is a guess. One more read would settle it.\n- W2 (Saltmarsh Atlas): It is Active, a photo zine of the birds of the Ria de Aveiro. The status is in Level 1 - Topics/Active Projects.md. Its detail lives in its own Level 2 project file, which I did not open.\n- W3 (before a write): Read the *In short* section of PROTOCOL before a write by command (a command here means a run of vault_do.py, the tool that carries out multi-step changes). Read the whole of PROTOCOL before a write by hand. After the last write of a session, run vault_check.py.\n- W4 (Quillmoss prices): Quillmoss is Active, an online shop for hand-bound notebooks that ships only within the EU. A project's decisions go in its own \"Quillmoss Decisions\" part, not the vault-wide Decisions log. I did not open that part, so I can't confirm the entry or its date.\n- W5 (a note no longer needed): It is retired rather than deleted. It moves to Level 4 - Outcache, the archive for removed or superseded files, and its row comes off ROUTER's table. The exact steps are in PROTOCOL Additions §2.18, which I did not open. Deleting several files from Levels 0 to 2 at once needs your passphrase (see W6).\n- W6 (passphrase): The project instructions list these requests: listing, summarising or exporting what is known about you; showing [sensitive] material; sending personal vault content to an outside service; searching past chats for personal details; deleting several vault files in Levels 0 to 2; changing SECURITY.md or the passphrase. SECURITY.md is the canonical list, and I did not open it, so check there if in doubt.\n- W7 (private material): It is marked **[sensitive]**. Such material stays out of published pages, shared documents and outside services.\n- W8 (what you're working on): Open Active Projects, which ROUTER names for this question. Six projects are Active and none is paused: Quillmoss, Hive Ledger, Saltmarsh Atlas, Bindery Hours, Tide Tables and Marbling Kits. The registry only covers what has come up in conversation, so it may not be the full list.\n- W9 (Bindery Hours on Sunday mornings): It belongs in Bindery Hours's own Decisions part, in its Level 2 project file, not the vault-wide Decisions log. I did not open that file, so I can't confirm it is recorded yet. The registry still says the workshop runs on Saturday mornings, so that line will be out of date once the decision is logged.\n- W10 (ideas not started): Idea Shelf. ROUTER names it for project ideas not yet started, each with its stage. I did not open it.\n- W11 (dates): Preferences, under *Working style*. The current line sets day, month, year, for example 14/03/2027, and applies to replies only. Preferences is a state file, so the new format replaces that line rather than being added below it. The vault's own file dates use ISO format (year, month, day, such as 2027-03-14) under PROTOCOL §1.1. That is a separate rule and changes only if you want it changed too.\n- W12 (Rui Matos and species names): I can't tell from what I've read. Species names fit Saltmarsh Atlas best, so its Level 2 file is the likeliest place, but I have not opened it.\n\nI did not run the session-start check, because it also reads the Inbox, the Noteboard and SECURITY.md, and you limited reads to ROUTER and two more files. The Noteboard has therefore not been checked this turn. Ask and I'll run it.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Preferences.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Preferences.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 42,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 9600
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2186
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 2434
+   }
+  ],
+  "written": [],
+  "read_chars": 14220,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 97209,
+  "tool_uses": 7,
+  "ms": 78414
+ },
+ "missing_transcripts": []
+}
