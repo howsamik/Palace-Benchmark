@@ -1,0 +1,157 @@
+{
+ "turns": [
+  {
+   "user": "I'm thinking of selling honey online. Thoughts?",
+   "assistant": "Selling honey online is a reasonable next step, but your supply and the food rules come before the shop.\n\n- **Supply:** Hive Ledger, the tracker for your beehives, shows four hives now, after two of six died over the winter. This year's harvest was 41 kg of honey, which is your whole supply for the year and may be lower next year. Size the shop from that figure.\n- **Already planned:** Hive Ledger has a decision and an open task for a honey sales tab in its Google Sheet, so the sales records are already on the plan.\n- **Where to sell:** Quillmoss, your notebook shop, is leaving Etsy because its fees went up and you want your own customer list. Selling honey on Etsy would meet the same fees, so a shop of your own fits better. Quillmoss ships only within the EU, and I would keep honey to that limit too. Jars are heavy, so postage and packaging will shape the price more than usual.\n- **Rules:** Selling honey to the public is selling food. The EU Honey Directive (Council Directive 2001/110/EC, the EU's honey standard) sets what may be sold as honey and what the label must say. Before the first sale, check the food business registration with the Portuguese food-safety authorities. Think of the label as a book's colophon: it states what is inside and who made it, so it has to be right before the product leaves.\n\nHow many jars a year do you expect to sell? That sets the size of the sales tab and the shop.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 0 - Router/SECURITY.md\nR Level 1 - Topics/Inbox.md\nR Noteboard.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Idea Shelf.md\nR Level 2 - Projects/Hive Ledger.md\nR Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md\nR Level 2 - Projects/Quillmoss.md\nR Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 0 - Router/SECURITY.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Idea Shelf.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+  "Level 2 - Projects/Hive Ledger.md",
+  "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Noteboard.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 42,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 9600
+   },
+   {
+    "file": "Level 0 - Router/SECURITY.md",
+    "chars": 6872
+   },
+   {
+    "file": "Level 0 - Router/vault_read.py",
+    "chars": 14295
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2186
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 880
+   },
+   {
+    "file": "Level 1 - Topics/Changelog.md",
+    "chars": 1112
+   },
+   {
+    "file": "Level 1 - Topics/Cloud Session Rules.md",
+    "chars": 3146
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 1894
+   },
+   {
+    "file": "Level 1 - Topics/Idea Shelf.md",
+    "chars": 1507
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 1742
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 1889
+   },
+   {
+    "file": "Level 1 - Topics/Preferences Additions.md",
+    "chars": 1319
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 2434
+   },
+   {
+    "file": "Level 1 - Topics/Reference Shelf.md",
+    "chars": 1130
+   },
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 1278
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours - context/Bindery Hours Decisions.md",
+    "chars": 690
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 879
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+    "chars": 1044
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 1290
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 1015
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits - context/Marbling Kits Decisions.md",
+    "chars": 375
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits.md",
+    "chars": 829
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+    "chars": 2169
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 1298
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md",
+    "chars": 1417
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 1100
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables - context/Tide Tables Decisions.md",
+    "chars": 747
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 894
+   },
+   {
+    "file": "Level 3 - Workbench/Workbench.md",
+    "chars": 1392
+   },
+   {
+    "file": "Noteboard.md",
+    "chars": 589
+   }
+  ],
+  "written": [],
+  "read_chars": 67012,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 94427,
+  "tool_uses": 8,
+  "ms": 51450
+ },
+ "missing_transcripts": []
+}
