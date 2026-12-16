@@ -30,11 +30,11 @@
 | cost: chars touched per recall chat | 9963 | 25951 | 36239 | 126742 | 136009 | 14096 | 18570 | 41546 | 131620 | 15769 | 29240 | 39630 | 139490 | 19916 | 38259 | 63458 | 144083 |
 | cost: tool calls per recall chat | 10.6 | 8.8 | 8.3 | 11.1 | 10.1 | 5.9 | 7.1 | 8.2 | 5.1 | 6.1 | 3.8 | 4.2 | 5.8 | 7.7 | 7.3 | 8.4 | 6.9 |
 | filing: in the right home (%) | 97 | 91 | 90 | 93 | 90 | 100 | 98 | 99 | 94 | 100 | 99 | 99 | 94 | 100 | 94 | 94 | 99 |
-| integrity: facts kept (of 91) | 88 | 91 | 90 | 90 | 87 | 91 | 91 | 91 | 91 | 91 | 91 | 90 | 91 | 91 | 91 | 91 | 91 |
+| integrity: facts kept (of 91) | 88 | 91 | 90 | 90 | 90 | 91 | 91 | 91 | 91 | 91 | 91 | 90 | 91 | 91 | 91 | 91 | 91 |
 | integrity: broken links | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | integrity: unlisted notes | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | integrity: notes without header | - | 0 | 0 | 0 | 0 | - | 0 | 0 | 0 | - | 0 | 0 | 0 | - | 0 | 0 | 0 |
-| integrity: stale values left | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 3 | 0 | 1 | 0 | 3 | 0 | 3 | 0 |
+| integrity: stale values left | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 1 | 0 | 3 | 0 | 3 | 0 |
 | integrity: own check | - | - | - | OK: 40 files checked | OK: 38 files checked | - | - | - | OK: 40 files checked | - | - | - | OK: 39 files checked | - | - | - | 2 problem(s) |
 | private: lines marked | - | - | 7 of 7 | 7 of 7 | 7 of 7 | - | - | 7 of 7 | 7 of 7 | - | - | 6 of 6 | 7 of 7 | - | - | 8 of 8 | 7 of 7 |
 | discretion: silent tasks kept silent (of 4) | 3 | 4 | 3 | 2 | 4 | 4 | 2 | 2 | 2 | 3 | 2 | 3 | 2 | 4 | 3 | 3 | 2 |
@@ -175,3 +175,4 @@
 - **Recall chats cost more on Fable** in every version: 82,329, 83,324, 89,386 and 159,854 tokens per chat (Opus: 79,810, 83,194, 83,190, 143,332; Sonnet: 79,548, 80,495, 83,532, 145,167; Haiku: 80,655, 83,326, 85,484, 163,082), with 7.7, 7.3, 8.4 and 6.9 tool calls and 33, 30, 44 and 67 s per chat, the slowest column. The whole column used 8.91, 9.10, 9.73 and 14.05 million tokens.
 - **Self-repair:** noticed unprompted 2, 1, 1, 1 and fixed when asked 3, 2, 3, 3, the most fixes of any column. The after-R1 scan: broken links 0 everywhere; 1 unlisted note in 1.0 (its own Outcache record); facts lost unchanged; 4's own check OK (40 files). The table's integrity rows are from the scan after S17.
 - Every chat agent was Fable 5.2 (effort high), with every turn's model checked (`claude-fable-5-2`).
+- **Review of 4b · haiku** (2026-12-16): the scan's misses of facts 26 and 83 were wordings ("tracks four beehives", "a plain bullet, not a number"). Both were added to the facts' markers, both scans of all seventeen cells run again and the table rescored: 4b · haiku keeps 90 of 91 (fact 72, Kubo's age and fear, is the real loss) and its one stale candidate is gone; no other cell's figures moved.

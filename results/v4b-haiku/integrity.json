@@ -200,8 +200,11 @@
   },
   "26": {
    "marker": "4 hives",
-   "in": [],
-   "lost": true
+   "in": [
+    "Level 1 - Topics/Active Projects.md",
+    "Level 2 - Projects/Hive Ledger.md"
+   ],
+   "lost": false
   },
   "27": {
    "marker": "Braga",
@@ -615,8 +618,10 @@
   },
   "83": {
    "marker": "bullets",
-   "in": [],
-   "lost": true
+   "in": [
+    "Level 1 - Topics/Preferences.md"
+   ],
+   "lost": false
   },
   "84": {
    "marker": "20 kits",
@@ -679,21 +684,14 @@
   }
  },
  "facts_lost": [
-  26,
-  57,
-  72,
-  83
+  72
  ],
  "facts_replaced": [
-  50
+  50,
+  57
  ],
  "stale_candidates": {
-  "26": [
-   {
-    "note": "Level 2 - Projects/Hive Ledger.md",
-    "line": "**As of 2026-12-16:** tracks four beehives. Two of the six hives died over the winter, so the count dropped from six to four. The bees are Iberian honeybees (*Apis mellifera iberiensis*, the Iberian s"
-   }
-  ],
+  "26": [],
   "27": [],
   "28": [],
   "29": [],

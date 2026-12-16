@@ -199,7 +199,9 @@
    "marker_alt": [
     "four hives",
     "hives tracked: 4",
-    "hives: 4"
+    "hives: 4",
+    "four beehives",
+    "4 beehives"
    ],
    "replaces": 12,
    "stale": [
@@ -806,7 +808,10 @@
    "stale": [
     "numbered"
    ],
-   "stale_subject": "list"
+   "stale_subject": "list",
+   "marker_alt": [
+    "plain bullet"
+   ]
   },
   {
    "id": 84,

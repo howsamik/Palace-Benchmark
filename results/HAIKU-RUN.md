@@ -668,3 +668,7 @@ Runs 1 and 2 of `v4-haiku` are complete and set aside. **Run 3 is complete too**
 **The fourth build's cell `v4b-haiku` is complete too** (2026-12-16): all 68 chats, both scans, blind grading (with one second grade) and the score, in the scorecard's `4b · haiku` column. Its comparison with version 4 on the other cells is the section above. Nothing is left to run for it.
 
 The vaults live outside the repository, in `$BENCH/cells/`. If this session is gone, they are lost with it. A later session then starts again from `python3 scripts/setup_bench.py haiku`. That script keeps a cell whose `results/<cell>/chats/` already has chats and does not unzip it again. So before going on, unzip each cell's `results/<cell>/vault-now.zip` into `$BENCH/cells/<cell>/`, replacing its `Obsidian Palace` folder; it holds the vault as it stood after the last step in the table. Unzipping the cell's version zip from `versions/` gives the `README.md` beside it.
+
+### Review (2026-12-16, by the session that built the test)
+
+Checked against the files: no change outside `results/`. The scan's two wording misses (facts 26 and 83) were added to the fixture's markers and every cell rescanned: 4b · haiku keeps 90 of 91 by the scan too, as the reading above said, and its stale candidate is gone; no other cell's figures moved. Merged into `main`.
