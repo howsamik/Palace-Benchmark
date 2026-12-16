@@ -65,7 +65,11 @@ if __name__ == "__main__":
     msgs()
     os.makedirs(os.path.join(BENCH, "cells", "baseline"), exist_ok=True)
     zipfile.ZipFile(os.path.join(HERE, "versions", "Obsidian-Palace-4.zip")).extract("README.md", os.path.join(BENCH, "cells", "baseline"))
-    for model in sys.argv[1:]:
+    args = sys.argv[1:]
+    while "--cell" in args:   # --cell v4b-haiku:4  an extra cell of one version, beside the column (RUNNER.md section 7)
+        i = args.index("--cell"); name, v = args[i + 1].split(":"); del args[i:i + 2]
+        cell(name, v); cell(f"{name}-b0", v)
+    for model in args:
         for v in VERSIONS:
             cell(f"v{v}-{model}", v); cell(f"v{v}-{model}-b0", v)
     print("bench folder:", BENCH)

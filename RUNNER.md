@@ -56,3 +56,12 @@ When `agent/grader.md` changes in a way that touches grades already given (the n
 - For each earlier cell: `python3 scripts/make_grading.py regrade <cell> <new label> <version> <chat ids>`, then one blind grader per label as in section 4, then `make_grading.py collect <cell> <label>`. The old grades stay in git history.
 - `score.py` again, and a line in the notes of the column's scorecard section and in its log: what was graded again, under which commit of the guide, and what changed.
 - On 2026-12-12 that is the silent tasks P2-D1, P2-D2, P2-D3 and P2-D6 of the four Haiku cells (16 grades).
+
+## 7. Checking a rebuilt version beside the matrix
+
+When a version is rebuilt after the matrix has run (version 4's fourth build, 2026-12-16), its new build is checked in an extra cell, and the matrix's own cells stay as they are, so every column keeps the build it ran.
+
+- The extra cell is named after the version with a letter, such as `v4b-haiku`: `python3 scripts/setup_bench.py --cell v4b-haiku:4` prepares it (and its `-b0` copy for the start-up chats).
+- Every step runs for that cell alone, with its version given: `scripts/lockstep.py step --cells v4b-haiku:4 …`; the order, the reply menu and the message keys are those of `agent/runbook.md`.
+- The column's baseline is reused (`results/baseline-<model>.json`), as in section 5.
+- Grading is blind, as in section 4. `score.py` adds the cell to `results/scorecard.md` as its own column (`4b · haiku`), and the column's log gets a section that compares it with the matrix's cell of the same version and model.

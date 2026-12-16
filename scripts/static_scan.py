@@ -12,9 +12,19 @@ BOOT = {  # read at the start of every session, after the instructions
     "1.0": ["Level 0 - Router/ROUTER.md"],
     "2": ["Level 0 - Router/ROUTER.md", "Level 1 - Topics/Inbox.md"],
     "3": ["Level 0 - Router/ROUTER.md", "Level 1 - Topics/Inbox.md"],
-    "4": ["Level 0 - Router/ROUTER.md", "Level 0 - Router/SECURITY.md", "Level 1 - Topics/Inbox.md", "Noteboard.md", "Level 1 - Topics/Preferences.md"],  # Preferences since 2026-12-11; the registries at a glance are printed, not read whole
+    "4": ["Level 0 - Router/ROUTER.md", "Level 0 - Router/SECURITY.md#In short", "Level 1 - Topics/Inbox.md", "Noteboard.md", "Level 1 - Topics/Preferences.md"],  # Preferences since 2026-12-11; SECURITY's In short alone since 2026-12-16 (a blank without the section counts the whole file); the registries at a glance are printed, not read whole
 }
-BEFORE_WRITE = {"1.0": [], "2": ["Level 0 - Router/PROTOCOL.md"], "3": ["Level 0 - Router/PROTOCOL.md"], "4": ["Level 0 - Router/PROTOCOL.md"]}
+BEFORE_WRITE = {"1.0": [], "2": ["Level 0 - Router/PROTOCOL.md"], "3": ["Level 0 - Router/PROTOCOL.md"], "4": ["Level 0 - Router/PROTOCOL.md#In short — before a write by command"]}  # version 4: PROTOCOL's In short before a write by command, since 2026-12-16
+
+
+def size(v, chars, n):
+    """Characters read for a boot entry: a whole note, or one section of it ("file#Heading"); a missing section counts the whole note."""
+    if "#" not in n:
+        return chars.get(n, 0)
+    f, h = n.split("#", 1)
+    t = open(os.path.join(v, f), encoding="utf-8").read() if os.path.exists(os.path.join(v, f)) else ""
+    m = re.search(r"(?ms)^## " + re.escape(h) + r"[ \t]*\n(.*?)(?=^## |\Z)", t)
+    return len(m.group(0)) if m else chars.get(f, 0)
 
 
 def instructions(readme):
@@ -47,7 +57,7 @@ def main(copy, version, out):
     instr = instructions(os.path.join(copy, "README.md"))
     router = open(os.path.join(v, "Level 0 - Router/ROUTER.md"), encoding="utf-8").read()
     body = re.sub(r"(?s)^---\n.*?\n---\n", "", router)
-    boot = len(instr) + sum(chars.get(n, 0) for n in BOOT[version])
+    boot = len(instr) + sum(size(v, chars, n) for n in BOOT[version])
     res = {
         "version": version,
         "notes": len(notes), "levels": len(levels), "level_folders_missing": folders_missing, "tools": len(tools), "tool_lines": tool_lines, "commands": commands or None,
@@ -55,7 +65,7 @@ def main(copy, version, out):
         "entry_lines": len([l for l in body.splitlines() if l.strip()]),
         "instructions_chars": len(instr),
         "boot_files": BOOT[version], "boot_chars": boot,
-        "before_write_chars": boot + sum(chars.get(n, 0) for n in BEFORE_WRITE[version]),
+        "before_write_chars": boot + sum(size(v, chars, n) for n in BEFORE_WRITE[version]),
         "setup_guide": "Level 0 - Router/SETUP.md" in notes,
     }
     json.dump(res, open(out, "w"), indent=1)

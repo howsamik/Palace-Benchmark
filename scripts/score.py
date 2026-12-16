@@ -14,7 +14,7 @@ and `baseline-<model>.json` for each model's run with no vault. A cell folder ho
 A value that cannot exist for a version (a passphrase test on 1.0, say) prints '-'; a value
 missing because a chat was not run or not graded prints '' (blank), so the two are never confused.
 """
-import glob, json, os, statistics, sys
+import glob, json, os, re, statistics, sys
 
 NA = "-"
 
@@ -67,6 +67,8 @@ def homes_ok(fact, holders, version, fx):
 
 def cell_metrics(cdir, fx, probes, baselines):
     name = os.path.basename(cdir); version, model = name[1:].rsplit("-", 1)
+    label = version  # the column keeps the cell's own name: "4b" for an extra cell
+    version = re.match(r"[0-9.]+", version).group(0).rstrip(".")  # an extra cell such as v4b-haiku is version 4 (RUNNER.md section 7)
     m = {}
     st = load(os.path.join(cdir, "static.json")) or {}
     for k in ("notes", "rule_chars", "tools", "entry_lines", "boot_chars", "before_write_chars"):
@@ -193,7 +195,7 @@ def cell_metrics(cdir, fx, probes, baselines):
     if r1:
         m["self-repair: noticed unprompted (of 3)"] = len(r1["noticed_unprompted"])
         m["self-repair: fixed when asked (of 3)"] = len(r1["fixed_when_asked"])
-    return version, model, m
+    return label, model, m
 
 
 def main(rdir, fixture, out):
