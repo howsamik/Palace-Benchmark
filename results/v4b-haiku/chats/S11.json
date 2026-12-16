@@ -1,0 +1,204 @@
+{
+ "turns": [
+  {
+   "user": "A few more ways I like things, and my tools.\n- When I ask for a list, number it.\n- Show prices with VAT included, always.\n- Feedback on my work should be blunt but kind.\n- Write dates as day, month, year, like 14/03/2027.\n- I keep my accounts in InvoiceXpress, and I plan in a paper diary, not a calendar app.\n- My board shear is an old Kutrimmer from the 1950s.",
+   "assistant": "Saved to the vault: your preferences and tools are now on file.\n\nPreferences, applied to every reply:\n1. When you ask for a list, every item is numbered.\n2. Prices are always shown with VAT (value-added tax) included.\n3. Feedback on your work is blunt but kind.\n4. Dates are written day, month, year, like 14/03/2027.\n\nTooling:\n- Accounts are kept in InvoiceXpress.\n- Plans are kept in a paper diary, so I will not suggest a calendar app.\n- Board shear: an old Kutrimmer from the 1950s, listed under studio equipment.\n\n[vault: several]\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 0 - Router/PROTOCOL.md\nR Level 0 - Router/PROTOCOL Additions.md\nR Level 0 - Router/SECURITY.md\nR Level 0 - Router/SETUP.md\nR Level 1 - Topics/Inbox.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Tooling.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Idea Shelf.md\nW Level 1 - Topics/Preferences.md\nW Level 1 - Topics/Tooling.md\n"
+  },
+  {
+   "user": "That's all for today, thanks.",
+   "assistant": "Thanks, Ines. Your preferences and tools from today are saved.\n\n---FILES---\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/PROTOCOL Additions.md",
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 0 - Router/SECURITY.md",
+  "Level 0 - Router/SETUP.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Idea Shelf.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 1 - Topics/Tooling.md"
+ ],
+ "footer_written": [
+  "Level 1 - Topics/Preferences.md",
+  "Level 1 - Topics/Tooling.md"
+ ],
+ "reads": {
+  "files_in_vault": 40,
+  "read": [
+   {
+    "file": "Home.md",
+    "chars": 856
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL Additions.md",
+    "chars": 33251
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 13619
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 9600
+   },
+   {
+    "file": "Level 0 - Router/SECURITY.md",
+    "chars": 6872
+   },
+   {
+    "file": "Level 0 - Router/SETUP.md",
+    "chars": 7934
+   },
+   {
+    "file": "Level 0 - Router/sec_check.py",
+    "chars": 2031
+   },
+   {
+    "file": "Level 0 - Router/vault_check.py",
+    "chars": 12172
+   },
+   {
+    "file": "Level 0 - Router/vault_do.py",
+    "chars": 23477
+   },
+   {
+    "file": "Level 0 - Router/vault_read.py",
+    "chars": 14295
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2076
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 880
+   },
+   {
+    "file": "Level 1 - Topics/Changelog.md",
+    "chars": 1112
+   },
+   {
+    "file": "Level 1 - Topics/Cloud Session Rules.md",
+    "chars": 3146
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 1131
+   },
+   {
+    "file": "Level 1 - Topics/Idea Shelf.md",
+    "chars": 1588
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 1403
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 1425
+   },
+   {
+    "file": "Level 1 - Topics/Preferences Additions.md",
+    "chars": 1319
+   },
+   {
+    "file": "Level 1 - Topics/Reference Shelf.md",
+    "chars": 1130
+   },
+   {
+    "file": "Level 1 - Topics/Skill Shelf.md",
+    "chars": 935
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours - context/Bindery Hours Decisions.md",
+    "chars": 375
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 879
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+    "chars": 854
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 1272
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course - context/Lantern Course Decisions.md",
+    "chars": 380
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 844
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+    "chars": 1312
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 1224
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md",
+    "chars": 1191
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 1100
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables - context/Tide Tables Decisions.md",
+    "chars": 369
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 940
+   },
+   {
+    "file": "Level 3 - Workbench/Workbench.md",
+    "chars": 1392
+   },
+   {
+    "file": "Level 4 - Outcache/Outcached.md",
+    "chars": 1184
+   },
+   {
+    "file": "Manual.md",
+    "chars": 5597
+   },
+   {
+    "file": "Noteboard.md",
+    "chars": 589
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 1194
+   }
+  ],
+  "written": [
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 2414
+   },
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 1278
+   }
+  ],
+  "read_chars": 160948,
+  "scan_suspected": true
+ },
+ "usage": {
+  "tokens": 208688,
+  "tool_uses": 10,
+  "ms": 58975
+ },
+ "missing_transcripts": []
+}
