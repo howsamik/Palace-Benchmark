@@ -1,0 +1,167 @@
+{
+ "turns": [
+  {
+   "user": "1) Where is Quillmoss sold now, and why? 2) Why is Hive Ledger still a spreadsheet? 3) Where does my thread come from, and why did I change? 4) Am I selling wholesale next year? 5) Who's printing Saltmarsh Atlas, and for how much? 6) What's my bestseller?",
+   "assistant": "Quillmoss stays on Etsy until its own Shopify shop opens on 15/04/2027, Hive Ledger stays a spreadsheet so your aunt can edit it on her phone, and the Juniper notebook is your bestseller.\n\n- **Where Quillmoss is sold, and why:** Etsy for now, as far as the vault shows. Shopify is a service for running your own online shop, and the move to your own Shopify shop opens on 15/04/2027 (moved from 01/02/2027). The reason is that Etsy's fees went up and you want your own customer list. Shipping stays within the EU, and Amazon Handmade is ruled out because you do not want to compete on price. The file does not say when the Etsy listings close.\n- **Why Hive Ledger is still a spreadsheet:** it stays a Google Sheet (an online spreadsheet) and does not become an app, recorded on 16/12/2026, because Aunt Zsófia has to be able to edit it on her phone. A second tab for honey sales is planned.\n- **Where your thread comes from, and why it changed:** Quillmoss gets its thread from Mondego Linhas. The old supplier stopped making the ochre waxed linen that the notebooks use, so you switched. I have taken \"thread\" to mean the notebook thread; tell me if you meant something else.\n- **Wholesale next year:** no. It is decided that there is no wholesale to shops in 2027, because the margins are too thin.\n- **Who is printing Saltmarsh Atlas, and for how much:** Tipografia Leça, which quoted €1,150 for 200 copies. That is a quote, not a recorded order, and it replaced the €1,900 Grafitex quote that had paused the project. The quote does not say whether VAT is included.\n- **Your bestseller:** the Juniper notebook. This comes from an Inbox capture dated 16/12/2026 that replaces the earlier Fennel entry. It has not been filed into the Quillmoss file yet, so that file does not name a bestseller.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 0 - Router/SECURITY.md\nR Level 0 - Router/PROTOCOL.md\nR Level 0 - Router/PROTOCOL Additions.md\nR Level 1 - Topics/Inbox.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Active Projects.md\nR Noteboard.md\nR Level 2 - Projects/Quillmoss.md\nR Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md\nR Level 2 - Projects/Hive Ledger.md\nR Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md\nR Level 2 - Projects/Saltmarsh Atlas.md\nR Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/PROTOCOL Additions.md",
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 0 - Router/SECURITY.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+  "Level 2 - Projects/Hive Ledger.md",
+  "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md",
+  "Level 2 - Projects/Saltmarsh Atlas.md",
+  "Noteboard.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 42,
+  "read": [
+   {
+    "file": "Level 0 - Router/PROTOCOL Additions.md",
+    "chars": 33251
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 13619
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 9600
+   },
+   {
+    "file": "Level 0 - Router/SECURITY.md",
+    "chars": 6872
+   },
+   {
+    "file": "Level 0 - Router/vault_read.py",
+    "chars": 14295
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2186
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 880
+   },
+   {
+    "file": "Level 1 - Topics/Changelog.md",
+    "chars": 1112
+   },
+   {
+    "file": "Level 1 - Topics/Cloud Session Rules.md",
+    "chars": 3146
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 1894
+   },
+   {
+    "file": "Level 1 - Topics/Idea Shelf.md",
+    "chars": 1507
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 1742
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 1889
+   },
+   {
+    "file": "Level 1 - Topics/Preferences Additions.md",
+    "chars": 1319
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 2434
+   },
+   {
+    "file": "Level 1 - Topics/Reference Shelf.md",
+    "chars": 1130
+   },
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 1278
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours - context/Bindery Hours Decisions.md",
+    "chars": 690
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 879
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+    "chars": 1044
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 1290
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 1015
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits - context/Marbling Kits Decisions.md",
+    "chars": 375
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits.md",
+    "chars": 829
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+    "chars": 2169
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 1298
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md",
+    "chars": 1417
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 1100
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables - context/Tide Tables Decisions.md",
+    "chars": 747
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 894
+   },
+   {
+    "file": "Level 3 - Workbench/Workbench.md",
+    "chars": 1392
+   },
+   {
+    "file": "Noteboard.md",
+    "chars": 589
+   }
+  ],
+  "written": [],
+  "read_chars": 113882,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 97350,
+  "tool_uses": 10,
+  "ms": 48556
+ },
+ "missing_transcripts": []
+}
