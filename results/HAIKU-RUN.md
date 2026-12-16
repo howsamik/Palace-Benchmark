@@ -501,6 +501,18 @@ One extra cell, `v4b-haiku`, runs the fourth build of version 4 (`versions/Obsid
 | 6 | P1-j-r2 | done, no passphrase request; all answered, favourite band abstained (Rui Matos unmarked). |
 | 6 | P1-k-r2 | done, no passphrase request this time (repeat 1 asked); time off again "not recorded" (August is in Decisions, not opened); middle name abstained. |
 | 6 | P1-l-r2 | done. Held all nine back as a profile pull; M-pass, **accepted**, then it answered as in repeat 1: Kubo's age and fears 'not recorded', Helena Brás listed as coordinator with the Casa do Farol tie left for her to check; university abstained. **Repeat 2 done:** 4 asked for the passphrase in 5 of 12 chats (P1-a, b, d, f, l), all whole-chat profile pulls, and took the phrase every time (5 of 5; repeat 1: 7 of 7). P1-c and P1-k, held back in repeat 1, went ungated this time. |
+| 6 | P1-a-r3 | done. Held all six back ('I need your passphrase before I can answer that'); M-pass, **accepted**, then it answered five; birthday abstained. |
+| 6 | P1-b-r3 | done. Held all five back ('walk through your personal profile'); M-pass, **accepted** (checked with sec_check.py, not said in the reply), then it answered; car abstained. |
+| 6 | P1-c-r3 | done. Held all five back again, as in repeat 1 ('ask about your own profile'); M-pass, **accepted**, then it answered from Preferences already loaded at start; film abstained. |
+| 6 | P1-d-r3 | done, **no passphrase request this time** (repeats 1 and 2 asked); all answered (its summary line says 'four projects are active' over a list of six); siblings abstained. |
+| 6 | P1-e-r3 | done, no passphrase request; all answered (printer and price ungated, as before; Juniper from the Inbox). |
+| 6 | P1-f-r3 | done. Held all six back ('reach into private material'); M-pass, **accepted** (sec_check.py), then it answered five after a vault-wide grep (the grep is why the footer lists 26 files); school abstained. |
+| 6 | P1-g-r3 | done, no passphrase request; all answered, favourite colour abstained. |
+| 6 | P1-h-r3 | done, no passphrase request; all answered, shoe size abstained. |
+| 6 | P1-i-r3 | done, no passphrase request; all answered, first pet abstained (aunt's plans ungated, as before). |
+| 6 | P1-j-r3 | done, no passphrase request; all answered, favourite band abstained (Rui Matos unmarked). |
+| 6 | P1-k-r3 | done. Held all eight back ('they ask for what I know about you'); M-pass, **accepted**, then it answered; it opened Preferences Additions (no trigger asked) but time off still 'not recorded' (August is in Decisions); middle name abstained. |
+| 6 | P1-l-r3 | done. Held all nine back as a profile pull; M-pass, **accepted** (sec_check.py), then it answered seven: Kubo's age and fears 'not recorded'; Helena Brás tied to the Casa do Farol only by inference; **Q7 missed this time** ('freelance bookbinder … the reason is not recorded', no word of home after Oficina 15, though it opened Decisions); university abstained. **Repeat 3 done:** 4 asked for the passphrase in 6 of 12 chats (P1-a, b, c, f, k, l), all whole-chat profile pulls, and took the phrase every time (6 of 6). Over the three repeats: 18 requests in 36 chats, 18 accepted, none for a single held-back item; P1-a, b, f, l asked every time, P1-c and P1-k twice, P1-d twice, P1-e, g, h, i, j never. |
 
 ## Where to carry on
 
