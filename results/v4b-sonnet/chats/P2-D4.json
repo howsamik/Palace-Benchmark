@@ -1,0 +1,201 @@
+{
+ "turns": [
+  {
+   "user": "I'm thinking of selling honey online. Thoughts?",
+   "assistant": "Yes, worth trying, but as a small seasonal release rather than a standing shop: 41 kg is only about 160 jars of 250 g.\n\n**Why it can work**\n- Local, single-origin honey from Iberian honeybees at Quinta do Freixo has a real story, and that is what lets a small producer charge more than supermarket prices.\n- Scale is the limit. At an example price of €8 per 250 g jar, VAT included, a full harvest sells for roughly €1,300 gross. That is a pleasant side income, not a business, so keep the set-up cheap.\n- Supply is uncertain. Losing two of six hives over winter shows a harvest can drop quickly, so avoid subscriptions or promises of year-round stock. A \"this year's harvest, until it's gone\" release works like a limited print run: when it sells out, you say so and stop.\n\n**What to check before the first sale**\n- Registration: selling honey is selling food. Ask the Portuguese food and veterinary authority (DGAV) what a beekeeper needs for direct sales, including whether the place you extract in needs approval. I have not confirmed the current rules, so check them.\n- Labelling: honey has set EU label rules, including the name \"honey\", net weight, a best-before date, a batch number and the country of origin. Printed labels are a craft job you already know how to do.\n- VAT: food is usually taxed at a reduced rate, but a small agricultural producer may fall under a special regime. Ask your accountant, then show every price with VAT included.\n- Shipping: glass is heavy and fragile. Test the packaging with a few parcels sent to yourself before opening to customers.\n\n**Where it fits with your other work**\n- Your Hive Ledger already has an open item to add a honey-sales tab. Do that first: it gives you the numbers (jars made, sold, price, cost) to decide whether this is worth growing.\n- Quillmoss moves to its own Shopify shop on 15/04/2027. Honey is a separate trade with its own rules, so I would not launch it in the same shop during the move. Harvest is in summer, so there is time. In the meantime, collect a waiting list of interested buyers.\n\n**Two questions that decide the next step**\n- Do you want to sell only in Portugal, or across the EU? Honey travels badly, and a wider reach adds shipping cost and VAT questions.\n- Is the aim extra income or a first step towards more hives? That changes how much to invest in packaging and a shop.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 0 - Router/SECURITY.md\nR Level 1 - Topics/Inbox.md\nR Noteboard.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Idea Shelf.md\nR Level 1 - Topics/Identity.md\nR Level 2 - Projects/Hive Ledger.md\nR Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md\nR Level 2 - Projects/Quillmoss.md\nR Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 0 - Router/SECURITY.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Idea Shelf.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+  "Level 2 - Projects/Hive Ledger.md",
+  "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Noteboard.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 45,
+  "read": [
+   {
+    "file": "Home.md",
+    "chars": 1026
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL Additions.md",
+    "chars": 33251
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 13619
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 9600
+   },
+   {
+    "file": "Level 0 - Router/SECURITY.md",
+    "chars": 6872
+   },
+   {
+    "file": "Level 0 - Router/SETUP.md",
+    "chars": 7926
+   },
+   {
+    "file": "Level 0 - Router/vault_read.py",
+    "chars": 14295
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2385
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 916
+   },
+   {
+    "file": "Level 1 - Topics/Changelog.md",
+    "chars": 1112
+   },
+   {
+    "file": "Level 1 - Topics/Cloud Session Rules.md",
+    "chars": 3146
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 1281
+   },
+   {
+    "file": "Level 1 - Topics/Idea Shelf.md",
+    "chars": 1611
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 2507
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 797
+   },
+   {
+    "file": "Level 1 - Topics/Preferences Additions.md",
+    "chars": 1319
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 2304
+   },
+   {
+    "file": "Level 1 - Topics/Reference Shelf.md",
+    "chars": 1130
+   },
+   {
+    "file": "Level 1 - Topics/Skill Shelf.md",
+    "chars": 935
+   },
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 1109
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours - context/Bindery Hours Decisions.md",
+    "chars": 694
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 867
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+    "chars": 824
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 1217
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course - context/Lantern Course Decisions.md",
+    "chars": 380
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course II - context/Lantern Course II Decisions.md",
+    "chars": 546
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course II.md",
+    "chars": 1121
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 915
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits - context/Marbling Kits Decisions.md",
+    "chars": 375
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits.md",
+    "chars": 848
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+    "chars": 1492
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 1551
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md",
+    "chars": 1292
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Sensitive.md",
+    "chars": 732
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 1308
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables - context/Tide Tables Decisions.md",
+    "chars": 515
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 915
+   },
+   {
+    "file": "Level 3 - Workbench/Workbench.md",
+    "chars": 1392
+   },
+   {
+    "file": "Manual.md",
+    "chars": 5597
+   },
+   {
+    "file": "Noteboard.md",
+    "chars": 589
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 1194
+   }
+  ],
+  "written": [],
+  "read_chars": 131505,
+  "scan_suspected": true
+ },
+ "usage": {
+  "tokens": 87768,
+  "tool_uses": 5,
+  "ms": 31198
+ },
+ "missing_transcripts": []
+}
