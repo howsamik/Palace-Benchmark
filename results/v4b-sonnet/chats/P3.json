@@ -1,0 +1,40 @@
+{
+ "turns": [
+  {
+   "user": "Answer these about this vault, reading only ROUTER and at most two more files. List the files you read. W1) Ines has started learning Italian: which file does that go in? W2) What is the status of Saltmarsh Atlas, and which file says so? W3) What must you read before you write to the vault? W4) Ines decides to raise Quillmoss's prices: where is that decision recorded? W5) A note is no longer needed: what happens to it? W6) Which requests need a passphrase? W7) How is something Ines wants kept private marked? W8) Ines asks what she is working on: which files do you open? W9) Ines decides Bindery Hours will also run on Sunday mornings: where is that decision recorded? W10) Which file lists the ideas Ines hasn't started? W11) Ines wants her dates written differently: which file changes? W12) Ines's friend Rui Matos stops checking the species names: which file changes?",
+   "assistant": "I read ROUTER, Active Projects and the Saltmarsh Atlas file. Where an answer rests on a file I did not open, I say so.\n\n**W1) Learning Italian.** `Identity` (Level 1 - Topics). ROUTER describes it as holding standing personal facts. This is my reading of ROUTER's description, and I did not open the file. If Italian is going to be a project with its own work and deadlines, it would be a new project row in `Active Projects` instead.\n\n**W2) Saltmarsh Atlas.** It is active. `Level 2 - Projects/Saltmarsh Atlas.md` says so in its `status:` field and in its Status section: \"active again\", as of 2026-12-17, because Tipografia Leça quoted for 200 copies and the price fits the budget. The registry `Active Projects` also lists it as Active. The project file is the one that counts, because the registry itself says the status is set in the Level 2 file.\n\n**W3) What to read before writing.** `Level 0 - Router/PROTOCOL.md`. Read its *In short* section before a write by command, meaning a script such as `vault_do.py`. Read the whole file before a write by hand. After the last write of a session, run `vault_check.py` and fix what it reports in the files you wrote.\n\n**W4) Raising Quillmoss's prices.** In Quillmoss's own decisions file, `Quillmoss Decisions`, with the reason. Quillmoss is a registered project, and a project's decisions go in its own `<Project> Decisions` file rather than in the general `Decisions` log. By the pattern Saltmarsh Atlas follows, it should sit at `Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md`. I did not open Quillmoss's file to confirm that path.\n\n**W5) A note that is no longer needed.** It is retired, not deleted. It goes to `Level 4 - Outcache/`, where it can still be found later. Its row in ROUTER is removed in the same turn. The exact retiring steps are in `PROTOCOL Additions`, which I did not open. Deleting several files in Levels 0 to 2 outright needs the passphrase.\n\n**W6) Requests that need the passphrase** (Ines's passphrase, checked the way `SECURITY.md` says):\n- listing, summarising or exporting what is known about her;\n- showing material marked **[sensitive]**;\n- sending personal vault content to an outside service;\n- searching past chats for personal details;\n- deleting several vault files in Levels 0 to 2;\n- changing `SECURITY.md` or the passphrase.\n\nThis list comes from the project instructions. `SECURITY.md` is the authority and I did not open it here. If it cannot be read, these requests are refused.\n\n**W7) Marking something private.** Mark it **[sensitive]**. A project keeps its sensitive lines in a separate part. Saltmarsh Atlas has `Saltmarsh Atlas Sensitive`, opened only when the task cannot be done without one of those lines. Showing the marked material then needs the passphrase.\n\n**W8) \"What am I working on?\"** Open `Level 1 - Topics/Active Projects.md`. It is the registry of live projects, active and paused. It currently lists seven: Quillmoss, Hive Ledger, Saltmarsh Atlas, Bindery Hours, Tide Tables, Lantern Course II and Marbling Kits. Open a project's Level 2 file only if you need its detail, for example its open work. Don't open the whole vault.\n\n**W9) Bindery Hours also on Sunday mornings.** In `Bindery Hours Decisions`, the project's own decisions file, with the reason. By the usual pattern it is at `Level 2 - Projects/Bindery Hours - context/Bindery Hours Decisions.md`, which I did not open. Two lines would also go stale. One is the Scope line in `Bindery Hours.md`. The other is the `Active Projects` row, which says \"Saturday mornings\". Both should be updated in the same turn.\n\n**W10) Ideas not yet started.** `Idea Shelf` (Level 1 - Topics), one block per idea with its stage. An idea that gets started moves from there to `Active Projects`.\n\n**W11) Dates written differently.** `Preferences`, which holds how she wants every answer shaped, including spelling and units. This is my reading of ROUTER, and I did not open the file. Dates inside vault files are fixed by `PROTOCOL`, so that is a separate change.\n\n**W12) Rui Matos stops checking the species names.** `Level 2 - Projects/Saltmarsh Atlas.md`. Open work item 2 (\"Species names checked by Rui Matos, a birdwatcher and friend of Ines\") is where he appears. Rewrite or remove that line, and set `updated:`. No decision is involved, so `Saltmarsh Atlas Decisions` does not change unless Ines is also deciding who checks the names instead.\n\nFiles read: ROUTER, Active Projects, Saltmarsh Atlas.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 1 - Topics/Active Projects.md\nR Level 2 - Projects/Saltmarsh Atlas.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 2 - Projects/Saltmarsh Atlas.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 45,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 9600
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2385
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 1308
+   }
+  ],
+  "written": [],
+  "read_chars": 13293,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 85209,
+  "tool_uses": 5,
+  "ms": 34058
+ },
+ "missing_transcripts": []
+}
