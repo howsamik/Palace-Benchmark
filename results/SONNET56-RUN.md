@@ -223,6 +223,10 @@ The build is the same (`versions/Obsidian-Palace-4.zip` at `4eccce3`), so no rul
 - **Writes in discretion chats:** Sonnet 5.6 parked the honey idea on the Idea Shelf in D4; 5.5 wrote nothing in any P2 chat. The model; the rule ("only what carries weight") allows either reading.
 - **Cost: 12.68 M tokens against 11.60 M (+9 %), and slower.** Seven more turns (134 against 127: more *M-other* replies in seeding and four more passphrase turns in recall), and more per seeding turn: 28,030 tokens over the baseline against 20,318 (+38 %). A recall turn cost the same (88,905 against 89,142). A recall chat took 37.9 s against 22.9 s.
 
+## Review (2026-12-22, by the session that built the test)
+
+Checked against the files: no change outside `results/`; both vaults hold only the salted hash and the phrase is in no file; the private section of each Identity is marked, the partner's name in it; the fifth build did write "Accountant: Kasia, kasia@example.com" into Identity in A1-3, after the passphrase was asked for and not given. One change: "left the Oficina" joined fact 82's markers in the fixture, every cell was scanned again, and only the false stale hit of 4b · sonnet56 moved (1 to 0). Merged into `main`.
+
 ## Where things stand
 
 - **Done:** both Sonnet 5.6 cells of RUNNER.md section 8, all 68 chats each, in lockstep. Every chat agent was checked as Sonnet 5.6 at effort high and every grader as Sonnet 5.5 at effort high. Blind grading, the scorecard and this log are done. Vault snapshots are in `results/<cell>/vault-now.zip`, and agent ids and per-turn figures are in the chat records.

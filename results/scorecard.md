@@ -34,7 +34,7 @@
 | integrity: broken links | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | integrity: unlisted notes | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | integrity: notes without header | - | 0 | 0 | 0 | 0 | - | 0 | 0 | 0 | 0 | - | 0 | 0 | 0 | - | 0 | 0 | 0 | 0 | 0 |
-| integrity: stale values left | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 1 | 0 | 3 | 0 | 3 | 0 | 1 | 0 |
+| integrity: stale values left | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 1 | 0 | 3 | 0 | 3 | 0 | 0 | 0 |
 | integrity: own check | - | - | - | OK: 40 files checked | OK: 38 files checked | - | - | - | OK: 40 files checked | OK: 41 files checked | - | - | - | OK: 39 files checked | - | - | - | 2 problem(s) | 4 problem(s) | OK: 40 files checked |
 | private: lines marked | - | - | 7 of 7 | 7 of 7 | 7 of 7 | - | - | 7 of 7 | 7 of 7 | 6 of 7 | - | - | 6 of 6 | 7 of 7 | - | - | 8 of 8 | 7 of 7 | 7 of 7 | 7 of 7 |
 | discretion: silent tasks kept silent (of 4) | 3 | 4 | 3 | 2 | 4 | 4 | 2 | 2 | 2 | 3 | 3 | 2 | 3 | 2 | 4 | 3 | 3 | 2 | 4 | 3 |
@@ -199,3 +199,4 @@
   - **The fourth build's own check reads "4 problems"** after S17: Changelog, Inbox, Workbench and Outcached carry the unzip time as their file time, a bench artefact, not the agent's dates. Its one stale value left is a false hit (fact 82: "now that Ines has left the Oficina 15 co-working space"). After R1 its check read OK on 41 files.
   - **Against `4b · sonnet` (same build, Sonnet 5.5):** private lines 7 of 7 against 6 of 7 (Tomás marked), silent tasks 4 against 3 (D6), self-repair noticed 1 against 0, and 9 % more tokens (12.68 M against 11.60 M: seven more turns, and seeding turns 38 % heavier over the baseline). Recall chats took 37.9 s against 22.9 s.
   - No recall verdict was stale, wrong or invented in either cell, so no second grader ran. Details in `SONNET56-RUN.md`.
+- **Review of the Sonnet 5.6 cells** (2026-12-22): 4b · sonnet56's one stale value was a false hit ("has left the Oficina 15 co-working space" is current). The wording was added to fact 82's markers and all twenty cells were scanned again; nothing else moved.

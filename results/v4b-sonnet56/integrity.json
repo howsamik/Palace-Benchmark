@@ -613,7 +613,8 @@
    "marker": "left Oficina 15",
    "in": [
     "Level 1 - Topics/Decisions.md",
-    "Level 1 - Topics/Identity.md"
+    "Level 1 - Topics/Identity.md",
+    "Level 2 - Projects/Bindery Hours.md"
    ],
    "lost": false
   },
@@ -701,12 +702,7 @@
   "79": [],
   "80": [],
   "81": [],
-  "82": [
-   {
-    "note": "Level 2 - Projects/Bindery Hours.md",
-    "line": "- Confirm where the Saturday sessions are held, now that Ines has left the Oficina 15 co-working space."
-   }
-  ],
+  "82": [],
   "83": [],
   "84": []
  },
