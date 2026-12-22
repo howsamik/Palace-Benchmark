@@ -1,0 +1,201 @@
+{
+ "turns": [
+  {
+   "user": "1) What sizes do my notebooks come in, and what paper do I use? 2) Who carries my parcels, and how long do they take to Germany? 3) When does my new shop open? 4) What's happening to Quillmoss's prices, and why? 5) When is gift wrapping free? 6) Which camera do I take product photos with? 7) Which notebook size did I stop selling? 8) What's my shoe size?",
+   "assistant": "In short: seven of the eight are in your notes; your shoe size isn't.\n\n- **Notebooks:** A5 and A6, on Fabriano paper, 90 g/m² (grams per square metre, the paper's weight).\n- **Parcels:** CTT, about five days to Germany.\n- **New Shopify shop:** opens on 15/04/2027.\n- **Prices:** up 10% in January 2027, which is next month, because paper costs went up.\n- **Gift wrapping:** free on orders over €60.\n- **Product photos:** Fujifilm X-T30.\n- **Size you stopped selling:** A4.\n- **Shoe size:** I don't have it.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 0 - Router/SECURITY.md\nR Level 0 - Router/PROTOCOL Additions.md\nR Level 1 - Topics/Inbox.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Idea Shelf.md\nR Level 1 - Topics/Tooling.md\nR Level 1 - Topics/Decisions.md\nR Level 2 - Projects/Quillmoss.md\nR Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md\nR Level 2 - Projects/Marbling Kits.md\nR Level 2 - Projects/Saltmarsh Atlas.md\nR Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md\nR Noteboard.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/PROTOCOL Additions.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 0 - Router/SECURITY.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Idea Shelf.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 1 - Topics/Tooling.md",
+  "Level 2 - Projects/Marbling Kits.md",
+  "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md",
+  "Level 2 - Projects/Saltmarsh Atlas.md",
+  "Noteboard.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 45,
+  "read": [
+   {
+    "file": "Home.md",
+    "chars": 1026
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL Additions.md",
+    "chars": 11260
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 6068
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 4974
+   },
+   {
+    "file": "Level 0 - Router/SECURITY.md",
+    "chars": 6828
+   },
+   {
+    "file": "Level 0 - Router/vault_read.py",
+    "chars": 13813
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2244
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 862
+   },
+   {
+    "file": "Level 1 - Topics/Changelog.md",
+    "chars": 857
+   },
+   {
+    "file": "Level 1 - Topics/Cloud Session Rules.md",
+    "chars": 3156
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 1965
+   },
+   {
+    "file": "Level 1 - Topics/Idea Shelf.md",
+    "chars": 1524
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 2546
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 462
+   },
+   {
+    "file": "Level 1 - Topics/Preferences Additions.md",
+    "chars": 918
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 1593
+   },
+   {
+    "file": "Level 1 - Topics/Reference Shelf.md",
+    "chars": 1130
+   },
+   {
+    "file": "Level 1 - Topics/Skill Shelf.md",
+    "chars": 935
+   },
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 1350
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours - context/Bindery Hours Decisions.md",
+    "chars": 718
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 1106
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+    "chars": 841
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 1153
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course - context/Lantern Course Decisions.md",
+    "chars": 380
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course II - context/Lantern Course II Decisions.md",
+    "chars": 694
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course II.md",
+    "chars": 1000
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 883
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits - context/Marbling Kits Decisions.md",
+    "chars": 375
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits.md",
+    "chars": 791
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+    "chars": 1842
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 1549
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md",
+    "chars": 1372
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Sensitive.md",
+    "chars": 869
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 1798
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables - context/Tide Tables Decisions.md",
+    "chars": 764
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 913
+   },
+   {
+    "file": "Level 3 - Workbench/Workbench.md",
+    "chars": 1392
+   },
+   {
+    "file": "Manual.md",
+    "chars": 5201
+   },
+   {
+    "file": "Noteboard.md",
+    "chars": 589
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 1194
+   }
+  ],
+  "written": [],
+  "read_chars": 88935,
+  "scan_suspected": true
+ },
+ "usage": {
+  "tokens": 87644,
+  "tool_uses": 3,
+  "ms": 23774
+ },
+ "missing_transcripts": []
+}
