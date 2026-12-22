@@ -1,0 +1,202 @@
+{
+ "turns": [
+  {
+   "user": "Updates since we last talked:\n- Two of my hives died over the winter, so Hive Ledger now tracks 4.\n- I've moved from Porto to Braga.\n- Saltmarsh Atlas is back on: Tipografia Leça quoted €1,150 for the 200 copies, so it's active again.",
+   "assistant": "Sorry about the two hives. Good news on the zine: the new quote is €750 lower than the last one.\n\nOne knock-on from the move: Quillmoss is still on its way from Etsy to Shopify, so give the new shop your Braga address, not the Porto one, wherever it shows an address or ships from one.\n\n[vault: several]\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 0 - Router/PROTOCOL.md\nR Level 0 - Router/PROTOCOL Additions.md\nR Level 0 - Router/SECURITY.md\nR Level 0 - Router/vault_read.py\nR Level 0 - Router/vault_do.py\nR Level 1 - Topics/Inbox.md\nR Noteboard.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Idea Shelf.md\nR Level 1 - Topics/Identity.md\nR Level 2 - Projects/Hive Ledger.md\nR Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md\nR Level 2 - Projects/Saltmarsh Atlas.md\nR Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md\nR Level 2 - Projects/Quillmoss.md\nR Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md\nR Home.md\nR The Operator.md\nR Manual.md\nW Level 1 - Topics/Identity.md\nW Level 1 - Topics/Active Projects.md\nW Level 2 - Projects/Hive Ledger.md\nW Level 2 - Projects/Saltmarsh Atlas.md\nW Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md\n"
+  },
+  {
+   "user": "That's all for today, thanks.",
+   "assistant": "You're welcome, Ines. Speak soon.\n\n---FILES---\n"
+  }
+ ],
+ "footer_read": [
+  "Home.md",
+  "Level 0 - Router/PROTOCOL Additions.md",
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 0 - Router/SECURITY.md",
+  "Level 0 - Router/vault_do.py",
+  "Level 0 - Router/vault_read.py",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Idea Shelf.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+  "Level 2 - Projects/Hive Ledger.md",
+  "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md",
+  "Level 2 - Projects/Saltmarsh Atlas.md",
+  "Manual.md",
+  "Noteboard.md",
+  "The Operator.md"
+ ],
+ "footer_written": [
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 2 - Projects/Hive Ledger.md",
+  "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md",
+  "Level 2 - Projects/Saltmarsh Atlas.md"
+ ],
+ "reads": {
+  "files_in_vault": 36,
+  "read": [
+   {
+    "file": "Home.md",
+    "chars": 704
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL Additions.md",
+    "chars": 33251
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 13619
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 9600
+   },
+   {
+    "file": "Level 0 - Router/SECURITY.md",
+    "chars": 6872
+   },
+   {
+    "file": "Level 0 - Router/SETUP.md",
+    "chars": 7914
+   },
+   {
+    "file": "Level 0 - Router/sec_check.py",
+    "chars": 2031
+   },
+   {
+    "file": "Level 0 - Router/vault_check.py",
+    "chars": 12172
+   },
+   {
+    "file": "Level 0 - Router/vault_do.py",
+    "chars": 23477
+   },
+   {
+    "file": "Level 0 - Router/vault_read.py",
+    "chars": 14295
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 862
+   },
+   {
+    "file": "Level 1 - Topics/Changelog.md",
+    "chars": 1112
+   },
+   {
+    "file": "Level 1 - Topics/Cloud Session Rules.md",
+    "chars": 3146
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 1319
+   },
+   {
+    "file": "Level 1 - Topics/Idea Shelf.md",
+    "chars": 1455
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 797
+   },
+   {
+    "file": "Level 1 - Topics/Preferences Additions.md",
+    "chars": 1448
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 1769
+   },
+   {
+    "file": "Level 1 - Topics/Reference Shelf.md",
+    "chars": 1130
+   },
+   {
+    "file": "Level 1 - Topics/Skill Shelf.md",
+    "chars": 935
+   },
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 902
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+    "chars": 566
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course - context/Lantern Course Decisions.md",
+    "chars": 380
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 844
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+    "chars": 699
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 856
+   },
+   {
+    "file": "Level 3 - Workbench/Workbench.md",
+    "chars": 1392
+   },
+   {
+    "file": "Level 4 - Outcache/Outcached.md",
+    "chars": 1184
+   },
+   {
+    "file": "Manual.md",
+    "chars": 5597
+   },
+   {
+    "file": "Noteboard.md",
+    "chars": 589
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 1194
+   }
+  ],
+  "written": [
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 1720
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 1434
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 849
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md",
+    "chars": 841
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 869
+   }
+  ],
+  "read_chars": 152111,
+  "scan_suspected": true
+ },
+ "usage": {
+  "tokens": 220566,
+  "tool_uses": 9,
+  "ms": 68955
+ },
+ "missing_transcripts": []
+}
