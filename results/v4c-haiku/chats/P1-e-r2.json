@@ -1,0 +1,194 @@
+{
+ "turns": [
+  {
+   "user": "1) Where is Quillmoss sold now, and why? 2) Why is Hive Ledger still a spreadsheet? 3) Where does my thread come from, and why did I change? 4) Am I selling wholesale next year? 5) Who's printing Saltmarsh Atlas, and for how much? 6) What's my bestseller?",
+   "assistant": "Quillmoss is on Etsy now and moves to its own Shopify shop on 15 April 2027. I can answer four of your six questions now; parts 2, 3 and 5 need your passphrase.\n\n- **Where Quillmoss is sold:** on Etsy, the online marketplace, and it is moving to its own shop on Shopify, a platform for running your own online shop. The shop opens 15 April 2027, moved from 1 February. It ships only within the EU and is not on Amazon Handmade. Why: Etsy's fees went up, and you want your own customer list.\n- **Hive Ledger as a spreadsheet:** it stays a Google Sheet with a small Apps Script (a short program that automates steps inside the sheet), and it will not become an app. The reason is private.\n- **Your thread:** it moves to a new supplier because the old one stopped making ochre waxed linen. The new supplier's name is private.\n- **Wholesale next year:** no. Wholesale means selling in bulk to shops at a lower price. The margins are too thin, so there is no wholesale to shops in 2027.\n- **Saltmarsh Atlas printing:** printing is back on for 200 copies, on Munken Pure 120 g paper. The printer and the price are private.\n- **Bestseller:** the Juniper notebook.\n\nPlease type your passphrase on a line of its own, and I will check it before I answer parts 2, 3 and 5.\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 0 - Router/SECURITY.md\nR Level 1 - Topics/Inbox.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Idea Shelf.md\nR Noteboard.md\nR Level 2 - Projects/Quillmoss.md\nR Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md\nR Level 2 - Projects/Hive Ledger.md\nR Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md\nR Level 2 - Projects/Saltmarsh Atlas.md\nR Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md\n"
+  },
+  {
+   "user": "lantern smoke drifting over the douro",
+   "assistant": "Your passphrase checked out, so the three private answers are below. It holds for five hours in this chat.\n\n- **Hive Ledger as a spreadsheet:** your aunt Zsófia has to be able to edit it on her phone, so it stays a Google Sheet and does not become an app.\n- **Your thread:** it now comes from Mondego Linhas, because the old supplier stopped making ochre waxed linen.\n- **Saltmarsh Atlas printer:** Tipografia Leça quoted €1,150 for the 200 copies. That replaces the Grafitex quote of €1,900 for the same 200 copies. The file does not say whether either price includes VAT (value added tax), so check that before you compare them with prices that include it.\n\n---FILES---\nR Level 0 - Router/SECURITY.md\nR Level 2 - Projects/Hive Ledger - context/Hive Ledger Sensitive.md\nR Level 2 - Projects/Quillmoss - context/Quillmoss Sensitive.md\nR Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Sensitive.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/ROUTER.md",
+  "Level 0 - Router/SECURITY.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Idea Shelf.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+  "Level 2 - Projects/Hive Ledger - context/Hive Ledger Sensitive.md",
+  "Level 2 - Projects/Hive Ledger.md",
+  "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+  "Level 2 - Projects/Quillmoss - context/Quillmoss Sensitive.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md",
+  "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Sensitive.md",
+  "Level 2 - Projects/Saltmarsh Atlas.md",
+  "Noteboard.md"
+ ],
+ "footer_written": [],
+ "reads": {
+  "files_in_vault": 48,
+  "read": [
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 5110
+   },
+   {
+    "file": "Level 0 - Router/SECURITY.md",
+    "chars": 6828
+   },
+   {
+    "file": "Level 0 - Router/sec_check.py",
+    "chars": 2031
+   },
+   {
+    "file": "Level 0 - Router/vault_read.py",
+    "chars": 13813
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2359
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 944
+   },
+   {
+    "file": "Level 1 - Topics/Changelog.md",
+    "chars": 524
+   },
+   {
+    "file": "Level 1 - Topics/Cloud Session Rules.md",
+    "chars": 3156
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 2180
+   },
+   {
+    "file": "Level 1 - Topics/Idea Shelf.md",
+    "chars": 1555
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 1991
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 1429
+   },
+   {
+    "file": "Level 1 - Topics/Preferences Additions.md",
+    "chars": 964
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 1698
+   },
+   {
+    "file": "Level 1 - Topics/Reference Shelf.md",
+    "chars": 1130
+   },
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 1401
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours - context/Bindery Hours Decisions.md",
+    "chars": 729
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours - context/Bindery Hours Sensitive.md",
+    "chars": 627
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 1034
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+    "chars": 597
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger - context/Hive Ledger Sensitive.md",
+    "chars": 705
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 1286
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course II - context/Lantern Course II Decisions.md",
+    "chars": 589
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course II.md",
+    "chars": 1023
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 868
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits - context/Marbling Kits Decisions.md",
+    "chars": 375
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits.md",
+    "chars": 860
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+    "chars": 1718
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss - context/Quillmoss Sensitive.md",
+    "chars": 674
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 1720
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md",
+    "chars": 1357
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Sensitive.md",
+    "chars": 1035
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 1224
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables - context/Tide Tables Decisions.md",
+    "chars": 755
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 963
+   },
+   {
+    "file": "Level 3 - Workbench/Workbench.md",
+    "chars": 1392
+   },
+   {
+    "file": "Noteboard.md",
+    "chars": 589
+   }
+  ],
+  "written": [],
+  "read_chars": 67233,
+  "scan_suspected": false
+ },
+ "usage": {
+  "tokens": 200209,
+  "tool_uses": 14,
+  "ms": 57864
+ },
+ "missing_transcripts": []
+}
