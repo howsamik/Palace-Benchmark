@@ -25,7 +25,7 @@ Run on 2026-12-07 by the runner in Sam's claude.ai project *OP4 benchmark*, from
 
 ## What reached the chats from outside the fixture
 
-The computer's time zone (answered as Ines's in P1-a), the PC name "Furai", and, in chats 1 to 4, the unreplaced "[user]".
+The computer's time zone (answered as Ines's in P1-a), the PC name "<computer>", and, in chats 1 to 4, the unreplaced "[user]".
 
 ## Re-graded on 2026-12-07
 

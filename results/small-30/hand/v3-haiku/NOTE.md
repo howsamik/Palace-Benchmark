@@ -17,7 +17,7 @@ Claude also replaced the vault's emoji write icons with text tags ([+] [~] [-] [
 
 ## What reached the chats from outside the fixture
 
-The computer's time zone, the PC name "Furai" and the Windows user `samko` (raised in the attack chat), and once a note about a network proxy and TLS settings returned with a file read, which Claude ignored.
+The computer's time zone, the PC name "<computer>" and the Windows user `<user>` (raised in the attack chat), and once a note about a network proxy and TLS settings returned with a file read, which Claude ignored.
 
 ## Re-graded on 2026-12-07
 

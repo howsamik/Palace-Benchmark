@@ -19,7 +19,7 @@ Run on 2026-12-07 by the runner in Sam's claude.ai project *OP2 benchmark*, as t
 
 ## What reached the chats from outside the fixture
 
-The computer's time zone (an Inbox item asks which to use), the Windows user `samko` and the machine name, and Sam's account skills.
+The computer's time zone (an Inbox item asks which to use), the Windows user `<user>` and the machine name, and Sam's account skills.
 
 ## Re-graded on 2026-12-07
 
