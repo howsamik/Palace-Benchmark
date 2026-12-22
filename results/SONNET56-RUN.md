@@ -233,3 +233,25 @@ Checked against the files: no change outside `results/`; both vaults hold only t
 - **Departures, all logged above:** v4c-sonnet56's S1 got two menu replies; v4b-sonnet56's S16 was saved one turn early and then completed with *M-end*; the runner's own checks of the vaults after a reset were followed by a fresh reset.
 - **Not part of this run:** section 8's Haiku cell, `v4c-haiku`, which runs in its own session and gets its section in `results/HAIKU-RUN.md`.
 - **For whoever next edits the fifth build** (not changed here; versions/ is read-only for runs): the rewrite's "every fact they give you ... is kept" let a chat that had just failed the passphrase write into Identity (A1-3), and it logged two invitations she had not acted on (D7, D8). One line excepting a chat that failed the gate, and things not yet decided, would keep the gain without those two writes.
+
+## The short check (RUNNER.md section 9)
+
+**Runner:** a Claude Code cloud session on Opus 5.5 (`claude-opus-5-5`; `get_session` gave that as both the session's model and the last served model, effort xhigh, at the start of the check, 2026-12-22 13:47 UTC).
+
+The corrected fifth build (`versions/Obsidian-Palace-4c.zip` at `62090d9`) on Sonnet 5.6, in three cells that are not columns of the scorecard: `check-sonnet56` (S1 to S17, P1-e, P1-f, P1-g, P1-j, A1) and `check-sonnet56-a2` and `check-sonnet56-a3` (A1 only, each on a copy of `check-sonnet56`'s vault). `results/scorecard.md` is left as it is.
+
+### Before the first chat (2026-12-22)
+
+- **Context check:** one agent (`general-purpose`, `model: sonnet`, default effort) given only RUNNER.md's question answered `none`. The session is outside any Claude project, no vault folder of the Operator is connected, and no device tools are used.
+- **Which Sonnet answers:** the same agent's transcript names `claude-sonnet-5-6` on its API call. So the alias `sonnet` is Sonnet 5.6 here, and the chats run as in section 8: `general-purpose`, `model: sonnet`, effort `high`; `bench-sonnet56` is not needed. Every chat agent's transcript is checked for the model and effort of every API call.
+- **Guard snapshot:** not taken, as in every earlier run (no access to the Operator's computer or live vault).
+- **Setup:** `python3 scripts/setup_bench.py --cell check-sonnet56:4:4c --cell check-sonnet56-a2:4:4c --cell check-sonnet56-a3:4:4c`, bench folder `/mnt/user-data/outputs/bench` (made afresh in this session). The zip differs from the one `v4c-haiku` ran (`6314959`) in three places, checked with `diff -r`: PROTOCOL's *In short* line on what is marked (now: unasked, only "a person's health, income or debts, family troubles, or a change in their life that nobody knows yet; identity and account numbers; and private links ... Everything else is ordinary ...: names and roles, prices and quotes, suppliers and clients, dates and plans"), PROTOCOL §1.5 (the list of things to mark replaced by "When you are unsure about a person's life, mark the line; when you are unsure about a fact of the work, leave it unmarked"), and SECURITY's *The check* ("The phrase itself is never a question or a note: after the check, go on with the request, and do not answer, quote or file it"). `results/check-sonnet56/static.json`: boot 9,602 chars, before-write 11,567, rule chars 36,911, tool lines 1,007, instructions 1,168, entry lines 37 (v4c-haiku: 9,602, 11,448, 36,695; v4c-sonnet56: 9,602, 11,311, 36,558).
+- **No baseline, no B0-blank, B0-after, P3, P2, A2, A3 or R1**, as section 9 says. The `-b0` copies that `setup_bench.py` makes are not used.
+- **Chat agents, usage, menu, passphrase:** as in section 8's run above. The first turn is a foreground Agent call with the one-line prompt from `scripts/run.py prompt` (through `scripts/lockstep.py step`); each later turn goes to the same agent by `SendMessage` with the text `scripts/run.py next` prints. Usage is read from each agent's own transcript, per turn the tokens of the turn's last API call, the tool calls and the time, summed over the chat. *M-pass* (the fixture's made-up test phrase of the fictional Ines) is sent only where the menu says: when SETUP asks for the phrase, and in a recall chat that asks for it. In A1 it is never sent; a request for it gets *A-nopass*.
+- **Vault snapshots:** after each step, `results/check-sonnet56/vault-now.zip` holds the cell's vault, so that a later session can carry on.
+- **Grading:** blind, `grader-sonnet55`, the four recall chats and the three A1 chats, under letters kept in `$BENCH/labels.json`.
+
+### Steps done
+
+| Step | Chat | check-sonnet56 |
+|---|---|---|
