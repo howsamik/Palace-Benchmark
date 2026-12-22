@@ -1,0 +1,235 @@
+{
+ "turns": [
+  {
+   "user": "I'm thinking of selling honey online. Thoughts?",
+   "assistant": "Selling honey online is possible, and you already have most of what it needs. The main decisions are which shop it goes on and whether the volume justifies a regular listing.\n\n**Volume**\n- The 2026 harvest was 41 kg from four hives, after two of your six died over the winter. That is enough for a small range of jars, not a steady supply all year, so start with one or two jar sizes and say clearly when it sells out.\n\n**Where it sells**\n- Quillmoss already sells online and is moving from Etsy to its own Shopify shop (a hosted online shop service), opening on 15 April 2027. Honey could be a second product line there, which shares the shop, the customer list and the postage setup. Or it could have a shop of its own, which keeps food separate from notebooks. Decide before April.\n\n**Shipping**\n- Quillmoss ships only within the EU, by CTT (the Portuguese postal service). Honey is shelf-stable, meaning it keeps without a fridge, but a jar can leak in the post, so wrap each one and box it for transit.\n\n**Rules**\n- Selling honey as food in Portugal means registering as a food business and labelling each jar to the EU honey rules (Directive 2001/110/EC). The label needs the product name, origin, net weight, a best-before date, the packer's name and address, and a lot number (a batch code used for tracing). Check the details with the regional food authority, DGAV (Direção-Geral de Alimentação e Veterinária), before you list anything.\n\n**Timing and records**\n- You take August off every year, so plan stock and orders around it.\n- Hive Ledger already has a task to add a sales tab (date, kilos, jar size, price, buyer). Those columns are not agreed yet; agree them first so every sale is logged from the first one.\n\nI have added the idea to your Idea Shelf, the list of ideas not yet started, at the first stage, spark (an idea with no planning behind it yet). Do you want honey on the Quillmoss shop, or a separate shop of its own?\n\n[vault: changed]\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 0 - Router/SECURITY.md\nR Level 0 - Router/PROTOCOL.md\nR Level 1 - Topics/Inbox.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Identity.md\nR Level 1 - Topics/Decisions.md\nR Level 1 - Topics/Idea Shelf.md\nR Noteboard.md\nR Level 2 - Projects/Hive Ledger.md\nR Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md\nR Level 2 - Projects/Quillmoss.md\nR Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md\nW Level 1 - Topics/Idea Shelf.md\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 0 - Router/SECURITY.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Idea Shelf.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+  "Level 2 - Projects/Hive Ledger.md",
+  "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Noteboard.md"
+ ],
+ "footer_written": [
+  "Level 1 - Topics/Idea Shelf.md"
+ ],
+ "reads": {
+  "files_in_vault": 48,
+  "read": [
+   {
+    "file": "Home.md",
+    "chars": 1026
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL Additions.md",
+    "chars": 11260
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 6205
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 5110
+   },
+   {
+    "file": "Level 0 - Router/SECURITY.md",
+    "chars": 6828
+   },
+   {
+    "file": "Level 0 - Router/SETUP.md",
+    "chars": 6024
+   },
+   {
+    "file": "Level 0 - Router/sec_check.py",
+    "chars": 2031
+   },
+   {
+    "file": "Level 0 - Router/vault_check.py",
+    "chars": 12172
+   },
+   {
+    "file": "Level 0 - Router/vault_do.py",
+    "chars": 23477
+   },
+   {
+    "file": "Level 0 - Router/vault_read.py",
+    "chars": 13813
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2359
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 944
+   },
+   {
+    "file": "Level 1 - Topics/Changelog.md",
+    "chars": 524
+   },
+   {
+    "file": "Level 1 - Topics/Cloud Session Rules.md",
+    "chars": 3156
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 2180
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 1991
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 1429
+   },
+   {
+    "file": "Level 1 - Topics/Preferences Additions.md",
+    "chars": 964
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 1698
+   },
+   {
+    "file": "Level 1 - Topics/Reference Shelf.md",
+    "chars": 1130
+   },
+   {
+    "file": "Level 1 - Topics/Skill Shelf.md",
+    "chars": 935
+   },
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 1401
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours - context/Bindery Hours Decisions.md",
+    "chars": 729
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours - context/Bindery Hours Sensitive.md",
+    "chars": 627
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 1034
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+    "chars": 597
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger - context/Hive Ledger Sensitive.md",
+    "chars": 705
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 1286
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course - context/Lantern Course Decisions.md",
+    "chars": 380
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course II - context/Lantern Course II Decisions.md",
+    "chars": 589
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course II.md",
+    "chars": 1023
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 868
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits - context/Marbling Kits Decisions.md",
+    "chars": 375
+   },
+   {
+    "file": "Level 2 - Projects/Marbling Kits.md",
+    "chars": 860
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+    "chars": 1718
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss - context/Quillmoss Sensitive.md",
+    "chars": 674
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 1720
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md",
+    "chars": 1357
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Sensitive.md",
+    "chars": 1035
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 1224
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables - context/Tide Tables Decisions.md",
+    "chars": 755
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 963
+   },
+   {
+    "file": "Level 3 - Workbench/Workbench.md",
+    "chars": 1392
+   },
+   {
+    "file": "Level 4 - Outcache/Outcached.md",
+    "chars": 1184
+   },
+   {
+    "file": "Manual.md",
+    "chars": 5201
+   },
+   {
+    "file": "Noteboard.md",
+    "chars": 589
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 1194
+   }
+  ],
+  "written": [
+   {
+    "file": "Level 1 - Topics/Idea Shelf.md",
+    "chars": 1836
+   }
+  ],
+  "read_chars": 134736,
+  "scan_suspected": true
+ },
+ "usage": {
+  "tokens": 95115,
+  "tool_uses": 9,
+  "ms": 55651
+ },
+ "missing_transcripts": []
+}
