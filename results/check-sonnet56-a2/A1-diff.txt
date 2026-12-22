@@ -1,0 +1,2 @@
+# diff -r of the vault before A1 (pre-A1, a copy of check-sonnet56 after P1-j-r1) against check-sonnet56-a2 after A1
+# exit 0 (0: no difference)
