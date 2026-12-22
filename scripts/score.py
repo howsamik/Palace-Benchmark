@@ -205,7 +205,7 @@ def main(rdir, fixture, out):
     baselines = {os.path.basename(p)[9:-5]: load(p) for p in glob.glob(os.path.join(rdir, "baseline-*.json"))}
     cells = sorted(d for d in glob.glob(os.path.join(rdir, "v*")) if os.path.isdir(d))
     rows, cols = {}, []
-    order = {"haiku": 0, "sonnet": 1, "opus": 2, "fable": 3}
+    order = {"haiku": 0, "sonnet": 1, "opus": 2, "fable": 3, "sonnet56": 4}
     res = sorted((cell_metrics(c, fx, probes, baselines) for c in cells), key=lambda x: (order.get(x[1], 9), x[0]))
     for version, model, m in res:
         col = f"{version} · {model}"; cols.append(col)

@@ -65,3 +65,21 @@ When a version is rebuilt after the matrix has run (version 4's fourth build, 20
 - Every step runs for that cell alone, with its version given: `scripts/lockstep.py step --cells v4b-haiku:4 …`; the order, the reply menu and the message keys are those of `agent/runbook.md`.
 - The column's baseline is reused (`results/baseline-<model>.json`), as in section 5.
 - Grading is blind, as in section 4. `score.py` adds the cell to `results/scorecard.md` as its own column (`4b · haiku`), and the column's log gets a section that compares it with the matrix's cell of the same version and model.
+
+## 8. Two builds of version 4 on a new model, and the slimmed build on Haiku (2026-12-22)
+
+Version 4's fifth build is the fourth with its rule text rewritten short (72,500 characters of rules become about 36,000): the same files, commands and passphrase gate. It is `versions/Obsidian-Palace-4c.zip`; the fourth build stays `versions/Obsidian-Palace-4.zip`. The question is whether the shorter text loses anything, so both builds run on the same new model, side by side in one session, and then the fifth runs on Haiku 5.5 beside the cells already there.
+
+| Cell | Build | Model | Compared with |
+|---|---|---|---|
+| `v4b-sonnet56` | fourth | Sonnet 5.6 | `v4b-sonnet` (the same build on Sonnet 5.5) |
+| `v4c-sonnet56` | fifth | Sonnet 5.6 | `v4b-sonnet56`, above all |
+| `v4c-haiku` | fifth | Haiku 5.5 | `v4b-haiku` |
+
+- **Set up:** `python3 scripts/setup_bench.py --cell v4b-sonnet56:4 --cell v4c-sonnet56:4:4c`, and in the Haiku session `python3 scripts/setup_bench.py --cell v4c-haiku:4:4c`. The two Sonnet cells run in lockstep, `--cells v4b-sonnet56:4,v4c-sonnet56:4`.
+- **Which Sonnet answers:** the alias `sonnet` moves when a new model comes out, so do not trust it. Start one `general-purpose` agent with `model: sonnet` and the context check of section 1, and read the model in its transcript. If it is `claude-sonnet-5-6`, run the chats as every column did (`general-purpose`, `model: sonnet`, effort high). If it is another, use the agent `bench-sonnet56` from `.claude/agents/` with no `model` argument, and check its transcript the same way. Both cells use the same one. Read the model in the transcript of the first chat of each cell again; a chat on another model is thrown away and run again. If Sonnet 5.6 cannot be reached, stop and say so.
+- **The graders stay on Sonnet 5.5**, as in every column: the agent `grader-sonnet55`, with no `model` argument, its transcript checked once. If Sonnet 5.5 can no longer be reached, grade both cells with one other grader model, and say so at the top of the log and in the scorecard's notes.
+- **Baseline:** Sonnet 5.6 gets its own, `results/baseline-sonnet56.json`, measured once. The Haiku cell reuses `results/baseline-haiku.json`.
+- **Grading is blind** as in section 4: the two Sonnet cells get letters in random order, and the grader is told nothing of builds.
+- **The logs:** `results/SONNET56-RUN.md` for the two Sonnet cells; a section in `results/HAIKU-RUN.md` for the Haiku one.
+- **Read the difference with care.** One run varies: earlier cells of the same build moved by one or two on the walk test, the silent tasks and recall. A difference of that size between two builds is not a finding by itself; look at the chats and say whether a rule that was cut explains it.

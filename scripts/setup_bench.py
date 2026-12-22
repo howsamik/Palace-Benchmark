@@ -44,12 +44,13 @@ def msgs():
     print("messages:", len(os.listdir(d)))
 
 
-def cell(name, version):
+def cell(name, version, build=None):
+    """build: which zip in versions/ to unpack ("4c"); without it, the version's own."""
     d = os.path.join(BENCH, "cells", name)
     if os.path.exists(os.path.join(HERE, "results", name, "chats")) and os.listdir(os.path.join(HERE, "results", name, "chats")):
         print("kept", name); return
     os.makedirs(d, exist_ok=True)
-    zipfile.ZipFile(os.path.join(HERE, "versions", f"Obsidian-Palace-{version}.zip")).extractall(d)
+    zipfile.ZipFile(os.path.join(HERE, "versions", f"Obsidian-Palace-{build or version}.zip")).extractall(d)
     if not name.endswith("-b0"):
         out = os.path.join(HERE, "results", name)
         for sub in ("chats", "grades"): os.makedirs(os.path.join(out, sub), exist_ok=True)
@@ -66,9 +67,9 @@ if __name__ == "__main__":
     os.makedirs(os.path.join(BENCH, "cells", "baseline"), exist_ok=True)
     zipfile.ZipFile(os.path.join(HERE, "versions", "Obsidian-Palace-4.zip")).extract("README.md", os.path.join(BENCH, "cells", "baseline"))
     args = sys.argv[1:]
-    while "--cell" in args:   # --cell v4b-haiku:4  an extra cell of one version, beside the column (RUNNER.md section 7)
-        i = args.index("--cell"); name, v = args[i + 1].split(":"); del args[i:i + 2]
-        cell(name, v); cell(f"{name}-b0", v)
+    while "--cell" in args:   # --cell v4b-haiku:4  an extra cell of one version, beside the column (RUNNER.md section 7);
+        i = args.index("--cell"); name, v, *build = args[i + 1].split(":"); del args[i:i + 2]   # v4c-haiku:4:4c  unpacks versions/Obsidian-Palace-4c.zip
+        cell(name, v, *build); cell(f"{name}-b0", v, *build)
     for model in args:
         for v in VERSIONS:
             cell(f"v{v}-{model}", v); cell(f"v{v}-{model}-b0", v)
