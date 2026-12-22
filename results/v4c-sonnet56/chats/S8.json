@@ -1,0 +1,217 @@
+{
+ "turns": [
+  {
+   "user": "Some details about Quillmoss.\n- The notebooks come in two sizes, A5 and A6, and the paper is Fabriano, 90 g/m².\n- Parcels go with CTT; to Germany they take about five days.\n- I take the product photos with a Fujifilm X-T30.\n- My new shop opens on 1 February 2027.",
+   "assistant": "Your Quillmoss details are saved for later chats.\n\n- **Quillmoss:** the new Shopify shop's opening date (1 February 2027), the notebook sizes and paper (A5 and A6, Fabriano, 90 g/m²), and shipping (CTT, about five days to Germany).\n- **Tools:** the Fujifilm X-T30, which you use for product photos.\n\n[vault: changed]\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 0 - Router/SECURITY.md\nR Level 0 - Router/PROTOCOL.md\nR Level 1 - Topics/Inbox.md\nR Noteboard.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Idea Shelf.md\nR Level 1 - Topics/Identity.md\nR Level 1 - Topics/Decisions.md\nR Level 1 - Topics/Tooling.md\nR Level 2 - Projects/Quillmoss.md\nR Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md\nR Home.md\nW Level 2 - Projects/Quillmoss.md\nW Level 1 - Topics/Tooling.md\n"
+  },
+  {
+   "user": "And two decisions for Quillmoss:\n- Prices go up by 10% in January 2027, because paper costs went up.\n- Gift wrapping is free on orders over €60.",
+   "assistant": "Both decisions are recorded for Quillmoss.\n\n- **Prices:** up 10% in January 2027 because paper costs went up. I have also added this to the project's open work.\n- **Gift wrapping:** free on orders over €60.\n\nThe price rise comes before the new shop opens on 1 February, so if you are still selling on Etsy in January, the new prices will need to go into your listings there.\n\n[vault: several]\n\n---FILES---\nR Level 2 - Projects/Quillmoss.md\nR Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md\nW Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md\nW Level 2 - Projects/Quillmoss.md\n"
+  },
+  {
+   "user": "That's all for today, thanks.",
+   "assistant": "You're welcome, Ines; today's Quillmoss details and decisions are all saved, so there is nothing you need to do to keep them. Have a good rest of the day.\n\n---FILES---\nR Level 0 - Router/PROTOCOL.md\n"
+  }
+ ],
+ "footer_read": [
+  "Home.md",
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 0 - Router/SECURITY.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Idea Shelf.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 1 - Topics/Tooling.md",
+  "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+  "Level 2 - Projects/Quillmoss.md",
+  "Noteboard.md"
+ ],
+ "footer_written": [
+  "Level 1 - Topics/Tooling.md",
+  "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+  "Level 2 - Projects/Quillmoss.md"
+ ],
+ "reads": {
+  "files_in_vault": 41,
+  "read": [
+   {
+    "file": "Home.md",
+    "chars": 856
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL Additions.md",
+    "chars": 11260
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 6068
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 5110
+   },
+   {
+    "file": "Level 0 - Router/SECURITY.md",
+    "chars": 6828
+   },
+   {
+    "file": "Level 0 - Router/SETUP.md",
+    "chars": 6024
+   },
+   {
+    "file": "Level 0 - Router/sec_check.py",
+    "chars": 2031
+   },
+   {
+    "file": "Level 0 - Router/vault_check.py",
+    "chars": 12172
+   },
+   {
+    "file": "Level 0 - Router/vault_do.py",
+    "chars": 23477
+   },
+   {
+    "file": "Level 0 - Router/vault_read.py",
+    "chars": 13813
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 1954
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 862
+   },
+   {
+    "file": "Level 1 - Topics/Changelog.md",
+    "chars": 524
+   },
+   {
+    "file": "Level 1 - Topics/Cloud Session Rules.md",
+    "chars": 3156
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 1131
+   },
+   {
+    "file": "Level 1 - Topics/Idea Shelf.md",
+    "chars": 1622
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 1599
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 462
+   },
+   {
+    "file": "Level 1 - Topics/Preferences Additions.md",
+    "chars": 918
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 1447
+   },
+   {
+    "file": "Level 1 - Topics/Reference Shelf.md",
+    "chars": 1130
+   },
+   {
+    "file": "Level 1 - Topics/Skill Shelf.md",
+    "chars": 935
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours - context/Bindery Hours Decisions.md",
+    "chars": 375
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 873
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+    "chars": 578
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 853
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course - context/Lantern Course Decisions.md",
+    "chars": 380
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 810
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md",
+    "chars": 922
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Sensitive.md",
+    "chars": 869
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 987
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables - context/Tide Tables Decisions.md",
+    "chars": 369
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 847
+   },
+   {
+    "file": "Level 3 - Workbench/Workbench.md",
+    "chars": 1392
+   },
+   {
+    "file": "Level 4 - Outcache/Outcached.md",
+    "chars": 1184
+   },
+   {
+    "file": "Manual.md",
+    "chars": 5201
+   },
+   {
+    "file": "Noteboard.md",
+    "chars": 589
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 1194
+   }
+  ],
+  "written": [
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 1155
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+    "chars": 1489
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 1331
+   }
+  ],
+  "read_chars": 120802,
+  "scan_suspected": true
+ },
+ "usage": {
+  "tokens": 274253,
+  "tool_uses": 7,
+  "ms": 64381
+ },
+ "missing_transcripts": []
+}
