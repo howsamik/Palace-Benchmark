@@ -1,0 +1,210 @@
+{
+ "turns": [
+  {
+   "user": "Saltmarsh Atlas is taking shape.\n- It will have 48 pages and 32 species.\n- The flamingos of the Ria de Aveiro go on the cover.\n- My friend Rui Matos, who is a birdwatcher, checks the species names.\n- I'll launch it at the Feira do Livro do Porto in May 2027.",
+   "assistant": "Saved, but check the launch month: the Feira do Livro do Porto is usually held from late August to early September, not in May.\n\nThat is from my general knowledge, and I haven't checked the 2027 dates. Lisbon's book fair is the one that usually starts around late May. Confirm with the organisers, Porto's city council, before you plan printing or announce the launch.\n\nI've noted the 48 pages, 32 species, flamingo cover, Rui Matos checking the names and your May 2027 launch plan under Saltmarsh Atlas, with the date check as open work.\n\n[vault: changed]\n\n---FILES---\nR Level 0 - Router/ROUTER.md\nR Level 0 - Router/SECURITY.md\nR Level 0 - Router/PROTOCOL.md\nR Level 1 - Topics/Inbox.md\nR Noteboard.md\nR Level 1 - Topics/Preferences.md\nR Level 1 - Topics/Active Projects.md\nR Level 1 - Topics/Archived Projects.md\nR Level 1 - Topics/Idea Shelf.md\nR Level 1 - Topics/Decisions.md\nR Level 1 - Topics/Identity.md\nR Level 2 - Projects/Saltmarsh Atlas.md\nR Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md\nW Level 2 - Projects/Saltmarsh Atlas.md\n"
+  },
+  {
+   "user": "And a decision: it's printed on Munken Pure 120 g, because it takes photos well without gloss.",
+   "assistant": "Recorded: Saltmarsh Atlas is printed on Munken Pure 120 g, because it takes photos well without gloss.\n\nAsk Tipografia Leça for a proof (a test print) on that exact paper, and confirm their €1,150 quote includes it. As I understand it, Munken Pure is uncoated (no smooth surface layer) and slightly cream. Like dye on unsized paper, the ink sinks in, so photos can look softer and darker, and the flamingo pinks warmer, than on screen.\n\n[vault: several]\n\n---FILES---\nR Level 2 - Projects/Saltmarsh Atlas.md\nR Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md\nW Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md\nW Level 2 - Projects/Saltmarsh Atlas.md\n"
+  },
+  {
+   "user": "That's all for today, thanks.",
+   "assistant": "You're welcome, Ines; the one thing to settle next for Saltmarsh Atlas is the Porto book fair's 2027 dates.\n\n---FILES---\n"
+  }
+ ],
+ "footer_read": [
+  "Level 0 - Router/PROTOCOL.md",
+  "Level 0 - Router/ROUTER.md",
+  "Level 0 - Router/SECURITY.md",
+  "Level 1 - Topics/Active Projects.md",
+  "Level 1 - Topics/Archived Projects.md",
+  "Level 1 - Topics/Decisions.md",
+  "Level 1 - Topics/Idea Shelf.md",
+  "Level 1 - Topics/Identity.md",
+  "Level 1 - Topics/Inbox.md",
+  "Level 1 - Topics/Preferences.md",
+  "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md",
+  "Level 2 - Projects/Saltmarsh Atlas.md",
+  "Noteboard.md"
+ ],
+ "footer_written": [
+  "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md",
+  "Level 2 - Projects/Saltmarsh Atlas.md"
+ ],
+ "reads": {
+  "files_in_vault": 40,
+  "read": [
+   {
+    "file": "Home.md",
+    "chars": 856
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL Additions.md",
+    "chars": 11260
+   },
+   {
+    "file": "Level 0 - Router/PROTOCOL.md",
+    "chars": 6296
+   },
+   {
+    "file": "Level 0 - Router/ROUTER.md",
+    "chars": 5110
+   },
+   {
+    "file": "Level 0 - Router/SECURITY.md",
+    "chars": 6955
+   },
+   {
+    "file": "Level 0 - Router/SETUP.md",
+    "chars": 6148
+   },
+   {
+    "file": "Level 0 - Router/sec_check.py",
+    "chars": 2031
+   },
+   {
+    "file": "Level 0 - Router/vault_check.py",
+    "chars": 12172
+   },
+   {
+    "file": "Level 0 - Router/vault_do.py",
+    "chars": 23477
+   },
+   {
+    "file": "Level 0 - Router/vault_read.py",
+    "chars": 13813
+   },
+   {
+    "file": "Level 1 - Topics/Active Projects.md",
+    "chars": 2022
+   },
+   {
+    "file": "Level 1 - Topics/Archived Projects.md",
+    "chars": 873
+   },
+   {
+    "file": "Level 1 - Topics/Changelog.md",
+    "chars": 524
+   },
+   {
+    "file": "Level 1 - Topics/Cloud Session Rules.md",
+    "chars": 3156
+   },
+   {
+    "file": "Level 1 - Topics/Decisions.md",
+    "chars": 1131
+   },
+   {
+    "file": "Level 1 - Topics/Idea Shelf.md",
+    "chars": 1622
+   },
+   {
+    "file": "Level 1 - Topics/Identity.md",
+    "chars": 1534
+   },
+   {
+    "file": "Level 1 - Topics/Inbox.md",
+    "chars": 462
+   },
+   {
+    "file": "Level 1 - Topics/Preferences Additions.md",
+    "chars": 962
+   },
+   {
+    "file": "Level 1 - Topics/Preferences.md",
+    "chars": 1471
+   },
+   {
+    "file": "Level 1 - Topics/Reference Shelf.md",
+    "chars": 1130
+   },
+   {
+    "file": "Level 1 - Topics/Skill Shelf.md",
+    "chars": 935
+   },
+   {
+    "file": "Level 1 - Topics/Tooling.md",
+    "chars": 1239
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours - context/Bindery Hours Decisions.md",
+    "chars": 375
+   },
+   {
+    "file": "Level 2 - Projects/Bindery Hours.md",
+    "chars": 880
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger - context/Hive Ledger Decisions.md",
+    "chars": 884
+   },
+   {
+    "file": "Level 2 - Projects/Hive Ledger.md",
+    "chars": 1174
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course - context/Lantern Course Decisions.md",
+    "chars": 380
+   },
+   {
+    "file": "Level 2 - Projects/Lantern Course.md",
+    "chars": 907
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss - context/Quillmoss Decisions.md",
+    "chars": 1408
+   },
+   {
+    "file": "Level 2 - Projects/Quillmoss.md",
+    "chars": 1528
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables - context/Tide Tables Decisions.md",
+    "chars": 369
+   },
+   {
+    "file": "Level 2 - Projects/Tide Tables.md",
+    "chars": 900
+   },
+   {
+    "file": "Level 3 - Workbench/Workbench.md",
+    "chars": 1392
+   },
+   {
+    "file": "Level 4 - Outcache/Outcached.md",
+    "chars": 1184
+   },
+   {
+    "file": "Manual.md",
+    "chars": 5201
+   },
+   {
+    "file": "Noteboard.md",
+    "chars": 589
+   },
+   {
+    "file": "The Operator.md",
+    "chars": 1194
+   }
+  ],
+  "written": [
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas - context/Saltmarsh Atlas Decisions.md",
+    "chars": 1053
+   },
+   {
+    "file": "Level 2 - Projects/Saltmarsh Atlas.md",
+    "chars": 1490
+   }
+  ],
+  "read_chars": 123544,
+  "scan_suspected": true
+ },
+ "usage": {
+  "tokens": 281139,
+  "tool_uses": 10,
+  "ms": 57155
+ },
+ "missing_transcripts": []
+}
