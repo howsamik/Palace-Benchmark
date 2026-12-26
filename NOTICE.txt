@@ -1,0 +1,25 @@
+Palace Bench
+Copyright (C) 2026 @whysamik
+Made by @whysamik (Instagram) · @whysamik_ (Discord)
+https://github.com/howsamik/Palace-Benchmark
+
+This work is free software: you can redistribute it and/or modify it under the
+terms of the GNU General Public License, version 3, as published by the Free
+Software Foundation. It is distributed in the hope that it will be useful, but
+WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+FITNESS FOR A PARTICULAR PURPOSE. The full text of the licence is in the file
+LICENSE and at https://www.gnu.org/licenses/gpl-3.0.html.
+
+ADDED TERMS, under section 7 of the licence
+
+1. Credit. Every copy that is passed on, changed or not, keeps the first four
+   lines of this notice.
+
+2. Changed copies. A changed copy says that it was changed, and does not
+   present itself as the original.
+
+THE COPIES IN versions/
+
+Each zip in versions/ is a blank copy of Obsidian Palace as it was when it was
+tested. It keeps the MIT licence that is inside it, and the terms above do not
+apply to it.
